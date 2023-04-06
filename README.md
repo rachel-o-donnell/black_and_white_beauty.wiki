@@ -1,165 +1,3 @@
-Welcome to the black_and_white_beauty.
-
-User stories:  
-
- 
-
-As Admin 
-
- 
-
-As a admin I can view customer orders so that I can full fill the orders or amend if needed 
-
-As a Admin I can delete any of comments so that I can remove them if I no longer feel they are still necessary or needed 
-
-As an admin I can manage the blog content so that I can make amendments if needed 
-
-As a Admin I can view  sent via contact form so that I can act upon them 
-
- 
-
- 
-
-#### EPIC | Admin & Store Management 
-- As an admin, I can add/edit/delete products through an easy-to-use front end admin page so that I can manage the products available. 
-- As an admin, I can add/delete images of previous past commission pieces so that I can show potential customers the scope of commissions 
- 
-
-Maybe? 
-
-- As an admin, I can view and customer enquiries on the front-end without having to access the admin panel. 
- 
-
- 
-
-As a user 
-
- 
-
-ACC MANAGEMENT: 
-
-As a user I can create, read, edit, or delete my account so that I can have a more personalised experience and update my details accordingly 
-
-As a user I can login in to my account so that I can view my order history 
-
-As a user I can logout of my acc so that I can safely use public computers 
-
-As a user I can add products to my wishlist so that I can think about them and come back to them at a later date 
-
-- As a site user, I can save my personal details in my user profile so that I do not have to fill them out for future orders. 
-- As a site user, I can view my order history so that I can remember what purchases I've made 
-
-- As a site user, I can view my order history so that I can add a review/testimonial 
-- As a site user, I can recover my password in case I forget it so that I can recover access to my account. 
-
- 
-
- 
-
-PRODUCTS - navigation 
-
- 
-
-- As a Site User, I can intuitively navigate around the site so that I can easily find content. 
- 
-
-- As a Site User, I can view a list of products so that I can select a product to view. 
-
- 
-
- 
- 
-
- 
-
- 
-
-Products search and sort 
-
- 
-
-As a user I can search for products so that I can find specific products quickly 
-
-As a user I can sort products by category so that I can filter through the products on offer 
-
-As a user I can sort products by price  so that I can filter through the products on offer 
-
- As a user I can browse through products so that I can see all my options for buying 
-
- 
-
-Products – details 
-
-As a user I can look at product details so that I can gain greater knowledge about the product. 
-
-As a user I can easily see the price of the product so that I can easily decide if a product is in my budget 
-
-As a user I can easily see the rating of a product so that I can gain insight into what others have thought of their purchase once it was in their hands 
-
- 
-
- 
-
-Shopping cart 
-
- 
-
-As a site user I can easily add products I want to purchase to my cart so that I can decide whether to purchase or not 
-
-As a site user I can view the contents of my shopping cart so that I can be able to make any adjustments 
-
-As a site user I can update my cart by adding more or remove products so that I can decide on the number of products I intend to buy 
-
-As a site user I can view my order summary so that I can verify it before confirming 
-
-As a site user I can checkout securely so that I can I maintain the level of trust on the site 
-
-As a site user I can view paginated posts so that I can select which posts to view 
-
-As a site user I can view all posts so that I can decide what I may be interested in reading 
-
-As a site user I can comment to the blog posts so that I can express my opinion to the post 
-
-As a site user I can use the contact form so that I can contact the site owners 
-
-As a site user I can sign up to newsletter so that I can keep updated on the latest news 
-
-### User Stories 
- 
-#### EPIC | Viewing and Navigation 
- 
- 
-#### EPIC | User Account and Profile 
- 
- 
-#### EPIC | Purchasing 
-- As a shopper, I can add a variety of products in different quantities to my shopping bag so that I can purchase them all at once. 
-- As a shopper, I can view a sum total of my shopping cart as I am shopping so that I can keep within my budget. 
-- As a shopper, I can view the contents of my shopping cart at any time so I can refresh my memory of what is included in case I want to compare items. 
-- As a shopper, I can adjust the quantity of individual products in my cart so that I can easily make changes before I purchase. 
-- As a shopper, I can see a summary of my shopping cart when I checkout so that I know what products are included and the total cost before I commit to purchasing. 
-- As a shopper, I can easily enter my payment information securely so that I can purchase my chosen items quickly. 
-- As a shopper I can checkout as a guest so I don't have to sign up for an account. 
-- As a shopper, I can view my order confirmation after checkout so that I know my purchase was successful. 
-- As a shopper, I can receive an email confirmation of my order so that I have a record of my purchase. 
- 
- 
-#### EPIC | User Interaction 
-- As a user, I can submit an enquiry form so that I can enquire about a commission. 
-- As a user, I can add / edit / delete a review in relation to a product I received so that I can give my feedback. 
-
--- As a site user, I can add / edit / delete a testimonial in relation to a piece I commissioned so that I can give my feedback on the process 
-- As a site user, I can sign up for the website's newsletter so that I can keep up to date with new products available. 
--As a user I can receive confirmation on my interactions in the site so that I can be sure my actions were successful or unsuccessful. 
-
- 
-#### User stories not yet implemented 
- 
-The following user stories were scoped out of the project due to time constraints and labelled as "Won't Have" on the project board on Github. It is intended that these user stories will be implemented at a later date. 
- 
-- As a shopper, I can add products to my saved items so that I can go back and view them at a later date. 
-- As a shopper, I can view my saved products so I can find them easily in the one location. 
- 
 # **BLACK & WHITE BEAUTY**
 
 ![amiresponsive mock-ups of Black & White Beauty](./documentation/responsiveness/)
@@ -197,16 +35,18 @@ Black & White Beauty is a fictitious ecommerce full stack project built using Dj
             * [Database ERD](#database-erd)
             * [Data Modelling](#data-modelling)
                 * [User Model](#user-model)
-                * [UserProfile](#userprofile-model)
-                * [MainCategory Model](#maincategory-model)
+                * [Profile Model](#profile-model)
+                * [Item Model](#item-model)
                 * [Category Model](#category-model)
-                * [Subcategory Model](#subcategory-model)
-                * [Brand Model](#brand-model)
-                * [Product Model](#product-model)
                 * [Order Model](#order-model)
                 * [OrderLineItem Model](#orderlineitem-model)
-                * [Review Model](#review-model)
-                * [Wishlist Model](#wishlist-model)
+                * [Contact Model](#contact-model)
+                * [Commissions Model](#commission-model)              
+                * [Review/testimonials Model](#review-model)
+                 
+                * [Suggested Items Model](#suggested-items-model)
+                * [FAQ Model](#faq-model)
+                * [Wishlist Model](#wishlist-model
 
     * [Scope Plane](#scope-plane)
         * [Marketing](#marketing)       
@@ -262,7 +102,7 @@ Black & White Beauty is a fictitious ecommerce full stack project built using Dj
 
 ## Project Rational
 
-### **Project Purpose & Goals**
+### **Project Purpose and Goals**
 
 
 #### **Target Audience**
@@ -350,76 +190,27 @@ Source: [HubSpot's Complete SEO Starter Pack](https://offers.hubspot.com/seo-sta
 | **USER STORY #** | **ISSUE ID** | **As a/an** | **I want to be able to...** | **So that I can...** |
 | --- | --- | --- | --- | --- |
 | **VIEWING & NAVIGATION** |   |   |
-| 1 | [#9](https://github.com/JoyZadan/shop-kbeauty/issues/9) | Shopper | Navigate around the site | View a list of products  |
-| 2 | [#54](https://github.com/JoyZadan/shop-kbeauty/issues/54) | Shopper | View a specific category of products | Quickly find products I'm interested in without having to search through all products. |
-| 3 | [#47](https://github.com/JoyZadan/shop-kbeauty/issues/47) | Shopper | Quickly identify deals, clearance items and special offers | Take advantage of special savings on products I'd like to purchase |
-| 4 | [#32](https://github.com/JoyZadan/shop-kbeauty/issues/32) | Shopper | Quickly view how much was the original price | Identify how much I may be able to save when buying the product and may also help me compare prices with other sites |
-| 5 | [#36](https://github.com/JoyZadan/shop-kbeauty/issues/36) | Shopper | View individual product details | Identify the price, description, product reviews, product image, product ingredients and instructions how to use product |
-| 6 | [#38](https://github.com/JoyZadan/shop-kbeauty/issues/38) | Shopper | Easily view the total amount of products in my shopping bag at any time throughout my visit | Avoid spending too much |
-| 7 | [#28](https://github.com/JoyZadan/shop-kbeauty/issues/28) | Shopper | Easily view the featured brands | To assure me that Shop K-Beauty really offers K-Beauty products from authentic K-Beauty brands |
-| 8 | [#48](https://github.com/JoyZadan/shop-kbeauty/issues/48) | Shopper | Search/ View all of the available K-Beauty brands | Look for my favourite brands  |
-| 9 | [#70](https://github.com/JoyZadan/shop-kbeauty/issues/70) | Shopper | Easily view details about the brand of a product I am purchasing | Learn more about the brands and feel confident about my purchase |
-| 10 | [#73](https://github.com/JoyZadan/shop-kbeauty/issues/73) | Shopper | View a list of available products when viewing the details about a brand | Quickly decide what product to purchase from a particular brand |
-| 11 | [#81](https://github.com/JoyZadan/shop-kbeauty/issues/81) | Shopper | Find skincare tips and information about K-Beauty skincare routine | Decide which products I need to purchase |
-| 12 | [#82](https://github.com/JoyZadan/shop-kbeauty/issues/82) | Shopper | Easily navigate from a product category to the corresponding subcategories | Easily find the products I am looking for |
-| 13 | [#89](https://github.com/JoyZadan/shop-kbeauty/issues/89) | Shopper | View Related products | Make a more informed decision before finalising my purchase |
+
 | **REGISTRATION & USER ACCOUNTS** |   |   |
-| 14 | [#8](https://github.com/JoyZadan/shop-kbeauty/issues/8)| Shopper | Easily register for an account | Have a personal account and be able to view my profile |
-| 15 | [#52](https://github.com/JoyZadan/shop-kbeauty/issues/52) | Shopper | Receive an email confirmation after registering | View that my personal account registration was successful |
-| 16 | [#50](https://github.com/JoyZadan/shop-kbeauty/issues/50) | Shopper | Easily login and logout of my shopper's account | Access my personal account information |
-| 17 | [#51](https://github.com/JoyZadan/shop-kbeauty/issues/51) | Shopper | Easily recover my password in case I forget it | Recover access to my account |
-| 18 | [#53](https://github.com/JoyZadan/shop-kbeauty/issues/53) | Shopper | Have a personalised user profile | View my personal order history and order confirmations |
+
 | **SORTING & SEARCHING** |   |   |
-| 19 | [#31](https://github.com/JoyZadan/shop-kbeauty/issues/31) | Shopper | Sort the list of available products | Easily identify the best priced, best discounted products and categorically and subcategorically sorted products |
-| 20 | [#54](https://github.com/JoyZadan/shop-kbeauty/issues/54) | Shopper | Sort a specific category of product | Find the best priced product in a specific category |
-| 21 | [#55](https://github.com/JoyZadan/shop-kbeauty/issues/55) | Shopper | Sort a specific subcategories of products | To easily identify the most suitable product for me to purchase |
-| 22 | [#56](https://github.com/JoyZadan/shop-kbeauty/issues/56) | Shopper | Sort multiple categories of products simultaneously | Find the best priced products or discounts across broad categories, such as "skincare" or "hair &amp; body" |
-| 23 | [#29](https://github.com/JoyZadan/shop-kbeauty/issues/29) | Shopper | Search for a product or products by name, by description or by ingredients | Find a specific product I'd like to purchase  |
-| 24 | [#57](https://github.com/JoyZadan/shop-kbeauty/issues/57) | Shopper | Easily see what I've searched for and the number of results | Quickly decide whether the product I want is available |
+
 | **PURCHASING & CHECKOUT** |   |   |
-| 25 | [#32](https://github.com/JoyZadan/shop-kbeauty/issues/32) | Shopper | Quickly view how much was the original price and what savings, if any are available | Easily compare prices with other sites |
-| 26 | [#39](https://github.com/JoyZadan/shop-kbeauty/issues/39) | Shopper | Easily select the quantity for a product when purchasing it | Ensure I don't accidentally select the wrong product quantity |
-| 27 | [#33](https://github.com/JoyZadan/shop-kbeauty/issues/33) | Shopper | Easily view notifications on screen when I add a product to my bag | Find out immediately if my actions were correct or if the was an error |
-| 28 | [#40](https://github.com/JoyZadan/shop-kbeauty/issues/40) | Shopper | View items in my bag to be purchased | Identify the total cost of my purchase and all items I will receive |
-| 29 | [#41](https://github.com/JoyZadan/shop-kbeauty/issues/41) | Shopper | Adjust the quantity of individual items in my bag | Easily make changes to my purchase before checkout |
-| 30 | [#42](https://github.com/JoyZadan/shop-kbeauty/issues/42) | Shopper | Easily enter my payment information | Check out quickly and with no hassles |
-| 31 | [#43](https://github.com/JoyZadan/shop-kbeauty/issues/43) | Shopper | Feel my personal and payment information is safe and secure | Confidently provide the needed information to make a purchase |
-| 32 | [#44](https://github.com/JoyZadan/shop-kbeauty/issues/44) | Shopper | View an order confirmation after checkout | Verify that I haven't made any mistakes |
-| 33 | [#45](https://github.com/JoyZadan/shop-kbeauty/issues/45) | Shopper | Receive an email confirmation after checking out | Keep the confirmation of what I've purchased for my records |
+
 | **PRODUCT REVIEWS** |   |   |
-| 34 | [#64](https://github.com/JoyZadan/shop-kbeauty/issues/64) | Shopper | View available reviews for a product I am viewing  | Find out what others think of the product |
-| 35 | [#58](https://github.com/JoyZadan/shop-kbeauty/issues/58) | Shopper | Easily see how I can add my reviews on products I purchased | Decide whether I want to add my review |
-| 36| [#71](https://github.com/JoyZadan/shop-kbeauty/issues/71) | Shopper | Easily view/ have access to details about the product I am reviewing | Refer to the information about the product, should I need to do so |
-| 37 | [#65](https://github.com/JoyZadan/shop-kbeauty/issues/65) | Shopper | Add my review of the product | Share my personal experience of using the products |
-| 38 | [#23](https://github.com/JoyZadan/shop-kbeauty/issues/23) | Store Owner | Add Featured Reviews on specific product detail page | Opt to highlight specific reviews |
-| 39 | [#66](https://github.com/JoyZadan/shop-kbeauty/issues/66) | Store Owner | Edit submitted reviews | Opt to block off profanities, if any |
-| 40 | [#67](https://github.com/JoyZadan/shop-kbeauty/issues/67) | Store Owner | Delete a review | Have control over unacceptable comments such as discriminatory statements, if any |
+
 | **ADMIN & STORE MANAGEMENT** |   |   |
-| 41 | [#60](https://github.com/JoyZadan/shop-kbeauty/issues/60) | Store Owner | Add a product | Add new items to my store |
-| 42 | [#61](https://github.com/JoyZadan/shop-kbeauty/issues/61) | Store Owner | Edit/update a product | Change product process, descriptions, ingredients, images and other product criteria |
-| 43 | [#62](https://github.com/JoyZadan/shop-kbeauty/issues/62) | Store Owner | Delete a product | Remove items that are no longer for sale |
-| 44 | [#72](https://github.com/JoyZadan/shop-kbeauty/issues/72) | Store Owner | Have policy pages (privacy, terms & conditions, return & refund and shipping) on the site | Be assured that all the legalities of doing business online are taken care of |
-| 45 | [#76](https://github.com/JoyZadan/shop-kbeauty/issues/76) | Store Owner | Receive a warning if I accidentally click the delete a product button | Avoid accidental deletion of a product |
-| 46 | [#83](https://github.com/JoyZadan/shop-kbeauty/issues/83) | Store Owner | Add a brand to my store | Add new products even if the product's brand is not in the store yet |
-| 47 | [#84](https://github.com/JoyZadan/shop-kbeauty/issues/84) | Store Owner | Edit/ Update a brand in my store | Make changes to a brand name, description, brand logo or choose to feature a brand |
+
 | **DIGITAL MARKETING** |   |   |
-| 48 | [#26](https://github.com/JoyZadan/shop-kbeauty/issues/26) | Store Owner | Have a social media presence | Create awareness of Shop K-Beauty products |
+
 | **USER'S WISHLIST** |   |   |
-| 49 | [#85](https://github.com/JoyZadan/shop-kbeauty/issues/85) | Shopper | Easily add a product to my wishlist | Save it for future purchase or reference |
-| 50 | [#87](https://github.com/JoyZadan/shop-kbeauty/issues/87) | Shopper | Easily remove a product from my wishlist | Keep only the products I'm interested in |
+
 
 ## STRUCTURE PLANE
 ### **Interaction Design**
 #### **User Flow Diagram**
 ![Shop K-Beauty User Flow Diagram: logged in superadmins, logged in user, and anonymous shopper](./documentation/diagrams/shop-k-beauty-user-flow-diagram-v2.png)
 
-### **Information Architecture**
-#### **Site Map**
-Shop K-Beauty's visualized site map was autogenerated using [Visual Site Maps](https://visualsitemaps.com). Although a pdf version is available, it is a rather large file at nearly 8k KB, so it is not included in the documentation. Please click on the link below to view the generated site map, instead.
-
-[Shop K-Beauty's visualized site map](https://app.visualsitemaps.com/share/9c3962303808df14558c21ac015c946c)
-
-Choose to expand or collapse the site map using the [icons on the top right hand side of the screen](./documentation/diagrams/shop-k-beauty-visualized-site-map-control-viewing-icons.png). The visualized site map can be expanded or collapsed, organized by directory or by first found referral. It is also possible to switch between vertical or horizontal orientation.
 
 ### **Database Design**
 When designing an efficient, useful database for Shop K-Beauty, we followed the following phases:
@@ -467,35 +258,19 @@ Each of the models below are used for the project and contain the fields and beh
 - The User model is a component of Django's Authentication system and contains information about the user.
 - The User model contains the following fields: username, email, first_name, last_name, password, is_staff, is_active, is_superuser, date_joined, and last_login.
 
-##### *UserProfile Model*
+##### *Profile Model*
 - The UserProfile model is an extension of the Django User model and has a one-to-one relationship with it.
 - The UserProfile model contains the following fields: user, default_phone_number, default_street_address1, default_street_address2,default_town_or_city, default_county, default_postcode and default_country.
 - The UserProfile model is included in the installed profiles application.
 
-##### *MainCategory Model*
-- The MainCategory model contains the following fields: name and slug.
+##### *Item Model*
+- The Product model contains the following fields: sku, name, slug, is_featured, total_quantity, availability, description, how_to_use, ingredients, has-sizes, price, discount, original_price, image_url and image.
+- It also contains MainCategory, Category, Subcategory and Brand as ForeignKeys
 - It is one of the models included in the installed products application.
-- It is one of FIVE original custom Django models created for the project.
 
 ##### *Category Model*
 - The Category model contains the following fields: name, friendly_name and slug.
 - It also contains Main_Category as a ForeignKey
-- It is one of the models included in the installed products application.
-
-##### *Subcategory Model*
-- The Subcategory model contains the following fields: name, friendly_name and slug
-- It also contains Category as a ForeignKey
-- It is one of the models included in the installed products application.
-- It is one of FIVE original custom Django models created for the project.
-
-##### *Brand Model*
-- The Brand model contains the following fields: name, friendly_name, slug, description, image_url, image and is_featured.
-- It is one of the models included in the installed products application.
-- It is one of FIVE original custom Django models created for the project.
-
-##### *Product Model*
-- The Product model contains the following fields: sku, name, slug, is_featured, total_quantity, availability, description, how_to_use, ingredients, has-sizes, price, discount, original_price, image_url and image.
-- It also contains MainCategory, Category, Subcategory and Brand as ForeignKeys
 - It is one of the models included in the installed products application.
 
 ##### *Order Model*
@@ -508,7 +283,11 @@ Each of the models below are used for the project and contain the fields and beh
 - It also contains Order and Product as ForeignKeys.
 - It is one of the models included in the installed checkout application.
 
-##### *Review Model*
+##### *Contact Model*
+
+##### *Commissions Model*
+
+##### *Reviews/ Testimonials Model* 
 - The Review model contains the following fields: title, friendly_name, slug, content, date, is_featured.
 - It also contains Product and User as ForeignKeys
 - It is the only model included in the installed reviews application.
@@ -520,13 +299,14 @@ Each of the models below are used for the project and contain the fields and beh
 - It is the only model included in the installed wishlist application.
 - It is one of FIVE original custom Django models created for the project.
 
+##### *FAQ Model*
+##### *Suggested Items Model*
 
 
 ---
 # **AGILE METHODOLOGY**
 ## **GitHub Projects**
 
-GitHub Projects was used to manage the development of the site. It helped me break down large issues into smaller issues and how these fit into the overall goals of implementing specific features I wanted for the site. I also used labels to distinguish the issues which are part of the setup, of the documentation, the must haves and the enhancements, and the required validations.
 
 * GitHub Projects - in progress
 ![GitHub Projects - progress](./documentation/agile_development/github-projects-issues-in-progress.png)
@@ -542,30 +322,6 @@ GitHub Projects was used to manage the development of the site. It helped me bre
 # **FEATURES**
 ## **Product Categorization**
 *Accurate product categorization improves the customer experience and also helps merchants reach the right shoppers.* - [Feedonomics](https://feedonomics.com/blog/product-categorization-101-why-it-matters/)
-
-Initially largely informed by my personal and family members' experience buying skincare and hair &amp; body products online, I knew that getting the product categorization correctly is one of the key factors that will influence how the products application of the site should be designed and what models are required. To make sure that the products are grouped together into **distinct, hierarchical categories**, I researched how similar ecommerce sites have classified their products and have also checked the responses from the initial User Research conducted earlier in the planning (see Strategy Plane > User Research > Discovery Phase).
-<br/>
-
-What came out of this research is the need to classify the products into the following categorization:
-* Main Categories
-* Categories
-* Subcategories
-
-![Product Categorization Tree](./documentation/diagrams/product-categorization-tree.png)
-
-Having these in place help to future-proof the site for the addition of more products such as makeup (Main Category) lines that can then be further categorized into face, eye and lip (Categories) and foundation, concealer, blush, etc (Subcategories of the face category), etc.
-
-When we get to the Product Detail page, the power of grouping together the site's products into these hierarchical categories is evidenced by the display of tailored related products based on the subcategory of the current item that a potential or current customer is browsing.
-
-## **Stock Keeping Unit (SKU) Architecture**
-To mimic the needs of a real ecommerce shop to have a SKU architecture in place in order to keep track of a product, Shop K-Beauty's product SKUs have been designed to conform with both the Stock Inventory and Pick and Pack Fulfillment best practices.
-
-According to [James and James eCommerce Fulfillment](https://www.ecommercefulfilment.com/en/scale-up/sku-important-many-need/), using SKUs within an ecommerce business can have two benefits in two key areas:
-1. Pick and Pack: labelling the products with a SKU can be really useful in a fulfillment warehouse during pick and pack. The SKU number helps the staff identify the right product quickly to ensure that the customer X does not end up with, say, a [Laneige](https://shop-k-beauty-django-joy-zadan.herokuapp.com/products/brand_detail/17) Lip Sleeping Mask (Berry) when the order was for Laneige Lip Sleeping Mask (Grapefruit).
-2. The second advantage of using SKUs is that it enables ecommerce stores to *take more accurate stock readings, and understand your best and worst-selling products.* - James and James
-
-**Shop K-Beauty's Products SKUs at a glance**
-![Shop K-Beauty's Products SKUs format at a glance](./documentation/features/sku-format.png)
 
 ## **Defensive Programming**
 To keep the site secure and protected against a brute force attack or attempts to access pages reserved solely based on user permission levels, defensive programming was at the forefront of the development.
