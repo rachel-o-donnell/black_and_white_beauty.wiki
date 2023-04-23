@@ -1,4 +1,4 @@
-bugs 1: checkout.css not connecting due to typo in checkout.html {% load extra_css %} -> {% load extracss %}
+
 
 # **BLACK & WHITE BEAUTY**
 
