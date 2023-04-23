@@ -1,3 +1,4 @@
 bugs 1: checkout.css not connecting due to typo in checkout.html {% load extra_css %} -> {% load extracss %}
 bug 2 stripe js
  needs to be loaded before other js in base.html https://stackoverflow.com/questions/43172843/uncaught-referenceerror-stripe-is-not-defined-stripe-error
+bug 3 profiles/profile filepath incorrect
