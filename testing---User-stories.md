@@ -12,6 +12,7 @@
 | #6 | As a Admin I can view queries sent via contact form so that I can act upon them accordingly | |
 | #7 | EPIC ADMIN & Store Management ||
 | Maybe? | As an admin, I can view and customer enquiries on the front-end without having to access the admin panel. | |
+| **EPIC Viewing and Navigation** |
 | #8 | As a Site User, I can intuitively navigate around the site so that I can easily find content and info I am looking for | | 
 | #9 | As a Site User, I can view a variety of items on a page so that I can select an item to view. | | 
 | #10 | As a user I can search for items so that I can find specific items quickly | |
@@ -24,6 +25,7 @@
 | #17 | As a user I can see testimonials of the commissions process to gain insight into how it was for others to work and collaborate with the site owner. | | 
 | #18 | As a user I can the amount of a single item is available so that I can see how many are in stock.    ||
 | #19 | EPIC Viewing and Navigation  | |
+| **EPIC User Account and Profile** |
 | #20 | As a user I can create, read, edit, or delete my account so that I can have a more personalised experience and update my details accordingly   | |
 | #21 | As a user I can login in to my account so that I can view my order history    || 
 | #22 | As a user I can logout of my acc so that I can safely use public computers | | 
@@ -32,6 +34,7 @@
 | #25 | As a site user, I can view my order history so that I can add a review/testimonial  | |
 | #26 | As a site user, I can recover my password in case I forget it so that I can recover access to my account.  | |
 | #27 | EPIC User Account and Profile | |
+| **EPIC Purchasing** |
 | #28 | As a shopper, I can add a variety of items in different quantities to my shopping bag so that I can purchase them all at once. | |
 | #29 | As a shopper, I can view a sum total of my shopping cart as I am shopping so that I can keep within my budget. | |
 | #30 | As a shopper, I can view the contents of my shopping cart at any time so I can easily make comparisons and adjustments ||
@@ -42,13 +45,13 @@
 | #35 | As a shopper, I can receive an email confirmation of my order so that I have a record of my purchase. | |
 | #36 | EPIC Purchasing | |
 | MAYBE |As a shopper, I can checkout as a guest so I don't have to sign up for an account. | | 
-|EPIC | User Interaction #42 | |
+| **EPIC User Interaction** | 
 | #37 | As a site user, I can receive confirmation on my interactions in the site so that I can be sure my actions were successful or unsuccessful. | | 
 | #38 | As a site user, I can submit an enquiry form so that I can have my question, complaint or commission query answered. | | 
 | #39 | As a site user, I can add / edit / delete a review in relation to a product I received so that I can give my feedback.  | |
 | #40 | As a site user, I can add / edit / delete a testimonial in relation to a piece I commissioned so that I can give my feedback on the process   | |
 | #41 | As a site user, I can sign up for the website's newsletter so that I can keep up to date with the latest news and collections | | 
-
+|#42 | EPIC User Interaction | |
  
 #### User stories not yet implemented 
  
