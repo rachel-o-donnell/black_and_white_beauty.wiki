@@ -7,3 +7,6 @@ bug 5 issue #50 Forgot to import Lower function in views so items were not showi
 
 imported and called User instead of UserProfile.
 USers orders can now been seen
+
+Resolve issue https://github.com/rachel-o-donnell/black_and_white_beauty/issues/56 Commission not showing in admin
+Imported Commissions model and registered new class
