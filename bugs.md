@@ -10,3 +10,6 @@ USers orders can now been seen
 
 Resolve issue https://github.com/rachel-o-donnell/black_and_white_beauty/issues/56 Commission not showing in admin
 Imported Commissions model and registered new class
+
+Resolve #58: Bug - NoReverseMatch 'commissions' Changed name and url path of from all_commissions -> commissions
+Found when trying to link up commissions_detail.html
