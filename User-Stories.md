@@ -54,14 +54,19 @@ MAYBE?
 - #40 As a site user, I can add / edit / delete a testimonial in relation to a piece I commissioned so that I can give my feedback on the process 
 - #41 As a site user, I can sign up for the website's newsletter so that I can keep up to date with the latest news and collections
 
- 
+
+FAQ - decided to do this as commissions was not too different to products
+
+- #61 As a user I can access frequently asked questions so I can potentially have a query answered without having to make contact
+- #62 As an admin I can add, edit and delete frequently asked questions so customers can have potential queries answered without having to make contact. 
+
 #### User stories not yet implemented 
  
 The following user stories were scoped out of the project due to time constraints and labelled as "Won't Have" on the project board on Github. It is intended that these user stories will be implemented at a later date. 
  
 As a user I can add products to my wishlist so that I can think about them and come back to them at a later date 
 
-FAQ
+
 
 - As a shopper, I can add products to my saved items so that I can go back and view them at a later date. 
 - As a shopper, I can view my saved products so I can find them easily in the one location. 
