@@ -52,6 +52,14 @@
 | #40 | As a site user, I can add / edit / delete a testimonial in relation to a piece I commissioned so that I can give my feedback on the process   | |
 | #41 | As a site user, I can sign up for the website's newsletter so that I can keep up to date with the latest news and collections | | 
 |#42 | EPIC User Interaction | |
+
+
+| **EPIC: FAQ**  | decided to do this as commissions was not too different to products
+
+| #61 As a user I can access frequently asked questions so I can potentially have a query answered without having to make contact
+- #62 As an admin I can add, edit and delete frequently asked questions so customers can have potential queries answered without having to make contact. 
+- #63 EPIC: FAQs
+
  
 #### User stories not yet implemented 
  
