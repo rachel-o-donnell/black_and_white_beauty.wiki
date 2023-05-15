@@ -13,3 +13,5 @@ Imported Commissions model and registered new class
 
 Resolve #58: Bug - NoReverseMatch 'commissions' Changed name and url path of from all_commissions -> commissions
 Found when trying to link up commissions_detail.html
+
+#64 bug: image file name not showing in forms - missing javascript in contact form
