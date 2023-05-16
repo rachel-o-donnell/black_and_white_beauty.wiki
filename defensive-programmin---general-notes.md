@@ -1,0 +1,1 @@
+defensive programming - pop up modal before deletion of items/faqs
