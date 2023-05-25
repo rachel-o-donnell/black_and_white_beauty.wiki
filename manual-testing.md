@@ -1,204 +1,229 @@
-manual testing
- Laptop
-    * MacBook 2012
-    * Macbook 2014
-    * Alienware m17 r3
-* Desktop
-    * HP V27e FHD Monitor (27 inch)
+# Testing
+Add a spell title that already exists
+### Methodology
 
-Test Users from the User Research group, friends and family members carried out the additional testing after the initial deployment (alpha) and again after the errors and enhancements were carried out (beta).
-| Feature | Expected Outcome | Testing Performed | Result | 
-| :-- | :-- | :-- | :-- | :-- |
-| **PRODUCT CATEGORIZATION** |  |  |  |  |
-|  | The two main categories, skincare and hair &amp; body, were not navigable but are meant instead to be the parent categories. It is expected that the categorization works as expected, ie, no hair and body products can be found in the skincare line and vice versa | Scanned through each of the products to ensure they are categorised as expected. | Each of the 100 products examined are properly categorized under their respected category and main category. | Pass |
-| Category | It is expected that the skincare main category will have eight categories and the hair &amp; body will have seven categories and the corresponding links are clickable and takes the user to the expected link. | Clicked on the total 15 categories to manually check that links lead to expected products filtered by the category clicked and tested. | The filtered products results are correct. | Pass |
-| Subcategory | It is expected that there will be four subcategories for face care category; three for facial cleanser; three for face masks; three for eye care; and, one for lip care. It is also expected that there will be two subcategories for hair care; four for body care; one for hand care; and, two for foot care. It is also expected that the links are clickable and the results of products displayed are filtered by the clicked subcategory. | Clicked on each subcategory to manually check that the links lead to expected results. | The filtered products results are correct. | Pass |
-| **SKU ARCHITECTURE** |  |  |  |  |
-| SKU format | Each product SKU must have the correct SKU format of: <br/> [3 letters for Brand Name]-[2 letters for main category]-[2 or 3 letters of category initials]-[3 letters for subcategory]-[4 digit product variation number] | Checked the individual product's SKU record on Django admin | each product SKU follows the expected SKU architecture | Pass |
-| **DEFENSIVE PROGRAMMING** |  |  |  |  |
-| Access authorized personnel only pages | As a logged in, non-personnel shopper, attempting to add a brand using the add a brand url will fail and redirect the shopper back to the home page and a toast error will inform that only authorized personnel can do that. | Manually pasted the add brand url to the address bar | The logged in shopper was redirected to the home page and the toast error appeared informing the shopper of the error. | Pass |
-| Delete a product | Modal to pop up to confirm the intent of deleting a product | Clicked the delete product buttons on the products page and on the product detail page | Modal appeared as expected and prevented unintended deletion of a product | Pass |
-| Delete a review | Modal to pop up to confirm the intent of deleting a review | Clicked the delete review button on the reviews page | Modal appeared as expected and prevented unintended deletion of a review | Pass |
-| **NAVBAR** |  |  |  |  |
-| Logo | Link to home page | Clicked the logo from other pages on the site | Logo links back to home page | Pass |
-| Search bar | Searching for a product name, brand name and product description will display the results of available product(s) filtered by the search term used. The number of products found for the search term will be shown on the left corner of the products page (desktop and tablet) and underneath the sort selector box on mobiles. | Used three separate search terms: *mizon* for brand, *artichoke* for product, and *centella asiatica* for ingredients. | On three separate searches, the products page loaded with the search results: *mizon* yielded five products, *centella* yielded one, and *centella asiatica* yielded 31 products | Pass |
-|  | Searching with no search term used will display a toast error to let the user know that they didn't enter any search criteria | Clicked the search icon with no search term | The toast error displayed | Pass |
-| My Account icon | Dropdown will display Sign Up and Login if users are not authenticated | Clicked the My Account icon when not logged in | Sign Up and Login are the dropdown links displayed | Pass |
-|  | Dropdown will display My Profile and Logout if the logged in user is not an superadmin | Clicked the My Account icon as a standard user | My Profile and Logout links are the dropdown links displayed | Pass |
-|  | Dropdown will display Brand Management, Product Management, My Profile and Logout if the logged in user is a superadmin | Clicked the My Account icon as a superadmin | Brand Management, Product Management, My Profile and Logout links are the dropdown links displayed | Pass |
-|  | Each of the links relevant to the logged in user based on their permission level will take the user to the expected pages, ie, the my profile link will take the user to the my profile page; the brand management link will take the superadmin user to the brand management page | Clicked on each dropdown link as a standard user and also as a superadmin | Each link takes the user to the correct page | Pass |
-|  | Logout link will take me to the sign out page | Clicked on the logout link | Link took me to the sign out page | Pass |
-| Wishlist icon | The wishlist icon is only visible to authenticated users. The wishlist icon is displayed next to the My Account icon. | Logged in and logged out to test that the wishlist icon is only available when a user is logged in | The wishlist icon is displayed only when a user is logged in | Pass |
-|  | Wishlist icon links to the authenticated user's wishlist page | Clicked on the Wishlist icon on the top navbar | Links to the logged in user's wishlist page | Pass |
-|  | Wishlist icon changes color from black to dark pink when a user clicks on the link and the user has products saved on their wishlist. The number of products on their wishlist is also displayed next to the text wishlist, eg *Wishlist(2)*. | Clicked on the Wishlist icon on the top navbar | The icon changed color and the number of products in my wishlist page is displayed | Pass |
-| Bag icon | The bag is displayed to all users, irrespective of whether they are logged in or not | Logged in and logged out of my user account | Bag is displayed in both instances | Pass |
-|  | When a product is added to the shopping bag, the bag changes colour to dark pink andthe grand total amount is displaye below the bag icon | Added products to the bag | The bag changed colour and the grand total is also displayed below the bag icon | Pass |
-|  | When a bag is empty, the bag icon is black and the grand total amount is £0.00 | Emptied the bag | Bag icon changed it's colour to black and the grand total amount displayed is £0.00 | Pass |
-|  | The grand total amount in the bag is always visible from anywhere on the site for the duration of the user's visit | Navigated around the site to check if the grand total is always visible | Bag grand total is always visible for the duration of my visit | Pass |
-|  | Links to the shopping bag page and the page will display the items in the bag or empty if bag is empty | Clicked on the bag icon link when bag has items in it and when it is empty | Opened the shopping bag page and displayed the content when bag was not empty/ displayed text *Your bag is empty* when empty | Pass |
-| Main Navigation dropdown menu links | Every link in the main navigation will take me to the correct pages | Clicked each link | Every link took me to the correct page | Pass |
-| Responsiveness | The main navigation should be replaced by the Menu button, the logo should replaced by the mobile logo, the search bar should only be displayed as a dropdown when the search icon is clicked, the top navigation icons (My Account, Wishlist (if logged in) and Bag) should be on the right side of the logo on tablets and below both the menu button and logo on mobile devices. | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The navbar is fully responsive down to 320 width | Pass |
-| **DELIVERY BANNER** |  |  |  |  |
-| Delivery banner | The delivery banner should be responsive | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The delivery banner is fully responsive from 320 width | Pass |
-| **FOOTER** |  |  |  |  |
-| Shop K-Beauty logo | The Shop's logo on the footer should take users to the home page when clicked from any page on the site | Clicked the logo on the footer from the product detail page | Taken to the home page | Pass |
-| Policies column | Each link on the policies column should take users to the relevant policy page | Clicked each link | Taken to the correct policy page | Pass |
-| Follow Us column | Each link on the follow us column should take users to the relevant social media site on a new browser tab. The facebook link should open to the Shop K-Beauty facebook page on a new browser | Clicked each link | Taken to the correct social media site opened on a new browser tab and the facebook link opened the Shop K-Beauty facebook page on a new browser | Pass |
-| Joy Zadan link | Should open my GitHub profile on a new browser tab | Clicked the link | Taken to my GitHub profile on a new browser tab | Pass |
-| Responsiveness | Footer content should stack on top of each other on mobile device and be fully responsive to 320 width | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The footer is fully responsive down to 320 width | Pass |
-| **HOME PAGE** |  |  |  |  |
-| Hero Section Shop Now CTA | Users should be taken to the products page with the products filtered out to display new arrivals only | Click on the Shop Now CTA | Taken to the products page and products are filtered displaying the new arrivals only | Pass |
-| Featured Products | 15 featured products should be displayed in their individual product cards, each card has a smooth transition on hover and each image should take users to the relevant product detail page and the shop now button also does the same when clicked | Counted all 15 product cards, hovered over the product card and clicked both product image and shop now button | There are 15 featured products, the card transition is smooth when hovered over and both the product image and the shop now button take the user to the relevant product detail page | Pass |
-| Featured Brands | 10 featured brands in their own individual brand card, each brand card has a subtle transition on hover, and each brand logo takes the users to the relevant brand detail page | Counted all 10 featured brands, hovered over each brand card displaying the logo and clicked on the brand card to be taken to the relevant brand detail page | There are 10 featured brands in their individual brand card, each card has a subtle transition on hover and taken to respective brand detail page when clicked | Pass |
-| See All Brands button | Display all available brands' names when clicked and there should be 30 individual brand | Clicked and counted all brands | The button opened and displayed all 30 brands | Pass |
-|  | Each available brand name should change colour from purple to dark pink on hover and click and takes users to the relevant brand detail page | Clicked on each brand, the brand name changed colour on hover and taken to the relevant brand detail page | Pass |
-| Responsiveness | The home page should be fully responsive | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The home page is fully responsive down to 320 width | Pass |
-| **PRODUCTS PAGE** |  |  |  |  |
-| Sort Selector | All available products (100) are sorted based on option chosen by the user | Clicked on available options to test that the products are sorted based on the option chosen | Products are sorted based on the option chosen | Pass |
-| Product image | Clicking the image will take users to the relevant product detail page | Clicked on the product image | The relevant product detail page opened | Pass |
-| Product category link | Clicking the category link on any product card will filter the products to display only those available for that category, the category badge (dark pink) will be displayed on the centre of the page below the heading with the product count displayed in dark pink opposite the sort selector box (or below on mobile) | Clicked on face mask category | The products are filtered to only the face mask category, the category badge is displayed and the product count showed there are seven products available | Pass |
-| Product subcategory tag | Clicking the subcategory tag on any product card will filter the products to display only those available for that subcategory, the subcategory badge (purple) will be displayed on the centre of the page below the heading with the product count displayed in dark pink opposite the sort selector box (or below on mobile) | Clicked on exfoliator, peeling &amp; scrub subcategory | The products are filtered to only the peeling &amp; scrub subcategory, the subcategory badge is displayed and the product count showed there are two products available | Pass |
-| Shop Now button | Clicking the button will take users to the relevant product detail page | Clicked on a shop now button | The relevant product detail page opened | Pass |
-| Responsiveness | The products page should be fully responsive | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The products page is fully responsive down to 320 width | Pass |
-| **PRODUCT DETAIL PAGE** |  |  |  |  |
-| Product image | Clicking on a product image will open a new browser tab and display the image | Clicked on the product image | A new browser tab opened and displayed the product image | Pass |
-| See All Reviews button | This button is displayed only when a product has review and takes the users to the reviews page for that product | Opened the Illiyoob Ceramide Ato Body Lotion product detail page and checked that the See All Reviews button is displayed and takes users to the reviews page for the product | Pass |
-|  | This button is not displayed when a product has no review | Opened the Iunik Tea Tree Relief Serum (50 ml) product detail page and checked that the See All Reviews button is not displayed | Button is not displayed | Pass |
-| Add Review button | This button redirects user to the log in page when clicked and user is not logged in. A toast error also informs the users that they need to be logged in to add a review | Clicked the button as an unauthenticated user | Redirected to the log in page and the toast error displayed that the user must be logged in to add a review | Pass |
-|  | This button opens the add review page for the product when user is logged in | Clicked the button as an authenticated user | Taken to the add review page | Pass |
-| Product brand name | Should take users to the brand detail page when clicked | Clicked the brand name | Taken to the brand detail page | Pass |
-| Wishlist heart icon | This icon redirects user to the log in page when clicked and user is not logged in. A toast error also informs the users that they need to be logged in to add their wishlist | Clicked the button as an unauthenticated user | Redirected to the log in page and the toast error displayed that the user must be logged in to add their wishlist | Pass |
-|  | This icon adds the product to the logged in user's wishlist when clicked. A toast success informs the user that the product has been added to their wishlist | Clicked the icon as an authenticated user | Product is added to the wishlist and the toast success confirms that product has been added | Pass |
-|  | This icon prevents the user from adding the product to their wishlist if product is already in the list. A toast alert will inform the user that product is already in their wishlist | Opened the product detail page of the product already in the wishlist and clicked on the icon as an authenticated user | Toast alert displayed that product is already in the wishlist and product is also not added to wishlist | Pass |
-| Product category link | Clicking the category link on a product detail page will filter the products to display only those available for that category, the category badge (dark pink) will be displayed on the centre of the page below the heading with the product count displayed in dark pink opposite the sort selector box (or below on mobile) | Opened the Mizon Snail Repair Eye Cream product detail page and clicked on eye care category | The products are filtered to only the eye care category, the category badge is displayed and the product count showed there are five products available | Pass |
-| Product subcategory tag | Clicking the subcategory tag on a product detail page will filter the products to display only those available for that subcategory, the subcategory badge (purple) will be displayed on the centre of the page below the heading with the product count displayed in dark pink opposite the sort selector box (or below on mobile) | Opened the Mizon Snail Repair Eye Cream product detail page and clicked on the eye cream subcategory | The products are filtered to only the eye care subcategory, the subcategory badge is displayed and the product count showed there are five products available | Pass |
-| Quantity input field | The product quantity to be added to the bag cannot exceed the maximum value set to 99. If a user manually inputs a number higher than this maximum value, a tooltip will appear to inform them that the value must be less than or equal to 99 | Manually entered 100 in the quantity input field | Tooltip appeared informing me that the value must be less than or equal to 99 | Pass |
-|  | The quantity input value must be a positive integer (but no more than 99) in order to be valid. If a user manually enters a value that is not valid and clicks the add to bag button, a tooltip will display a message informing the user to enter a valid value and that the nearest valid values are the two positive integers nearest to the float | Manually entered 1.5 in the input field and clicked the add to bag button | A tooltip appared with the expected message | Pass |
-| Quantity decrement button | This button is disabled if quantity of item displayed is equal to 1 | Clicked the decrement button to decrease the item quantity to zero | Button is disabled | Pass |
-| Quantity increment button | This button allows the users to increase quantity of items and is disabled if item quantity exceeds 99 | Clicked the increment button and manually input 98 and attempted to increase quantity to 99 | Item quantity increased and button is disabled when the quantity reached 99 | Pass |
-| Keep Shopping button | Takes the user to the products page | Clicked the button | Opened the products page | Pass |
-| Add to Bag button | Adds the product to the bag if quantity input is valid and a toast success will inform that the shopper that the product is  added to the bag together with the product info and how much they need to spend to get free delivery if the delivery threshold is not met and the view your shopping bag button | Clicked the button to add two quantities of the Axis-Y Spot the Difference Blemish Treatment product | Product is added to the bag and a toast success message appeared with the expected content | Pass |
-| Accordion | Each of the three sections toggles when clicked and displays the relevant content | Clicked on the description, how to use and ingredients sections of the accordion | Each section opens when clicked and closes when clicked again and displays the relevant content as expected | Pass |
-| Featured Reviews | Only those reviewed chosen to be featured are displayed | Checked that of the six reviews available for Esfolio Avocado Body Lotion, only three are featured | Only the three featured reviews are displayed | Pass |
-| Featured Reviews Share Your Experience button | Each featured review has a call to action button and opens the add review page when an authenticated user clicks on it or redirects to log in page if user is not logged in with toast error message that a user needs to be logged in to add a review | Clicked on the button as an authenticated user and as an unauthenticated user | As a logged in user, the button opened the add review page and as an unathenticated user, the button redirected to the login page and the expected toast message is displayed | Pass |
-| Related Products | If related products are not available, a message that no related products are available will appear in place of the related products | Opened the TonyMoly Shiny Foot Super Peeling Liquid - Peeling Foot Mask product detail page | The message no related products available is displayed in place of related products | Pass |
-|  | Four or less related products using the subcategory filter for the particular product are displayed | Opened the Iunik Noni Light Oil Serum product detail page to check if four or less related products will appear. This product is in the essence &amp; serum subcategory and there are 19 products available | Four related products are displayed | Pass |
-|  | If there are more than four related products, these should be displayed to the users at random order | Opened the Iunik Noni Light Oil Serum product detail page to check if the four or less related products will change at random after page refresh | The four related products displayed changed at random after a page refresh | Pass |
-|  | The category links, subcategory tags and the shop now button should take users to the correct pages | Clicked on the links, tags and buttons | The correct pages are displayed the users | Pass |
-| Responsiveness | The product detail page should be fully responsive | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The product detail page is fully responsive down to 320 width | Pass |
-| **BRANDS PAGE** |  |  |  |  |
-| Brand cards | The logos of all available brands (30) in the shop should be displayed in their individual brand card and when clicked, should take the users to the correct brand detail page | Counted the available brands (30) and each of the brand logo are displayed in their respective cards and clicked on each of the logos | There are 30 brand logos displayed and each card when clicked opened the correct brand detail page | Pass |
-| View All Products button | The button should take the user to the products page | Clicked the button | Taken to the products page | Pass |
-| Responsiveness | The brands page should be fully responsive | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The brands page is fully responsive down to 320 width | Pass |
-| **BRAND DETAIL PAGE** |  |  |  |  |
-| Brand logo | The brand's logo should display on the centre of the page below the heading and when clicked, will open a new browser tab with brand logo displayed | Visually checked the logo is displayed, clicked the logo | The logo is displayed and when clicked, opened a new browser tab with the logo displayed | Pass |
-| Brand name | The brand's name is displayed on the centre of the page below the brand logo | Visually checked that the correct brand name is displayed on the page | The correct brand name is displayed | Pass |
-| Brand description | The correct brand description is displayed on the page | Visually checked it is the correct description for the current brand | The brand description is correct | Pass |
-| Available products from respective brand | Only products of the current brand should be displayed to the user | Opened the Laneige brand detail page and checked if the products displayed are only those from Laneige | The products displayed are only from the brand Laneige | Pass |
-|  | If a product is not available from the current brand, a message should be displayed in place of the available products. The message should say there are no products available for (newly added brand's name) at the moment and for the user to come back soon to check as new products are added as soon as they become available | Temporarily added a new brand | The newly added brand page displayed the message in place of available products | Pass |
-| Individual product card | Available products from the brand should be in their individual product card displaying the product image, name, category link, subcategory tag and price, original price and discount (if available) and a shop now button | Visually expected that all content are displayed as expected | All content are displayed as expected | Pass |
-| Product Image and Keep Shopping button | Clicking on either should take the users to the current product's product detail page | Clicked on the image and also the buttton | Both opened the correct product detail page | Pass |
-| Keep Shopping button | Takes the user to the products page | Clicked the button | Opened the products page | Pass |
-| Responsiveness | The brand detail page should be fully responsive | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The brand detail page is fully responsive down to 320 width | Pass |
-| **K-BEAUTY TIPS PAGE** |  |  |  |  |
-| page content source links | Each of the tips page content source links should link to the correct site opened in a new browser | Clicked on each of the four links | The correct sites opened in new browsers | Pass |
-| Keep Shopping button | Takes the user to the products page | Clicked the button | Opened the products page | Pass |
-| Responsiveness | The K-Beauty Tips page should be fully responsive | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The K-Beauty Tips page is fully responsive down to 320 width | Pass |
-| **BAG PAGE** |  |  |  |  |
-| Keep Shopping button in empty bag | Below the your bag is empty text, the button should take users to the product page | Clicked the button | Taken to the products page | Pass |
-| Quantity input field | The quantity input field in the bag page must function exactly the way it does on the product detail page, ie, the product quantity cannot exceed the maximum value set to 99. If a user manually inputs a number higher than this maximum value and clicks the update link, a tooltip will appear to inform them that the value must be less than or equal to 99 | Manually entered 100 in the quantity input field | Tooltip appeared informing me that the value must be less than or equal to 99 | Pass |
-|  | The quantity input value must be a positive integer (but no more than 99) in order to be valid. If a user manually enters a value that is not valid and clicks the update link, a tooltip will display a message informing the user to enter a valid value and that the nearest valid values are the two positive integers nearest to the float | Manually entered 1.5 in the input field and clicked the update link | A tooltip appared with the expected message | Pass |
-| Quantity decrement button | This button is disabled if quantity of item displayed is equal to 0 and clicking the update button will display a tooltip that the value must be greater than or equal to 1 | Clicked the decrement button to decrease the item quantity to zero and pressed the update button | Tooltip appeared with the expected message | Pass |
-| Quantity increment button | This button allows the users to increase quantity of items and is disabled if item quantity exceeds 99 | Manually entered 99 and attempted to increase quantity to 100 by pressing the plus button | Button is disabled when the quantity input field has a value of 99 | Pass |
-|  | Users manually entering a value greater than 99 and clicking the update button a tooltip will display a message that tha value must be less than or equeal to 99  | Entered 100 in the input field and pressed the update button | The tooltip appeared with expected message | Pass |
-| Update link | Users should be able to update the quantity of items in their bag using the update link, as long as the item quantity value is valid (see above) and a toast should appear to let the shopper know that the update was successful. The product image, name and quantity should also be displayed with the toast message | Changed the quantity of a product in the bag from 1 to 2 and clicked the update link | The expected toast message and content confirmed that the item quantity was successfully updated | Pass |
-| Remove link | Users should be able to remove a product from their bag using the remove link and a toast message should let the shoppers know that the product has been successfully removed from the bag | Clicked the remove link in the shopping bag to remove the product | The product was successfully removed from the bag and the toast message displayed the expected message | Pass |
-| Keep Shopping button | Takes the user to the products page | Clicked the button | Opened the products page | Pass |
-| Secure Checkout button | Should take the shopper to secure checkout page when clicked | Pressed the secure checkout button | Openned the secure checkout page | Pass |
-| Delivery threshold message | When a product is added to the shopping bag, the delivery threshold message should appear to let the shoppers know how much they need to spend to get free delivery, if the threshold is not met. If met, no message about the delivery threshold should be displayed | Added product to bag several times until free delivery threshold is met | Below the toast success message and product info, the free delivery message displayed and no longer came up when the grand total amount of the products in the bag exceeded the threshold | Pass |
-| View Your Shopping Bag button on toast success message | The button should redirect the shoppers back to the bag page when clicked | Clicked the button on a toast success message | Taken to the shopping bag | Pass |
-| Responsiveness | The bag page should be fully responsive | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The bag page is fully responsive down to 320 width | Pass |
-| **CHECKOUT PAGE** |  |  |  |  |
-| Form Validation | Anonymous users should be informed when the information they provide are incomplete and incorrect | Left some fields in the form deliberately still blank and pressed submit | A tooltip appeared on the required form fields, informing the users of the error | Pass |
-| Create an account link | Take the anonymous user to the sign up page | Clicked on the create an account link | Taken to the sign up page | Pass |
-| Login link | Take the user to the log in page | Clicked on the login link | Taken to the login page | Pass |
-| Payment field | Error message should appear underneath the payment field | Provided an invalid card number | Error message 'your card number is invalid' appeared below the payment field | Pass |
-| Adjust Bag button | Should take the user back to the shopping bag page | Clicked the adjust bag button | Taken to the bag page | Pass |
-| Amount to be charged to the card | The grand total amount should appear below the adjust bag and complete order buttons | Changed items in the bag and checked if the amount to be charged to the card also changed | Pass |
-| Complete order button | Anonymous users, after completing the form, should be able to successfully complete their order | Filled up the form and completed order by pressing complete order button | Order was successfully processed | Pass |
-| Responsiveness | The checkout page should be fully responsive | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The checkout page is fully responsive down to 320 width | Pass |
-| **CHECKOUT SUCCESS PAGE** |  |  |  |  |
-| Order information and toast success | After a user successfully completes an order, the order info, order details, delivering to and billing info should be available on the checkout page. The toast success message confirmed that the order was successfully processed and that an email will be sent to the email addressed provided in the checkout form | Submitted an order | The order information is on the checkout page and the toast appeared with the expected content | Pass |
-| Order Confirmation email | A user should receive an order confirmation email after successfully submitting an order | Checked if oder confirmation email arrived | Received order confirmation email | Pass |
-| Responsiveness | The checkout success page should be fully responsive | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The checkout success page is fully responsive down to 320 width | Pass |
-| **PROFILE PAGE** |  |  |  |  |
-| Personalised greeting | A user's profile page should have a greeting of Hi + their username | Logged in as a standard shopper and opened the profile page | Personalised greeting appeared with the correct username | Pass |
-| Wishlist button | The button should take the user to their wishlist page | Clicked the wishlist button | Taken to the wishlist page | Pass |
-| Update the Default Delivery Information | Authenticated users should be able to update their information and a toast success will confirm that the profile was updated successfully | Logged in as a standard user, opened the profile page and updated the postcode and pressed update information button | Profile information updated and the toast appeared with the expected message | Pass |
-| Order History Order Number link | If past order are available, users should be able to open the order number link and be taken to the checkout success page for that order with a toast alert information the user that this is a past confirmation for the order and that a confirmation email was sent on the order date | Opened one of the order number links | Taken to the past order checkout success message and the alert toast appeared with the expected content | Pass |
-| Responsiveness | The profile page should be fully responsive | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The profile page is fully responsive down to 320 width | Pass |
-| **WISHLIST PAGE** |  |  |  |  |
-| Personalised greeting | Authenticated users after clicking on the wishlist icon on top navigation area should take be taken to their wishlist page and be greeted with personalised Hi + username | As a logged in shopper, opened the wishlist page | Personalised greeting of hi + username appeared below the page heading | Pass |
-| Bag icon | The bag icon in the wishlist page should take the shopper to the product's product detail page | Clicked the bag icon | Taken to the correct product detail page | Pass |
-| Trash icon | The trash icon should allow the authenticated user to remove the product from their wishlist, be redirected to the product detail page and a toast alert to confirm that the product was rremoved from the wishlist | Clicked the trash icon for the Laneige Lip Sleeping Mask (Berry) product | Redirected to the product detail page, toast alert appeared confirming product was removed from the wishlist. Also opened the wishlist page to check if indeed the product was successfully removed from the list and it was | Pass |
-| Product count in wishlist | When users are on their wishlist page, the products count should be displayed below the wishlist heart icon in the top navigation | Opened the wishlist page | Current product count in wishlist is displayed below the heart icon | Pass |
-| Responsiveness | The wishlist page should be fully responsive | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The wishlist page is fully responsive down to 320 width | Pass |
-| **ADD REVIEW PAGE** |  |  |  |  |
-| Form Validation | Logged in shoppers should be informed via a tooltip if their review is missing required content | Submitted review without title | Tooltip appeared and highlighted the review title form field that was missing the required content | Pass |
-| Cancel button | The button should redirect the shopper back to the product detail page | Pressed cancel button | Redirected back to the product detail page | Pass |
-| Category link | Clicking the category link on the add review page open the products page with the products filtered to display only those available for that category, the category badge (dark pink) will be displayed on the centre of the page below the heading with the product count displayed in dark pink opposite the sort selector box (or below on mobile) | Clicked on the product category link (skincare new arrivals) | The products are filtered display only the products for the skincare new arrivals category, the category badge is displayed and the product count showed there are 15 products available | Pass |
-| Product subcategory tag | Clicking the subcategory tag on the add review page will open the products page with the products filtered to display only those available for that subcategory, the subcategory badge (purple) will be displayed on the centre of the page below the heading with the product count displayed in dark pink opposite the sort selector box (or below on mobile) | Clicked on the product subcategory tag (essence &amp; serum) | The products are filtered and displayed only then essence &amp; serum subcategory, the subcategory badge is displayed and the product count showed there are 19 products available | Pass |
-| Shop Now button | The button should redirect the shopper back to the product detail page | Pressed shop now button | Redirected back to the product detail page | Pass |
-| Submit Review button | Authenticated users should be taken to the review detail page after submitting a review, with a toast success message confirming that a product review has been added | Taken to the review detail page and the toast success appeared with the expected message | Pass |
-| Responsiveness | The add review page should be fully responsive | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The add review page is fully responsive down to 320 width | Pass |
-| **REVIEW DETAIL PAGE** |  |  |  |  |
-| Keep Shopping button | The button should take the shopper to the products page | Clicked the button | Taken to the products page | Pass |
-| Responsiveness | The review detail page should be fully responsive | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The review detail page is fully responsive down to 320 width | Pass |
-| **REVIEWS PAGE** |  |  |  |  |
-| Share Your Experience button | Each available review should have button and opens the add review page when an authenticated user clicks on it or redirects to log in page if user is not logged in with toast error message that a user needs to be logged in to add a review | Clicked on the button as an authenticated user and as an unauthenticated user | As a logged in user, the button opened the add review page and as an unathenticated user, the button redirected to the login page and the expected toast message is displayed | Pass |
-| Responsiveness | The reviews page should be fully responsive | Used Chrome DevTools and tablet and mobile (physical devices) to test responsiveness | The reviews page is fully responsive down to 320 width | Pass |
-| **STORE MANAGEMENT FOR AUTHORIZED PERSONNEL ONLY** |  |  |  |  |
-| Brand Management link | Only authorized personnel, ie, superusers/ shop owners should be able to view the brand management link from the My Accounts dropdown links | Logged in as a superuser and logged in as a standard shopper | When logged is as a superuser, the brand management link is included in the My Accounts dropdown link; when logged is as a standard shopper, the brand management link is not included in the My Accounts dropdown links | Pass |
-|  | Should take the authenticated superuser to the add brand page | Clicked the brand management link | Taken to the add brand page | Pass |
-| Product Management link | Only authorized personnel, ie, superusers/ shop owners should be able to view the product management link from the My Accounts dropdown links | Logged in as a superuser and logged in as a standard shopper | When logged is as a superuser, the product management link is included in the My Accounts dropdown link; when logged is as a standard shopper, the product management link is not included in the My Accounts dropdown links | Pass |
-|  | Should take the authenticated superuser to the add product page | Clicked the product management link | Taken to the add product page | Pass |
-| Add Brand Form Validation | The form to add a new brand should only be submitted if all the required fields have been completed and tooltips will appear on fields with errors | Pressed add brand button with errors on form fields | Form did not submit and tooltips highlighted the field with errors | Pass |
-|  | The form should submit, a new brand added to the store when all required fields have been correctly completed and open the brand detail page | Submitted the correctly completed form | Form submitted, new brand added and taken to the brand detail page | Pass |
-| Add Product Form  | The form should be pre-populated with the foreign keys data: main category, category, subcategory and brand titles data as dropdown options on each form field | Clicked on the product management link from the my account dropdown links and opened the main category, category, subcategory and brand titles fields dropdown options | Form fields are pre-populated with the expected data and was able to choose the desired options | Pass |
-| Add Product Form Validation | The form to add a new product should only be submitted if all the required fields have been completed and tooltips will appear on fields with errors | Pressed add product button with errors on form fields | Form did not submit and tooltips highlighted the field with errors | Pass |
-|  | The form should submit, a new product added to the store when all required fields have been correctly completed, and open the product detail page | Submitted the correctly completed form | Form submitted, new product added and taken to the product detail page | Pass |
-| Edit Brand button | The button should only be displayed to authenticated superusers and when clicked, should take the superuser to the edit brand page | Logged in as a standard shopper and again as a superuser, opened one of the brand detail pages and clicked on the edit brand button | Edit brand button is displayed only when authenticated as a superuser and taken to the edit brand page after clicking the button | Pass |
-| Edit Brand Form | The form should be pre-populated with the available content relevant to each field and superuser should be able to edit the data in the form and a toast alert should display that the brand is being edited and redirect to the brand detail page | Opened the edit brand page by clicking the edit brand button, updated some fields and pressed Update Brand | The form is prepopulated with the expected content, the toast alert appeared and the brand was successfully updated and redirected to the brand detail page. | Pass |
-| Edit Brand Form Validation | The form to edit a brand should only be submitted if all the required fields have been completed and tooltips will appear on fields with errors | Pressed update brand button with errors on form fields | Form did not submit and tooltips highlighted the field with errors | Pass |
-| Edit Product button | The button be displayed on each product card on products page as well as on each product detail page but should only be displayed to authenticated superusers and when clicked, should take the superuser to the edit product page | Logged in as a standard shopper and again as a superuser, opened the products page and clicked on the edit product button; also opened one of the product detail pages and also clicked on the edit product button | In both instances, the edit product button is displayed only when authenticated as a superuser and taken to the edit product page after clicking the button | Pass |
-| Edit Product Form | The form should be pre-populated with the available content relevant to each field and superuser should be able to edit the data in the form and a toast alert should display that the product is being edited and redirect to the product detail page | Opened the edit product page by clicking the edit product button, updated some fields and pressed Update Product | The form is prepopulated with the expected content, the toast alert appeared and the product was successfully updated and redirected to the product detail page. | Pass |
-| Edit Product Form Validation | The form to edit a product should only be submitted if all the required fields have been completed and tooltips will appear on fields with errors | Pressed update product button with errors on form fields | Form did not submit and tooltips highlighted the field with errors | Pass |
-| Delete Product button | The button be displayed on each product card on products page as well as on each product detail page but should only be displayed to authenticated superusers and when clicked, a modal should popup asking for confirmation of the action with a reminder that the action cannot be undone and to also check that the product about to be deleted is not currently in the shopping bag | Logged in as a standard shopper and again as a superuser, opened the products page and clicked on the delete product button; also opened one of the product detail pages and also clicked on the delete product button | In both instances, the delete product button is displayed only when authenticated as a superuser and the expected modal popped up with the expected content | Pass |
-| Using the urls to access pages reserved to superusers only | Unauthenticated users should not be able to access the pages reserved for superusers only. They should be redirected to the login page | Manually inputted the add brand url on to the browser whilst logged out | Redirected to the log in page |
-|  | Regular users, even when authenticated, should not be able to access the pages reserved for superusers only. They should be redirected to the home page and a toast error should inform the user that only authorized personnel can do that. | Logged in as a regular user and manually inputted an edit product url on to the browser | Redirected to the home page and the toast error appeared with the expected message | Pass |
-| Responsiveness | The pages reserved for superusers should be fully responsive | UsedUsed Chrome DevTools and tablet and mobile (physical devices) to test responsiveness of add brand, edit brand, add product and edit product pages | All tested pages are fully responsive from width 320 | Pass |
-| Django admin | Regular shoppers should not be able to login to the Django admin | Used a regular user's credentials and pressed the login button | Warning message of not authorized to access this page appeared and was not able to log in | Pass |
+Manual tests were applied as I was building features to ensure all features added were as fully finished as needed at their respective stages. Any bugs found were either dealt with immediately or noted in READme for future fixing. Validators of affected/changed files /pages were rechecked after each bug fix after initial validation had begun
 
----
-## Bugs found during testing and development phase
-### Solved Bugs
-| # | Bugs, Errors and Issues | Solutions |
-| :--- | :--- | :--- |
-| 1 | Error: You are trying to add a non-nullable field to without a default  | **Solution:** <br/>Choose option 1 from two options provided by Django when making migrations, add timezone.now, then migrate. <br/>A new error appeared: <br/>```TypeError: Field 'id' expected a number but got datetime.datetime(2022, 11, 20, 13, 54, 36, 590663, tzinfo=<UTC>)```. <br/>I then looked for the latest _auto_ file from migrations folder, then changed: <br/>```default=got datetime.datetime(2022, 11, 20, 13, 54, 36, 590663, tzinfo=<UTC>)``` <br/>to <br/>```default=1```. <br/>I was then able to migrate successfully. |
-| 2 | Stripe Webhook errors, ```401 ERR```, x 23 times and 100% failure rate  |  After numerous attempts to solve this by going over and over the source code for webhook handlers, searching the Stripe docs and, Stack Overflow and Code Institute's Slack channels, the solution was to share my GitPod workspace |
-| 3 | Static and media files not uploading on AmazonS3 bucket | Attempts at fixing this issue remained unsuccessful despite checking multiple times that the steps were followed correctly, that the new CORS configuration was correct and that the steps to creating the AWS Groups, Policies and Users for Shop K-Beauty were also followed and implemented. In the end, I was able to fix the issue by creating a new bucket with new policies. |
-| 4 | Reviews were not deleting after an associated product is deleted  | Fortunately, this was a simple bug. I just had to edit the product (fk) in my review model. <br/>``` on_delete=models.SET_NULL``` was changed to ``` on_delete=models.CASCADE ```, then migrate. |
-| 5 | **DoesNotExist at /accounts/login/** [error](./documentation/solved_bugs/does-not-exist.png) | In attempting to use [Django-flatpages](https://docs.djangoproject.com/en/4.1/ref/contrib/flatpages/) for the static pages such as terms and conditions, policies, etc., I encountered an issue of not being able to login to the deployed site or to site admin. As it was taking too long to get this flatpages to work, I decided to remove all the changes I have just made. But I made the mistake of tinkering with the [sites content in Django Admin](./documentation/solved_bugs/sites-in-django-admin.png) that caused the error or it could have been caused by allauth views throwing the error as some of the changes I made implementing flatpages included changes to the Middleware in project-level settings.py. <br/> **Steps Taken Towards a Solution:** <br/>1. Check the logs by logging in to the heroku cli <br/> ```heroku login -i ```<br/> ``` heroku apps ``` - this lists all the apps in Heroku <br/> ```heroku logs --tail -a <the app name> ``` - use the correct app name to run the logs command <br/> The logs came back with these: <br/> [heroku-logs-tail-part1](./documentation/solved_bugs/heroku-logs-tail-part1.png)<br/>[heroku-logs-tail-part2](./documentation/solved_bugs/heroku-logs-tail-part2.png)<br/>[heroku-logs-tail-part3](./documentation/solved_bugs/heroku-logs-tail-part3.png)<br/>[heroku-logs-tail-part4](./documentation/solved_bugs/heroku-logs-tail-part4.png)<br/>2. Looking at these errors, the simplest solution was to reset the database by running <br/>```python3 manage.py migrate```<br/> but it didn't work per the terminal:<br/> [No migrations to apply](./documentation/solved_bugs/migrate.png) <br/>3. As it didn't work, the next step was to reset the [ElephantSQL](./documentation/solved_bugs/elephantsql-reset-btn.png) site database and run ```python3 manage.py migrate``` again which came back with these: <br/> [running-migrations-after-resetting-elephantsql-part1](./documentation/solved_bugs/running-migrations-after-resetting-elephantsqldb-part1.png)<br/> [running-migrations-after-resetting-elephantsql-part1](./documentation/solved_bugs/running-migrations-after-resetting-elephantsqldb-part2.png)<br/>4. The migration worked, so the next step was to run the server ```python3 manage.py runserver ```<br/>5. Whoops! The products data were all gone (since the ElephantSQL was reset). But the login functionality now works! The great news was that I had fixtures so I can easily run dumpdata to load the data back. But since I had reviews, I first had to create a few users, starting with creating a superadmin. Next I uploaded the fixtures in specific order (this is important as the products data need access to required three foreign keys (the first three json files below), otherwise I would have gotten another error) by running: <br/>``` python3 manage.py loaddata <json filename> ``` <br/>a) maincategory.json <br/>b) category.json <br/>c) subcategory.json <br/>d) product.json <br/> After uploading the rest of the json files, the checkout and reviews fixtures, the site was back with all the data rendering and the functionalities working as expected. <br/> **Additional note:** I could have also run ``` python3 manage.py loaddata ``` to avoid uploading the files one by one, but I wanted to avoid any potential issues with some data requiring data from other files first. I never created a profiles fixtures, for security purposes.
-| 6 | HTML Validation errors on add a product and edit a product pages in products app : **Error: Duplicate attribute id. At line 1351 column 69 id="id_image"** | This is a very interesting error, caused by conflicts between multiple languages. First, the JQuery script to change the image file uses an id of ```#new-image```. This caused a conflict with Django's forms widget clearable_file_input, <br/>````{% include "django/forms/widgets/attrs.html" %}````, which comes with a function <br/>```def clear_checkbox_id(self, name):``` <br/>```"""Given the name of the clear checkbox input, return the HTML id for it."""``` <br/>```return name + "_id"``` <br/>(see from line 438: [Github:Django/Django](https://github.com/django/django/blob/main/django/forms/widgets.py)). Because the script already uses ```#id-image```, when the file input is selected, it returns the HTML id, which resulted in HTML validation error of duplicate atttribute id. <br/><br/>**The solutions came in several steps:** <br/>1. Change the JQuery script from ``` #new-image``` to ```.new-image``` <br/>2. Change the custom_clearble_file_input.html (line 19): from ```<input id="new-image">``` to ```.new-image ``` <br/>3. We cannot leave it here because the forms.py file in the products app has a forloop that adds class attributes: ```for field_name, field in self.fields.items(): field.widget.attrs['class'] = 'border-black rounded-0'```. Left unsolved, we would just be exchanging a duplicate id error with a duplicate class error. So I deleted this forloop. <br/>4. To still have the ```border-black rounded-0``` attributes added to the add/edit a product forms, I then added these to new attributes to base.css ``` select, .form-control {border: 1px solid #000 !important; border-radius: 0 !important;}``` |
-| 7 | HTML Validation errors on bag page: **Error: Duplicate ID** and a warning of The ``` type ``` attribute is unnecessary for JavaScript resources. | This is an error that seems to be fairly left unsolved in other ecommerce projects I've seen on GitHub. The fix seems fairly daunting at first, as it points to ``` item_id ```,  which when searching for this line of code across the project can be found on contexts.py, urls.py, views.py, on webhook_handler.py, on quantity_form.html and on quantity_input_script.html. <br/><br/>After initially feeling intimidated about the potential enormity of debugging this error, solving this is actually fairly simple. <br/><br/>**Solution**: <br/>1. On quantity_form.html, from the remove link (below the form), delete ``` id ``` and move ``` remove_{{ item.item_id }} ``` inside the attribute ``` class ```, thus <br/>``` class="remove_{{ item.item_id }}" ```. <br/>2. On script below the bag.html, replace ``` var itemId ``` with ``` var itemClass ```, then replace the ``` .attr('id') ``` with ``` .attr('class') ```. <br/>3. Replace ``` var url = `/bag/remove/${itemId}/`; ``` with ``` var url = `/bag/remove/${itemClass}/`; ```. <br/>To remove the warnings, I just delete the ``` type="text/javascript" ```. |
-| 8 | HTML Validation errors on checkout page: **Error: The value of the ```for``` tag attribute of the ```label``` element must be the ID of a non-hidden form control** | **To fix this error, I took the following steps:** <br/>1. Deleted the label tag wrapping the two links to (create an account) and (login). <br/>2. I wrapped said links in a ```<p></p>``` to fix alignments for smaller device. <br/>3. I wrapped the non-link text in ```<span></span>``` to be able to add space between the texts. <br/>4. I tested that by deleting the ``` <label></label> ``` tag and the ```for="id-save-info"``` that was in the label, it will not cause stripe webhooks to stop working, that the links will still work and that a newly created account will still be saved and that there was no adverse effect to the functionalities on the checkout page. I also checked that when I tested the orders, the new orders were indeed saved in the database. <br/><br/>Additionally, when searching for a potential fix to this error, I came across an article from [CSS tricks](https://css-tricks.com/html-inputs-and-labels-a-love-story/), which says, we should not put interactive elements inside labels such as links. I left the warning of empty heading caused by the loading-spinner.|
-| 9 | **Product name field error on Django admin** when re-adding a just deleted product and **lack of defensive programming** | After I accidentally deleted a product (COSRX Aloe Soothing Sun Cream SPF 50+ PA+++ (50ml)), I realised there are two bugs I needed to fix. <br/><br/>1. The **first bug**: there was a problem with the name field on my Product model being set to ```unique=True``` since when I tried to add the same product I just deleted, the Django admin showed an error that the name already exists (even though the product was no longer in the db) and the product I was trying to add did indeed get added. Thus, even though adding again the same product was successful, I thought it best to amend the Product model because in a real life situation, products may need to be deleted and should the same products need to be added in the store again, store owners should not have to worry about a Django admin error. <br/>2. The **second bug**: the lack of defensive programming in the project, specifically on the button that allows a superadmin to delete a product. <br/><br/>**To fix these two bugs, I took the following steps**: <br/>1. I changed the name field on the product model to ```unique=False```, and ```migrate```.  <br/>2. Using a modal, I targeted the delete product buttons on the products page and on the product_detail page so that the superadmin will receive a warning prior to confirming the deletion of a product. |
-| 10 | **ValueError: invalid literal for int() with base 10: '2.5'** | I came across this bug accidentally when trying to find solutions to the JSHint validation warnings for Quantity Input Script **(products/templates/products/includes/quantity_input_script.html)**. The quantity form in product_detail.html doesn't allow the input of floats (as is expected). But in bag.html it does, so when a user tries to update a product quantity using floats, it triggers this Django error. <br/><br/>**The solution**: <br/>On bag.html, the script to update a product quantity on click ```form.submit()``` needs to be updated to ```form[0].requestSubmit()```. <br/><br/>Credit to [Igor Basuga](https://www.linkedin.com/in/igor-basuga-b2a123111/), currently a Junior Developer and a former Full Stack Software Development Tutor at [Code Institute](https://codeinstitute.net/) for the well documented solution [Debugging - a Detective Story and a Learning Experience](./documentation/solved_bugs/debugging-a-detective-story-igor-ci.pdf) to this bug. |
-| 11 | Modal in products.html works in development but not in production | After again accidentally deleting a product, this time in production, I realised that the defensive programming to prevent just this situation by using a modal works in development but not in production. <br/><br/>Since the same defensive programming is functioning successfully in product detail page, I used [Computed Diff](https://www.diffchecker.com/text-compare/) to check for any difference in the code and noticed that on products.html page, the delete a product button is [split into several lines](./documentation/solved_bugs/delete-product-button-modal-bug.png), compared to the same code and the same button on product_detail.html which is [all in one line](documentation/solved_bugs/delete-product-button-modal-bug-solved.png). Putting all the code for the delete a product button in one line solved the modal bug not working on products page in production. |
-| 12 | Heroku Build failure | Testing ... as failure traceback says **Launching...Push failed due to an unrecognized error, and we've been notified.! Please try pushing again.! If the problem persists, see https://help.heroku.com/ and provide Request ID <>. Meanwhile, there's no error showing on the terminal. Pushing again solved the bug. |
-| 13 | Unable to add new product if the product brand is not in the store yet | Shop K-Beauty is a multi-brand ecommerce store and a brand is required when adding a new product via the product management functionality.  When I tested adding a new product, I realised that a store owner can only add a product if said product's brand is already in the store. A store owner would have to add a brand via the Django admin, which is not ideal in a real life situation. To fix this, and since the code to add a brand is pretty much similar to adding a product and the custom clearable file input can also be reused, it makes sense to add the brand management functionality, starting with adding a brand. |
-| 14 | A logged in user is able to add a product to their own wishlist even if the product is already in the wishlist | To Fix this, I first passed both the product and the user_product to the query for an existing duplicate wishlist by using <br/>```Wishlist.objects.get ``` <br/> This didn't work as the GET function will raise an error if a product does not exist in the wishlist. <br/> The next solution is to use a combination of filter/exists, which solved the bug: <br/> ```existing = Wishlist.objects.filter(product=product, user_profile=user).exists() ```. Credit and thanks to Oisin from Tutor Support at Code Institute for helping me solve this bug. |
-| 15 |Discount (high to low) and Discount (low to high) sorting not working properly | First, there was a typo on the products template <br/> ```<option value="discount_asc" {% if current_sorting == 'discount_desc' %}selected{% endif %} ```. Whilst the value is "discount_asc", I made the mistake of having 'discount_desc' for the current sorting. This part was easily fixed. Second, although the sorting the products discounts started to work, there were still a few products that appeared before the discounts were sorted. I realised that there also some errors in the data for new arrivals were I added the discount as 0.00 but did not include the data for the original_price field. After adding the missing data, the sorting of discounts high to low and vice versa now both work as intended. |
-| 16 | Whilst working on my unit tests, I got an operational error when I tried to log in to production site. The error says, ``` connection to server at rogue.db.elephantsql.com (35....), port 5432 failed: Connection refused ``` | As the unit tests were nowhere near production, this was a big puzzle. After checking that all as they should be on elephantsql (postgresdb), in the config vars in Heroku, and in the env.py file, the solution was to do a manual deploy from Heroku dashboard (deploy tab). |
-| 17 | 404 error when an admin deletes a product at the store when said product is also in the shopping bag | To document the deleting a product at the store feature, I added a test product successfully and was redirected to the product detail page. This time, the product that I added has sizes and to also test this, I added the product to the shopping bag. I then decided to test deleting the newly added product which immediately resulted in a 404 error. As DEBUG was already set to False, I couln't trace the error and also could not login to Django admin. Thinking this was caused by setting the product has sizes to True, I duplicated my actions, this time testing it using the development database. The product was successfully deleted and although the 404 error occured, the error was not persistent and was resolved by a hard refresh. But to double check that the persistent error on production was not being caused by the rarely used product has sizes=True option when adding a product, I tested the full CRUD again, this time only the sizes and the product was not in the bag. The 404 error did not occur and all was back to working as expected. The immediate solution to this now is to add a warning on the delete a product modal pop up to check that the product about to be deleted is not in the bag prior to deletion. A better solution would be to add an if else statement in the delete product views but that would have to be for future development. |
-| 18 | DataError at /checkout/ value too long for type character varying(2) | When checking out a product that has sizes, I encountered this error. I checked that in my orderlineitem model (checkout app), the product_size field has the max_length set to 2, but on my product detail page, the option values are set to: <br/> ```<option value="30ml">30ml</option>``` <br/>```<option value="60ml"selected>60ml</option>```<br/>```<option value="100ml">100ml</option>```<br/>```<option value="200ml">200ml</option>```<br/>```<option value="330ml">330ml</option>```. <br/> The quick fix for now was to: <br/> i) delete all the *ml* from the option value, <br/> ii) replace the 100 with 90 (to restrict it to max length of 2), <br/> iii) delete the remaining 200 and 300 option values. <br/>After retesting, I was able to checkout successfully buying a product that has a size. But this should be fixed properly in the next development, especially as a 30ml product will have a different price point compared to a 60ml item. I realised that I should either not have included the product_size field in the orderlineitem model but in the beginning of the development, I thought I was going to include providing the shoppers the option to choose sizes. At this rate, I didn't want to have to make the changes to the product pricing based on the size selected as that would require a longer development time. |
+&nbsp;
+
+#### Buttons and links
+| Testing | Expected Outcome | Steps | Results |
+|--------|---------|---------|---------|
+| NAVBAR |
+| Logo | Logo link brings you to the home page | Clicked logo link when on spell detail page | PASS |
+| Magic Categories | Magic Categories dropdown features a list of categories | Clicked Magic Categories button | PASS |
+| Magic Categories | Clicking the categories links will bring you to a page with all spells relating to that category | Added spells pertaining to each category, CLicked various categories, each time the page rendered spells that had been tagged with that category | PASS |
+| Add Spell | Add a Spell brings you to a page where you can post a spell | Clicked Add a spell in Nabvar | PASS |
+| Home | Home button takes you to the home page | Clicked Home in Nabvar | PASS |
+| Sign In | Sign In takes you to a sign in page |  Clicked Sign In in Nabvar |PASS |
+| Register | Register takes you to a register page |  Clicked Register in Nabvar |PASS |
+| Logout | Logout takes you to a logout page |  Clicked Logged Out in  Nabvar |PASS |
+| HOMEPAGE |
+| Spell Title | Spell Title takes you to the spell detail page | Clicked Spell Title in home page | PASS |
+| Footer |
+| Fontawesome icons | Clicking Fontawesome icons opens the respective page in a new tab, LinkedIN and Github are linked to my own pages | Clicked each icon | PASS |
+| Footer Logo | Footer Logo link brings you to the home page | Clicked footer logo | PASS |
+| ADD A SPELL PAGE |
+| Post | Clicking the post button on a valid form publishes the spell to the home page | Clicked the Post button on a valid form | PASS |
+| SPELL DETAIL PAGE |
+| Likes and comments favicons |
+| Heart Favicon and counter | Heart Favicon changes to all black if you click and counter increases by 1 | Clicked on favicon | PASS |
+| Heart Favicon and counter | Heart Favicon changes to black outline if you 'unlike' and counter decreases by 1 | Clicked on favicon | PASS |
+| Heart Favicon and counter (Home page) | Heart Favicon appears all black only for the spells you have liked from the spell detail page and counter in showing and increasing/decreasing | Liked multiple random spells and checked on home page which ones were black and what count they had  | PASS |
+| Comment Favicon and counter | Comment favicon appears on home page and spell detail page with a count denoting how many comments have been made on each post. Counter increases/decreases accordingly | Added and deleted comments | PASS |
+| Edit and delete buttons | Edit and delete buttons only appear for a spell you have created |  Created a spell under one username - buttons appear, logged out and logg in as a different user - buttons do not appear on the same post , but do appear when I post a new spell with the 2nd user | PASS |
+| EDIT A SPELL PAGE |
+| Edit | Edit button brings you to edit a spell page | clicked on edit button | PASS |
+| DELETE A SPELL PAGE |
+| Delete | Delete button brings you to delte a spell page | clicked on delete button | PASS |
+|COMMENTS |
+| Post (COMMENTS)| Post button posts a comment and you stay on the same page | Clicked Post button after commenting in box | PASS | 
+| Edit (COMMENTS)| Edit button pulls your comment into the body for you to re-edit edit a comment page | clicked on edit button | PASS |
+| Update button (COMMENTS) | Comment is updated, user is brought to the home page | Posted a comment, edited it and pressed the update button | PASS |
+| Delete (COMMENTS)|  Delete button brings you to the delete comment page  | clicked on delete button | PASS |
+| 2nd Delete button (COMMENTS) | Comment is deleted and user is brough to the home page | Created and deleted a comment | PASS |
+
+&nbsp;
+
+### Hover features 
+| Testing | Expected Outcome | Steps | Results |
+|--------|---------|---------|---------|
+| HOME PAGE |
+| NAVBAR |
+| Logo | Logo | -
+| Magic Categories | Magic Categories button changes color when hovered over | hovered over dropdown button | PASS |
+| Home | Home button changes color when hovered over | hovered over home button | PASS |
+| Add Spell | Add Spell changes color when hovered over | hovered over Add Spell | PASS |
+| Sign In | Sign In changes color when hovered over | hovered over Sign In  PASS |
+| Register | Register changes color when hovered over | hovered over Register | PASS |
+| Logout | Logout changes color when hovered over | hovered over Logout | PASS |
+| SPELL DISPLAYS |
+| Spell Title |  Spell Title changes color when hovered over | hovered over Spell Title | PASS |
+| SPELL DETAIL PAGE |
+| Edit | Post button changes color when hovered over | hovered over edit button | PASS |
+| Delete | Delete button changes color when hovered over | hovered over delete | PASS |
+|COMMENTS |
+| Post (COMMENTS)| Post button changes color when hovered over | hovered over Post button | PASS |
+| Update (COMMENTS) | Update button changes color when hovered over | hovered over Update button |PASS 
+| Delete (COMMENTS)|  Delete button changes color when hovered over | hovered over delete button | PASS |
+| 2nd Delete button (COMMENTS) | Delete button changes color when hovered over | hovered over delete button | PASS |
+| ADD A SPELL PAGE |
+| Post | Post button changes color when hovered over | hovered over Post button | PASS |
+| EDIT A SPELL PAGE |
+| Update | Update button changes color when hovered over | hovered over Update button | PASS |
+| Delete | Delete button changes color when hovered over | hovered over Delete button | PASS |
+| SIGN IN PAGE |
+| Sign In | Sign In changes color when hovered over | hovered over Sign In | PASS |
+| REGISTER PAGE |
+| Register | Register changes color when hovered over | hovered over Register | PASS |
+| LOGOUT PAGE |
+| Logout | Logout changes color when hovered over | hovered over Logout | PASS |
+
+&nbsp;
+
+#### ERROR PAGES 
+| Testing | Expected Outcome | Steps | Results |
+|--------|---------|---------|---------|
+| 404 |  404 Error page appears when page request does not exist | entered /help at the end of the http | PASS
+| 500 | 500 Error page appears when there is a server error | Unable to test server error|
+| 403 | 403 Error page appears when user tries to acces a page they are not allowed | Added edit_comment/1 to end of hhtp address when signed in as a different user than the author of the comment | PASS |
+
+&nbsp;
+
+#### FORMS 
+
+#### ADD A SPELL
+| Testing | Expected Outcome | Steps | Results |
+|--------|---------|---------|---------|
+| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
+| Form Validation TITLE | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
+| Form Validation TITLE AND CONTENT | Post Will be uploaded and user returned to homepage, default category will be general| Try to submit only title and content | PASS |
+| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
+| COMMENTS |
+| Post (COMMENTS)| Post button posts a comment and you stay on the same page | Clicked Post button after commenting in box | PASS |
+
+&nbsp;
+
+### FORM VIEWS 
+| Testing | Expected Outcome | Steps | Results |
+|--------|---------|---------|---------|
+| Posts display on home page |
+| Title | Title appears on card on home page | Added a ttile to the form | PASS |
+| Description(spell overview -if any) | Description(spell overview -if any)appears on card on home page | Added a description to the form| PASS |
+| Likes icon and count | Likes icon and count appear on card on home page | like a post | PASS |
+| Comments icon and count | Comments icon and count appear on card on home page | comment on a post | PASS |
+| Creator | Creator name is posted depending on who has written the spell | created different spells using different loggins | PASS |
+| Posted on | Posted on appears on the card and is true to time and date posted | posted a spell | PASS |
+| Posts display on Spell Detail page |
+| Title | Title appears on card on spell detail page | Added a ttile to the form | PASS |
+| Description(spell overview -if any) | Description(spell overview -if any)appears on card on spell detail page | Added a description to the form| PASS |
+| Likes icon and count | Likes icon and count appear in correct sectionon spell detail page | like a post | PASS |
+| Comments icon and count | Comments icon and count appear in correct sectionon spell detail page | comment on a post | PASS |
+| Creator | Creator name is posted depending on who has written the spell | created different spells using different loggins | PASS |
+| Posted on | Posted on appears on spell detail and is true to time and date posted | posted a spell | PASS |
+| Items needed | Items needed  appear in correct section on spell detail page | added items needed| PASS |
+| Content | Items needed appear in correct section on spell detail page| added content | PASS |
+
+&nbsp;
+
+#### Messaages: PASS
+| Testing | Expected Outcome | Steps | Results |
+|--------|---------|---------|---------|
+| SIGN IN etc |
+| Sign In | Sign In message appears in banner |  Signed In  PASS |
+| Register | Register message appears in banner |  Registered as new User | PASS |
+| Logout | Logout message appears in banner |  Logged out | PASS |
+| SPELLS|
+| Add Spell | Your Spell was deleted message appears | Added a spell | PASS |
+| Edit Spell | Your Spell was edited message appears | Edited a spell | PASS |
+| Delete Spell | Your Spell was deleted message appears | Deleted a spell | PASS |
+| COMMENTS |
+| Add Comment | Your Comment was deleted message appears | Added a comment | PASS |
+| Edit Comment | Your Comment was edited message appears | Edited a comment | PASS |
+| Delete Comment | Your Comment was deleted message appears | Deleted a comment | PASS |
+
+&nbsp;
+
+
+#### Responsiveness 
+| Testing | Results |
+|--------|---------|
+| Navbar - goes to burger | PASS |
+| footer - change to m-0 around social fontawesome icons | PASS |
+| Home Page - fully responsive | PASS |
+| Spell Detail Page | PASS |
+| Add Spell | PASS |
+| Edit Spell | PASS |
+| Delete Spell | PASS |
+| Edit Comment  | PASS |
+| Delete Comment | PASS |
+| Categories page | PASS |
+| 500 | PASS | 
+| 403 | PASS | 
+| 404 | PASS | 
+
+| Register | PASS |
+| Loggout | PASS |
+| Login | PASS |
+
+
+&nbsp;
+
+## Code Validation
+
+### HTML
+Wc3 HTML - All pages pass without error apart from Add Spell(see below)
+
+Errors coming from Summernote's code regarding the summernote widget - I did remove the widgets and this solved the problem but then the form would not register things like a new line, bullet points etc. So I've decided to add it back as otherise the posts could end up affectign the UX terribly. 
+
+Most of the errors are from the same issues that are repeated with each form but I set the width to 100% in settings.py to make it responsive and that added another error but that is the only solution I found. 
+
+### PYTHON
+Pycodestyle? - pep 8 replacement
+
+Pep8CI - all files pass without error
+
+Conflicts arise with pythonchecker and imported python linter in terminal. I've gone with what the terminal has suggested.
+
+### CSS 
+Jigsaw Wc3 validation - passes without error
+
+&nbsp;
+
+### Lighthouse 
+
+lighthouse scores can be found here 
+[Lighthouse](/docs/lighthouse/dt-add-spell.png)
+[Lighthouse](/docs/lighthouse/dt-categories.png)
+[Lighthouse](/docs/lighthouse/dt-categories.png)
+[Lighthouse](/docs/lighthouse/dt-home.png)
+[Lighthouse](/docs/lighthouse/dt-loggout.png)
+[Lighthouse](/docs/lighthouse/mob-add-spell.png)
+[Lighthouse](/docs/lighthouse/dt-loggout.png)
+[Lighthouse](/docs/lighthouse/home-mobile-lh.png)
+[Lighthouse](/docs/lighthouse/mob-categories.png)
+[Lighthouse](/docs/lighthouse/dt-loggout.png)
+[Lighthouse](/docs/lighthouse/mob-loggout.png)
+[Lighthouse](/docs/lighthouse/mob-register.png)
+[Lighthouse](/docs/lighthouse/mob-spell-detail.png)
+
+
+
+
+Return to [README.md](https://github.com/rachel-o-donnell/the-witchs-cauldron/blob/main/README.md) 
+
+#### Messaages: PASS
+| Testing | Expected Outcome | Steps | Results |
+|--------|---------|---------|---------|
+| SIGN IN etc |
+| Sign In | Sign In message appears in banner |  Signed In  PASS |
+| Register | Register message appears in banner |  Registered as new User | PASS |
+| Logout | Logout message appears in banner |  Logged out | PASS |
+| Items|
+| Add Items | Your Item was deleted message appears | Added an Item | PASS |
+| Edit Items | Your Item was edited message appears | Edited an Item | PASS |
+| Delete Items | Your Item was deleted message appears | Deleted an Item | PASS |
+| FAQ |
+| Add FAQ | Your Comment was deleted message appears | Added a comment | PASS |
+| Edit FAQ | Your Comment was edited message appears | Edited a comment | PASS |
+| Delete FAQ | Your Comment was deleted message appears | Deleted a comment | PASS |
