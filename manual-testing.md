@@ -12,7 +12,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
 | Logo | Logo link brings you to the home page | Clicked logo link when on different pages | PASS | PASS|
-| Searchbar | Searching a title or description of an item will bring up the results of the search | Searched for various titles, keywords | | PASS
+| Searchbar | Searching a title or description of an item will bring up the results of the search | Searched for various titles, keywords | PASS | PASS
 | Home | Home button takes you to the home page | Clicked Home in Nabvar on various pages | PASS |  PASS |
 | Items | Items dropdown features a list of categories | Clicked Categories button | PASS | PASS |
 | Categories | Clicking the categories links will bring you to a page with all items relating to that category | Clicked all categories, each time the page rendered Items that had been tagged with that category | | PASS |
