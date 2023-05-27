@@ -28,7 +28,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | Enquiries | clicking this brings admin to view all the enquires people have made from the contact form | Clicked link| PASS | PASS |
 | FAQ | clicking this brings you to add a FAQ page | Clicked link| PASS | PASS |
 | Cart icon | clicking this brings you to the cart page | PASS | PASS |
-| Cart amount| Adding items to your cart displays value on the navbar | added items to cart | PASS |
+| Cart amount| Adding items to your cart displays value on the navbar | added items to cart | PASS | PASS |
 
 #### HOME PAGE
 | Testing | Expected Outcome | Steps | Hover | Results |
