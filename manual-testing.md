@@ -31,11 +31,19 @@ Manual tests were applied as I was building features to ensure all features adde
 | Fontawesome icons | Clicking Fontawesome icons opens the respective page in a new tab, LinkedIN and Github are linked to my own pages | Clicked each icon | PASS |
 | Contact Us | Clicking link opens the contact form page | clicked link |  PASS |
 | FAQ | Clicking link opens the FAQ page | clicked link |  PASS |
-
 | Mailchimp | Subscribing should add you to mailchimp email | added email and clicked subscribe , checked if the mailchimp user number increased | PASS |
 | Irish Wildlife Trust Logo | Clicking Logo link brings you to the IWT.ie page | Clicked logo | PASS |
 | Footer Logo | Footer Logo link brings you to the home page | Clicked footer logo | PASS |
 | ITEMS PAGE |
+| see reviews page |
+| no reviews page |
+| add reviews page |
+ADMIN
+| Add Items page |
+| Edit Items page |
+| Delete Items page |
+
+
 | Post | Clicking the post button on a valid form publishes the spell to the home page | Clicked the Post button on a valid form | PASS |
 | SPELL DETAIL PAGE |
 | Likes and comments favicons |
@@ -186,12 +194,37 @@ Manual tests were applied as I was building features to ensure all features adde
 ### HTML
 Wc3 HTML - All pages pass without error
 
+| Home page |
+| Items page |
+| see reviews page |
+| no reviews page |
+| add reviews page |
 
-CART.HTML WITH ITEMS 
-CART EMPTY HTML 
-Contact.html
-Add Items 
+| Items page ADMIN |
+| Edit Items page |
+| Delete Items page |
+| Commissions page |
 
+| Login page |
+| Loggout page |
+| Register page |
+| My Profile page |
+| Store Management page | PASS |
+| ADD FAQ page |
+| ADMIN Enquiries page |
+| CART.HTML WITH ITEMS | PASS |
+| CART EMPTY HTML | PASS |
+| Contact.html | PASS |
+| Enquiries.html |
+| Faq page |
+| add Faq page |
+| edit Faq page |
+| delete FAq page |
+
+
+
+
+CRUD FEATURES FAQS | Admin can create, read update and delete a FAQ | PASS |
 ### PYTHON
 Pycodestyle? - pep 8 replacement
 
