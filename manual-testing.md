@@ -65,19 +65,29 @@ Cart
 |--------|---------|---------|---------|---------|
 | extra info |
 | see reviews page |
-| no reviews page |
-| add reviews page |
-|Quantity button | add and minus buttons work |
-|Quantity button | cannot add -numbers or more than 99 items | 
-|Update button |  | 
-|Delete button |  | 
-| Continue shopping |
-| Add to cart |
+| no reviews page | 
+| add reviews page | Pressing add review renders the review form | pressed the add review button | PASS |
+|Quantity button | add and minus buttons work | pressed plus and minus buttons | PASS |
+|Quantity button disabled | minus button disables when item is at 1 , plus disable when items are at 99 | pressed plus and minus buttons | PASS |
+|Quantity input negative numbers | cannot add negative numbers - user is prompted to correct their input | Entered -1 into input box | PASS |
+|Quantity input over 99 items | cannot add more than 99 items to cart - user is prompted to correct their input | Entered 100 into input box | | FAIL |
+|Update button | MISSING  | 
+|Delete button | MISSING | 
+| Continue shopping | clicking brings to all items page | clicked button | PASS |
+| Add to cart | Adds item with quantity to cart
 | ADMIN EXTRAS |
 | ACCESS| Can only be accessed by Admin |
 | Add Items page |
 | Edit Items page |
 | Delete Items page |
+
+Mini cart pop up 
+| displays summary of cart items | 
+| Free delivery prompt | If free delivery threshold isnt met message is displayed with how much more to spend to get free delivery | 
+| Free delivery prompt not displaying | When threshold is met no message is displayed | 
+| Go to secure checkout button |
+
+| Does not display when on x page |
 
 #### COMISSIONS PAGE 
 | Testing | Expected Outcome | Steps | Hover | Results |
@@ -279,7 +289,7 @@ Cart
 
 &nbsp;
 
-#### Messages: PASS
+#### Toasts Messages: PASS
 | Testing | Expected Outcome | Steps | Results |
 |--------|---------|---------|---------|
 | SIGN IN etc |
@@ -295,9 +305,12 @@ Cart
 | Edit Faq| Your Comment was edited message appears | Edited a comment | PASS |
 | Delete Faq | Your Comment was deleted message appears | Deleted a comment | PASS |
 | CART |
-| Add Item to cart | Your Comment was deleted message appears | Added a comment | PASS |
-| Update quantity Item in cart| Your Comment was edited message appears | Edited a comment | PASS |
-| Delete an Item in cart | Your Comment was deleted message appears | Deleted a comment | PASS |
+| Add Item to cart | Item added to cart appears with a summary of how many and a cart summary | Added multiple Items to cart | PASS |
+| Update quantity Item - item page | Your Comment was edited message appears | Updated cart amount from item detail page  |  |
+| Update quantity Item in cart - cart page | Your cart was edited message appears | Updated cart amount from cart page | |
+|Quantity input negative numbers | cannot add negative numbers | PASS |
+| Delete an Item in cart - item page | Your Comment was deleted message appears | Deleted an item | PASS |
+| Delete an Item in cart - cart page| Your Item was deleted message appears | Deleted an item | PASS |
 | COMMISSSIONS |
 | Add commission | Your Comment was deleted message appears | Added a comment | PASS |
 | CONTACT |
@@ -337,14 +350,17 @@ Wc3 HTML - All pages pass without error
 
 | Home page |
 | Items page |
+| Items page ADMIN | PASS |
+| Items page ADMIN | PASS |
+| Items detail page |
 | see reviews page |
 | no reviews page |
 | add reviews page with image
 | add reviews page without image
 | add reviews page with featured box ticked
-| add reviews page without feature tick
-| Items page ADMIN |
-| Edit Items page |
+| add reviews page without feature tick|
+
+| Edit Items page | FAIL | Items have been updated message |
 | Delete Items page |
 | Commissions page |
 
