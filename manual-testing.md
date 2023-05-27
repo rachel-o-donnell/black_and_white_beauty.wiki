@@ -5,81 +5,91 @@
 Manual tests were applied as I was building features to ensure all features added were as fully finished as needed at their respective stages. Any bugs found were either dealt with immediately or noted in READme for future fixing. Validators of affected/changed files /pages were rechecked after each bug fix after initial validation had begun
 
 &nbsp;
-### Hover Category Column expectations and steps : button changes color when hovered over | hovered over Post button 
+### Hover Category Column expectations and steps : button changes color or adds an underline when hovered over and/or curser changes | hovered over Post button 
 
 
 #### NAVBAR 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
-| Logo | Logo link brings you to the home page | Clicked logo link when on different pages | PASS |
-| Searchbar | Searching a title or description of an item will bring up the results of the search | Searched for various titles, keywords | PASS |
-| Home | Home button takes you to the home page | Clicked Home in Nabvar on various pages | PASS |
-| Items | Items dropdown features a list of categories | Clicked Categories button | PASS |
-| Categories | Clicking the categories links will bring you to a page with all items relating to that category | CLicked various categories, each time the page rendered spells that had been tagged with that category | PASS |
-| Commissions | Clicking the Commissions links will bring you to a page with all commissions content| CLicked link and the page rendered the commissions | PASS |
-| account icon | Gives a list of options to the user and added options to admin | Clicked Account icon | PASS |
-| Log In | Sign In takes you to a sign in page |  Clicked Sign In in Nabvar |PASS |
-| Register | Register takes you to a register page |  Clicked Register in Nabvar |PASS |
-| Logout | Logout takes you to a logout page |  Clicked Logged Out in  Nabvar |PASS |
-| My Profile | Gives a list of options to the user and added options to admin | Clicked Account icon | PASS |
-|ADMIN |
-| Store Management | clicking this brings you to add an item page | Clicked link| PASS |
-| Enquiries | clicking this brings admin to view all the enquires people have made from the contact form | Clicked link| PASS |
-| FAQ | clicking this brings you to add a FAQ page | Clicked link| PASS |
-Cart
-| Cart icon | clicking this brings you to the cart page |
-| Cart amount| Adding items to your cart displays value on the navbar | 
+| Logo | Logo link brings you to the home page | Clicked logo link when on different pages | PASS | PASS|
+| Searchbar | Searching a title or description of an item will bring up the results of the search | Searched for various titles, keywords | | PASS
+| Home | Home button takes you to the home page | Clicked Home in Nabvar on various pages | PASS |  PASS |
+| Items | Items dropdown features a list of categories | Clicked Categories button | PASS | PASS |
+| Categories | Clicking the categories links will bring you to a page with all items relating to that category | Clicked all categories, each time the page rendered Items that had been tagged with that category | | PASS |
+| Commissions | Clicking the Commissions links will bring you to a page with all commissions content| CLicked link and the page rendered the commissions | PASS | PASS |
+| account icon | Gives a list of options to the user and added options to admin | Clicked Account icon as user | |
+|||Clicked Account icon as admin | PASS |  PASS |
+| Log In | Sign In takes you to a sign in page |  Clicked Sign In | PASS | PASS |
+| Register | Register takes you to a register page |  Clicked Register in Nabvar | | PASS |
+| Logout | Logout takes you to a logout page |  Clicked Logged Out in Nabvar | PASS | PASS |
+| My Profile | Brings user to their profile page| Clicked my profile | PASS | PASS |
+|ADMIN EXRAS |
+| Store Management | clicking this brings you to add an item page | Clicked link| PASS | PASS |
+| Enquiries | clicking this brings admin to view all the enquires people have made from the contact form | Clicked link| PASS | PASS |
+| FAQ | clicking this brings you to add a FAQ page | Clicked link| PASS | PASS |
+| Cart icon | clicking this brings you to the cart page | PASS | PASS |
+| Cart amount| Adding items to your cart displays value on the navbar | added items to cart | PASS |
 
 #### HOME PAGE
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
-| Shop the gallery | clicking this button takes you to all the items in the store | Clicked button | PASS |
+| Shop the gallery | clicking this button takes you to all the items in the store | Clicked button | PASS | PASS |
 
 #### FOOTER
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
-| Fontawesome icons | Clicking Fontawesome icons opens the respective page in a new tab, LinkedIN and Github are linked to my own pages | Clicked each icon | PASS |
-| Contact Us | Clicking link opens the contact form page | clicked link |  PASS |
-| FAQ | Clicking link opens the FAQ page | clicked link |  PASS |
-| Sitemap /privacy policy | Clicking link opens the FAQ page | clicked link |  PASS |
-| Mailchimp | Subscribing should add you to mailchimp email | added email and clicked subscribe , checked if the mailchimp user number increased | PASS |
-| Irish Wildlife Trust Logo | Clicking Logo link brings you to the IWT.ie page | Clicked logo | PASS |
-| Footer Logo | Footer Logo link brings you to the home page | Clicked footer logo | PASS |
+| Fontawesome icons | Clicking Fontawesome icons opens the respective page in a new tab, LinkedIN and Github are linked to my own pages | Clicked each icon | PASS | PASS | PASS |
+| Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
+| FAQ | Clicking link opens the FAQ page | clicked link |  PASS | PASS |
+| Sitemap /privacy policy | Clicking link opens the FAQ page | clicked link |   | PASS |
+| Mailchimp | Subscribing should add you to mailchimp email | added email and clicked subscribe , checked if the mailchimp user number increased | PASS | PASS |
+| Irish Wildlife Trust Logo | Clicking Logo link brings you to the IWT.ie page | Clicked logo | PASS | PASS |
+| Footer Logo | Footer Logo link brings you to the home page | Clicked footer logo | PASS | PASS |
 
 #### ITEMS PAGE 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
-| header displays the correct label |
-| cards display correct info |
-| Clicking on image field |
-| sort by |
-| Back to top 
+| header displays the correct label |  |  | 
+| cards display correct info | cards display correct info | added item | | 
+| Clicking on image field | brings you to item detail page | clicked image | PASS | PASS |
+| category field | clicking link renders that category page | clicked link | PASS | PASS |
+| sort by | clicking renders drop down | clicked | PASS | - |
+| sort by choices | clicking choices orders the view from low to high price or vice versa | clicked | PASS | PASS |
+| Back to top | Clicking brings you to the top of the page | Clicked | PASS | PASS |
 | ADMIN EXTRAS |
 | ACCESS| Can only be accessed by Admin |
-| Add Items page |
-| Edit Items page |
-| Delete Items page |
+| Edit | clicking brings you to Edit Items page | clicked |  PASS | PASS |
+| Delete | clicking renders a confirmation/delete pop up | clicked  | PASS | PASS |
 
 #### ITEMS DETAIL PAGE
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
-| extra info |
-| see reviews page |
-| no reviews page | 
-| add reviews page | Pressing add review renders the review form | pressed the add review button | PASS |
-|Quantity button | add and minus buttons work | pressed plus and minus buttons | PASS |
-|Quantity button disabled | minus button disables when item is at 1 , plus disable when items are at 99 | pressed plus and minus buttons | PASS |
-|Quantity input negative numbers | cannot add negative numbers - user is prompted to correct their input | Entered -1 into input box | PASS |
-|Quantity input over 99 items | cannot add more than 99 items to cart - user is prompted to correct their input | Entered 100 into input box | | FAIL |
-|Update button | MISSING  | 
-|Delete button | MISSING | 
-| Continue shopping | clicking brings to all items page | clicked button | PASS |
-| Add to cart | Adds item with quantity to cart
+| extra info displayed | - | 
+| reviews button | clicking renders reviews page | clicked | PASS | PASS |
+| add reviews button | Pressing add review renders the review form | pressed the add review button | PASS | PASS |
+| Quantity button | add and minus buttons work | pressed plus and minus buttons | PASS | PASS |
+| Quantity button disabled | minus button disables when item is at 1 , plus disable when items are at 99 | pressed plus and minus buttons | PASS | PASS |
+|Quantity input negative numbers | cannot add negative numbers - user is prompted to correct their input | Entered -1 into input box | PASS | PASS |
+|Quantity input over 99 items | cannot add more than 99 items to cart - user is prompted to correct their input | Entered 100 into input box | PASS | FAIL |
+|Update button | MISSING  | DOES IT NEED TO BE HERE OR JUST IN THE CART???
+|Delete button | MISSING |  DOES IT NEED TO BE HERE OR JUST IN THE CART???
+| Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
+| Add to cart | Adds item with quantity to cart | added various quantities of items to cart | PASS | PASS |
 | ADMIN EXTRAS |
 | ACCESS| Can only be accessed by Admin |
-| Add Items page |
-| Edit Items page |
-| Delete Items page |
+| Edit Items button | Clicking renders Edit Items page |  clicked button | PASS | PASS |
+| Delete Items | Clicking renders Delete Items page | clicked button | PASS | PASS |
+
+#### REVIEWS PAGE
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| Image displayed if added |
+
+
+
+#### NO REVIEWS PAGE
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------| 
 
 Mini cart pop up 
 | displays summary of cart items | 
@@ -157,9 +167,10 @@ Mini cart pop up
 | Dropdown menu |
 | Select Image has prompt|
 | Select Image Adds filename |
-| Featured Button |
-| Submit button |
-| Cancel Button |
+| Featured Button has prompt  | FAIL WRONG STYLING 
+| Featured tick box | ticking this publishes review to site  otherwise renders in django admin | PASS | FAIL | 
+| Submit button |clicking bring submits review, review renders in correct area | clicked | PASS | PASS |
+| Cancel Button | clicking bring back to home page | clicked | PASS | PASS |
 
 7&nbsp;
 &nbsp;
@@ -167,15 +178,25 @@ Mini cart pop up
 ### REVIEW FORM VIEW: REVIEWS
 | Testing | Expected Outcome | Steps | Results | Hover |
 |--------|---------|---------|---------|---------|
-| Review form submissions are rendered for correct item |
-| appear by date time |
-| All fields are displayed |
+| Review form submissions are rendered for correct item | PASS | 
+| header displays the correct label | Reviews header should match the item | clicked on reviews | PASS | PASS | 
+| appear by Oldest to newest | PASS |
+| All fields are displayed | - | added a review | 
+| Featured tick box | ticking this publishes review to site  otherwise renders in django admin | PASS | FAIL | 
 | ADMIN EXTRAS |
 | ACCESS| Can only be accessed by Admin |
-| Delete Review page |
+| Delete Review page | PASS | PASS |
+| Back to top button | Only displays is there are reviews | Looked at items with and without views | PASS | PASS | 
 
-
+| REVIEWS TOAST MESSAGES |
+| ADD review| Item added message appears | Added review | PASS |
+| Delete review | Your Item was deleted message appears | Deleted a spell | PASS  | 
+| Delete review | Only accesible to Admin |
 7&nbsp;
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&START HERE 
+
 #### CONTACT FORM
 | Testing | Expected Outcome | Steps | Results | Hover |
 |--------|---------|---------|---------|--------|
@@ -297,9 +318,9 @@ Mini cart pop up
 | Register | Register message appears in banner |  Registered as new User | PASS |
 | Logout | Logout message appears in banner |  Logged out | PASS |
 | ITEMS|
-| ADD Item | Your Spell was deleted message appears | Added a spell | PASS |
-| Edit item | Your Spell was edited message appears | Edited a spell | PASS |
-| Delete item| Your Spell was deleted message appears | Deleted a spell | PASS |
+| ADD Item | Item added message appears | Added a spell | PASS |
+| Edit item | Your Item was edited message appears | Edited a spell | PASS |
+| Delete item| Your Item was deleted message appears | Deleted a spell | PASS  |
 | FAQS |
 | Add Faq | Your Comment was deleted message appears | Added a comment | PASS |
 | Edit Faq| Your Comment was edited message appears | Edited a comment | PASS |
@@ -314,7 +335,7 @@ Mini cart pop up
 | COMMISSSIONS |
 | Add commission | Your Comment was deleted message appears | Added a comment | PASS |
 | CONTACT |
-| REVIEWS |
+
 
 &nbsp;
 
