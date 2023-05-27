@@ -112,8 +112,8 @@ ADMIN
 
 #### FORMS 
 
-#### ADD A SPELL
-| Testing | Expected Outcome | Steps | Results |
+#### ADD An Item 
+| Testing | Expected Outcome | Steps | Contact form | Add Item Form | FAQ form |Checkout form | Results |
 |--------|---------|---------|---------|
 | Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
 | Form Validation TITLE | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
