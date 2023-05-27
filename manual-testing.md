@@ -10,16 +10,20 @@ Manual tests were applied as I was building features to ensure all features adde
 | Testing | Expected Outcome | Steps | Results |
 |--------|---------|---------|---------|
 | NAVBAR |
-| Logo | Logo link brings you to the home page | Clicked logo link when on spell detail page | PASS |
-| Magic Categories | Magic Categories dropdown features a list of categories | Clicked Magic Categories button | PASS |
-| Magic Categories | Clicking the categories links will bring you to a page with all spells relating to that category | Added spells pertaining to each category, CLicked various categories, each time the page rendered spells that had been tagged with that category | PASS |
+| Logo | Logo link brings you to the home page | Clicked logo link when on different pages | PASS |
+| Searchbar | Magic Categories dropdown features a list of categories | Clicked Magic Categories button | PASS |
+| Categories | Clicking the categories links will bring you to a page with all spells relating to that category | Added spells pertaining to each category, CLicked various categories, each time the page rendered spells that had been tagged with that category | PASS |
 | Add Spell | Add a Spell brings you to a page where you can post a spell | Clicked Add a spell in Nabvar | PASS |
 | Home | Home button takes you to the home page | Clicked Home in Nabvar | PASS |
-| Sign In | Sign In takes you to a sign in page |  Clicked Sign In in Nabvar |PASS |
+| Log In | Sign In takes you to a sign in page |  Clicked Sign In in Nabvar |PASS |
 | Register | Register takes you to a register page |  Clicked Register in Nabvar |PASS |
 | Logout | Logout takes you to a logout page |  Clicked Logged Out in  Nabvar |PASS |
 | HOMEPAGE |
-| Spell Title | Spell Title takes you to the spell detail page | Clicked Spell Title in home page | PASS |
+| account icon | Gives a list of options to the user and added options to admin | Clicked Account icon | PASS |
+| Log In | Sign In takes you to a sign in page |  Clicked Sign In in Nabvar |PASS |
+| Register | Register takes you to a register page |  Clicked Register in Nabvar |PASS |
+| Logout | Logout takes you to a logout page |  Clicked Logged Out in  Nabvar |PASS |
+| | Gives a list of options to the user and added options to admin | Clicked Account icon | PASS |
 | Footer |
 | Fontawesome icons | Clicking Fontawesome icons opens the respective page in a new tab, LinkedIN and Github are linked to my own pages | Clicked each icon | PASS |
 | Footer Logo | Footer Logo link brings you to the home page | Clicked footer logo | PASS |
@@ -172,11 +176,13 @@ Manual tests were applied as I was building features to ensure all features adde
 ## Code Validation
 
 ### HTML
-Wc3 HTML - All pages pass without error apart from Add Spell(see below)
+Wc3 HTML - All pages pass without error
 
-Errors coming from Summernote's code regarding the summernote widget - I did remove the widgets and this solved the problem but then the form would not register things like a new line, bullet points etc. So I've decided to add it back as otherise the posts could end up affectign the UX terribly. 
 
-Most of the errors are from the same issues that are repeated with each form but I set the width to 100% in settings.py to make it responsive and that added another error but that is the only solution I found. 
+CART.HTML WITH ITEMS 
+CART EMPTY HTML 
+Contact.html
+Add Items 
 
 ### PYTHON
 Pycodestyle? - pep 8 replacement
