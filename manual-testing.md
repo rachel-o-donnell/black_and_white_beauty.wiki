@@ -200,7 +200,6 @@ Wc3 HTML - All pages pass without error
 | see reviews page |
 | no reviews page |
 | add reviews page |
-
 | Items page ADMIN |
 | Edit Items page |
 | Delete Items page |
