@@ -20,19 +20,23 @@ Manual tests were applied as I was building features to ensure all features adde
 | account icon | Gives a list of options to the user and added options to admin | Clicked Account icon as user | |
 |||Clicked Account icon as admin | PASS |  PASS |
 | Log In | Sign In takes you to a sign in page |  Clicked Sign In | PASS | PASS |
-| Register | Register takes you to a register page |  Clicked Register in Nabvar | | PASS |
+| Register | Register takes you to a register page |  Clicked Register in Nabvar | PASS | PASS |
 | Logout | Logout takes you to a logout page |  Clicked Logged Out in Nabvar | PASS | PASS |
 | My Profile | Brings user to their profile page| Clicked my profile | PASS | PASS |
 |ADMIN EXRAS |
 | Store Management | clicking this brings you to add an item page | Clicked link| PASS | PASS |
 | Enquiries | clicking this brings admin to view all the enquires people have made from the contact form | Clicked link| PASS | PASS |
 | FAQ | clicking this brings you to add a FAQ page | Clicked link| PASS | PASS |
-| Cart icon | clicking this brings you to the cart page | PASS | PASS |
+| Cart icon | clicking this brings you to the cart page | Clicked link | PASS | PASS |
 | Cart amount| Adding items to your cart displays value on the navbar | added items to cart | PASS | PASS |
+| TOAST MESSAGES |
+| Sign In | Sign In message appears in banner |  Signed In  PASS |
+| Register | Register message appears in banner |  Registered as new User | PASS |
+| Logout | Logout message appears in banner |  Logged out | PASS |
 
-#### HOME PAGE
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------|
+#### HOME PAGE 
+| Testing | Expected Outcome | Steps | Hover | Results | 
+|--------|---------|---------|---------| --------- |
 | Shop the gallery | clicking this button takes you to all the items in the store | Clicked button | PASS | PASS |
 
 #### FOOTER
@@ -313,10 +317,7 @@ Mini cart pop up
 #### Toasts Messages: PASS
 | Testing | Expected Outcome | Steps | Results |
 |--------|---------|---------|---------|
-| SIGN IN etc |
-| Sign In | Sign In message appears in banner |  Signed In  PASS |
-| Register | Register message appears in banner |  Registered as new User | PASS |
-| Logout | Logout message appears in banner |  Logged out | PASS |
+
 | ITEMS|
 | ADD Item | Item added message appears | Added a spell | PASS |
 | Edit item | Your Item was edited message appears | Edited a spell | PASS |
