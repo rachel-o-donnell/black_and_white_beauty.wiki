@@ -287,7 +287,7 @@ Cart
 | Testing | Results |
 |--------|---------|
 | Navbar - goes to burger | PASS |
-| footer - change to m-0 around social fontawesome icons | PASS |
+| footer | PASS |
 | Home Page - fully responsive | PASS |
 | Spell Detail Page | PASS |
 | Add Spell | PASS |
@@ -299,7 +299,7 @@ Cart
 | 500 | PASS | 
 | 403 | PASS | 
 | 404 | PASS | 
-
+| Modals | 
 | Register | PASS |
 | Loggout | PASS |
 | Login | PASS |
@@ -377,20 +377,4 @@ lighthouse scores can be found here
 
 
 
-Return to [README.md](https://github.com/rachel-o-donnell/the-witchs-cauldron/blob/main/README.md) 
-
-#### Messaages: PASS
-| Testing | Expected Outcome | Steps | Results |
-|--------|---------|---------|---------|
-| SIGN IN etc |
-| Sign In | Sign In message appears in banner |  Signed In  PASS |
-| Register | Register message appears in banner |  Registered as new User | PASS |
-| Logout | Logout message appears in banner |  Logged out | PASS |
-| Items|
-| Add Items | Your Item was deleted message appears | Added an Item | PASS |
-| Edit Items | Your Item was edited message appears | Edited an Item | PASS |
-| Delete Items | Your Item was deleted message appears | Deleted an Item | PASS |
-| FAQ |
-| Add FAQ | Your Comment was deleted message appears | Added a comment | PASS |
-| Edit FAQ | Your Comment was edited message appears | Edited a comment | PASS |
-| Delete FAQ | Your Comment was deleted message appears | Deleted a comment | PASS |
+Return to [README.md](https://github.com/rachel-o-donnell/) 
