@@ -8,8 +8,6 @@ Manual tests were applied as I was building features to ensure all features adde
 ### Hover Category Column expectations and steps : button changes color when hovered over | hovered over Post button 
 
 
-
-
 #### NAVBAR 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
@@ -126,7 +124,7 @@ Cart
 #### FORMS 
 
 
-#### REVIEWS
+#### REVIEWS 
 #### ADD A REVIEW FORM
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
@@ -187,6 +185,7 @@ Cart
 #### FAQ FORM 
 | Testing | Expected Outcome | Steps | Results | Hover |
 |--------|---------|---------|---------|--------|
+|CRUD FEATURES FAQS | Admin can create, read update and delete a FAQ | PASS |
 | ACCESS| Can only be accessed by Admin |
 | Relevant field and labels are displayed | 
 | Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
@@ -212,18 +211,17 @@ Cart
 | N/A is displayed if not filled |
 | Posts display on FAQ page |
 | Ordered By Date | Posted on appears on spell detail and is true to time and date posted | posted a spell | PASS |
-|CRUD FEATURES FAQS | Admin can create, read update and delete a FAQ | PASS |
+
 
 #### ADD ITEM FORM 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------
 | Relevant field and labels are displayed | 
-| Category Dropdown drops | 
+| Category Dropdown | 
 | Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
 | Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
-| Form Validation With Image | Post Will be uploaded and user returned to homepage, default category will be general| Try to submit only title and content | PASS |
+| Form Validation Without Image | Item Will be added user returned to homepage, default category will be general| Try to submit only title and content | PASS |
 | Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
-| Dropdown menu |
 | Select Image has prompt|
 | Select Image Adds filename |
 | Submit button |
@@ -231,69 +229,20 @@ Cart
 
 &nbsp;
 
-### CONTACT FORM VIEW: ENQUIRIES
+### ADD ITEM VIEW: ITEMS/ CATEGORIES
 | Testing | Expected Outcome | Steps | Results | Hover |
 |--------|---------|---------|---------|---------|
-| Contact form submissions display in Admin Enquiries Page |
-| Are numbered
-| appear by date time |
+| Contact form submissions display in All Items and Relevant Categories |
 | All fields are displayed |
-| N/A is displayed if not filled |
 
 7&nbsp;
-| Post | Clicking the post button on a valid form publishes the spell to the home page | Clicked the Post button on a valid form | PASS |
-
 
 #### CHECKOUT FORM 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------
 
-| EDIT A SPELL PAGE |
-| Edit | Edit button brings you to edit a spell page | clicked on edit button | PASS |
-| DELETE A SPELL PAGE |
-| Delete | Delete button brings you to delte a spell page | clicked on delete button | PASS |
-|COMMENTS |
-| Post (COMMENTS)| Post button posts a comment and you stay on the same page | Clicked Post button after commenting in box | PASS | 
-| Edit (COMMENTS)| Edit button pulls your comment into the body for you to re-edit edit a comment page | clicked on edit button | PASS |
-| Update button (COMMENTS) | Comment is updated, user is brought to the home page | Posted a comment, edited it and pressed the update button | PASS |
-| Delete (COMMENTS)|  Delete button brings you to the delete comment page  | clicked on delete button | PASS |
-| 2nd Delete button (COMMENTS) | Comment is deleted and user is brough to the home page | Created and deleted a comment | PASS |
 
 &nbsp;
-
-### Hover features 
-| Testing | Expected Outcome | Steps | Results |
-|--------|---------|---------|---------|
-| HOME PAGE |
-| NAVBAR |
-| Logo | Logo | -
-| Magic Categories | Magic Categories button changes color when hovered over | hovered over dropdown button | PASS |
-| Home | Home button changes color when hovered over | hovered over home button | PASS |
-| Add Spell | Add Spell changes color when hovered over | hovered over Add Spell | PASS |
-| Sign In | Sign In changes color when hovered over | hovered over Sign In  PASS |
-| Register | Register changes color when hovered over | hovered over Register | PASS |
-| Logout | Logout changes color when hovered over | hovered over Logout | PASS |
-| SPELL DISPLAYS |
-| Spell Title |  Spell Title changes color when hovered over | hovered over Spell Title | PASS |
-| SPELL DETAIL PAGE |
-| Edit | Post button changes color when hovered over | hovered over edit button | PASS |
-| Delete | Delete button changes color when hovered over | hovered over delete | PASS |
-|COMMENTS |
-| Post (COMMENTS)| Post button changes color when hovered over | hovered over Post button | PASS |
-| Update (COMMENTS) | Update button changes color when hovered over | hovered over Update button |PASS 
-| Delete (COMMENTS)|  Delete button changes color when hovered over | hovered over delete button | PASS |
-| 2nd Delete button (COMMENTS) | Delete button changes color when hovered over | hovered over delete button | PASS |
-| ADD A SPELL PAGE |
-| Post | Post button changes color when hovered over | hovered over Post button | PASS |
-| EDIT A SPELL PAGE |
-| Update | Update button changes color when hovered over | hovered over Update button | PASS |
-| Delete | Delete button changes color when hovered over | hovered over Delete button | PASS |
-| SIGN IN PAGE |
-| Sign In | Sign In changes color when hovered over | hovered over Sign In | PASS |
-| REGISTER PAGE |
-| Register | Register changes color when hovered over | hovered over Register | PASS |
-| LOGOUT PAGE |
-| Logout | Logout changes color when hovered over | hovered over Logout | PASS |
 
 &nbsp;
 
@@ -307,21 +256,29 @@ Cart
 
 &nbsp;
 
-#### Messaages: PASS
+#### Messages: PASS
 | Testing | Expected Outcome | Steps | Results |
 |--------|---------|---------|---------|
 | SIGN IN etc |
 | Sign In | Sign In message appears in banner |  Signed In  PASS |
 | Register | Register message appears in banner |  Registered as new User | PASS |
 | Logout | Logout message appears in banner |  Logged out | PASS |
-| SPELLS|
-| Add Spell | Your Spell was deleted message appears | Added a spell | PASS |
-| Edit Spell | Your Spell was edited message appears | Edited a spell | PASS |
-| Delete Spell | Your Spell was deleted message appears | Deleted a spell | PASS |
-| COMMENTS |
-| Add Comment | Your Comment was deleted message appears | Added a comment | PASS |
-| Edit Comment | Your Comment was edited message appears | Edited a comment | PASS |
-| Delete Comment | Your Comment was deleted message appears | Deleted a comment | PASS |
+| ITEMS|
+| ADD Item | Your Spell was deleted message appears | Added a spell | PASS |
+| Edit item | Your Spell was edited message appears | Edited a spell | PASS |
+| Delete item| Your Spell was deleted message appears | Deleted a spell | PASS |
+| FAQS |
+| Add Faq | Your Comment was deleted message appears | Added a comment | PASS |
+| Edit Faq| Your Comment was edited message appears | Edited a comment | PASS |
+| Delete Faq | Your Comment was deleted message appears | Deleted a comment | PASS |
+| CART |
+| Add Item to cart | Your Comment was deleted message appears | Added a comment | PASS |
+| Update quantity Item in cart| Your Comment was edited message appears | Edited a comment | PASS |
+| Delete an Item in cart | Your Comment was deleted message appears | Deleted a comment | PASS |
+| COMMISSSIONS |
+| Add commission | Your Comment was deleted message appears | Added a comment | PASS |
+| CONTACT |
+| REVIEWS |
 
 &nbsp;
 
