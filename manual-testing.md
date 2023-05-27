@@ -82,20 +82,13 @@ Manual tests were applied as I was building features to ensure all features adde
 | ADMIN EXTRAS |
 | ACCESS| Can only be accessed by Admin |
 | Edit Items button | Clicking renders Edit Items page |  clicked button | PASS | PASS |
-| Delete Items | Clicking renders Delete Items page | clicked button | PASS | PASS |
+| Delete Items | Clicking renders Delete Items Pop up | clicked button | PASS | PASS |
+| ITEMS TOAST MESSAGES |
+| ADD Item | Item added message appears | Added an item | PASS |
+| Edit item | Your Item was edited message appears | Edited an item | PASS |
+| Delete item| Your Item was deleted message appears | Deleted an item | PASS  |
 
-#### REVIEWS PAGE
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------|
-| Image displayed if added |
-
-
-
-#### NO REVIEWS PAGE
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------| 
-
-Mini cart pop up 
+|Mini cart pop up - toast message |
 | displays summary of cart items | 
 | Free delivery prompt | If free delivery threshold isnt met message is displayed with how much more to spend to get free delivery | 
 | Free delivery prompt not displaying | When threshold is met no message is displayed | 
@@ -318,10 +311,6 @@ Mini cart pop up
 | Testing | Expected Outcome | Steps | Results |
 |--------|---------|---------|---------|
 
-| ITEMS|
-| ADD Item | Item added message appears | Added a spell | PASS |
-| Edit item | Your Item was edited message appears | Edited a spell | PASS |
-| Delete item| Your Item was deleted message appears | Deleted a spell | PASS  |
 | FAQS |
 | Add Faq | Your Comment was deleted message appears | Added a comment | PASS |
 | Edit Faq| Your Comment was edited message appears | Edited a comment | PASS |
