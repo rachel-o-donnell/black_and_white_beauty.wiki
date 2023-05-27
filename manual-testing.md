@@ -1,5 +1,5 @@
 # Testing
-Add a spell title that already exists
+
 ### Methodology
 
 Manual tests were applied as I was building features to ensure all features added were as fully finished as needed at their respective stages. Any bugs found were either dealt with immediately or noted in READme for future fixing. Validators of affected/changed files /pages were rechecked after each bug fix after initial validation had begun
@@ -11,20 +11,26 @@ Manual tests were applied as I was building features to ensure all features adde
 |--------|---------|---------|---------|
 | NAVBAR |
 | Logo | Logo link brings you to the home page | Clicked logo link when on different pages | PASS |
-| Searchbar | Magic Categories dropdown features a list of categories | Clicked Magic Categories button | PASS |
-| Categories | Clicking the categories links will bring you to a page with all spells relating to that category | Added spells pertaining to each category, CLicked various categories, each time the page rendered spells that had been tagged with that category | PASS |
-| Add Spell | Add a Spell brings you to a page where you can post a spell | Clicked Add a spell in Nabvar | PASS |
-| Home | Home button takes you to the home page | Clicked Home in Nabvar | PASS |
-| Log In | Sign In takes you to a sign in page |  Clicked Sign In in Nabvar |PASS |
-| Register | Register takes you to a register page |  Clicked Register in Nabvar |PASS |
-| Logout | Logout takes you to a logout page |  Clicked Logged Out in  Nabvar |PASS |
-| HOMEPAGE |
+| Searchbar | Searching a title or description of an item will bring up the results of the search | Searched for various titles, keywords | PASS |
+| Home | Home button takes you to the home page | Clicked Home in Nabvar on various pages | PASS |
+| Items | Items dropdown features a list of categories | Clicked Categories button | PASS |
+| Categories | Clicking the categories links will bring you to a page with all items relating to that category | CLicked various categories, each time the page rendered spells that had been tagged with that category | PASS |
+| Commissions | Clicking the Commissions links will bring you to a page with all commissions content| CLicked link and the page rendered the commissions | PASS |
 | account icon | Gives a list of options to the user and added options to admin | Clicked Account icon | PASS |
 | Log In | Sign In takes you to a sign in page |  Clicked Sign In in Nabvar |PASS |
 | Register | Register takes you to a register page |  Clicked Register in Nabvar |PASS |
 | Logout | Logout takes you to a logout page |  Clicked Logged Out in  Nabvar |PASS |
 | | Gives a list of options to the user and added options to admin | Clicked Account icon | PASS |
 | Footer |
+
+| Add Spell | Add a Spell brings you to a page where you can post a spell | Clicked Add a spell in Nabvar | PASS |
+
+| Home | Home button takes you to the home page | Clicked Home in Nabvar | PASS |
+| Log In | Sign In takes you to a sign in page |  Clicked Sign In in Nabvar |PASS |
+| Register | Register takes you to a register page |  Clicked Register in Nabvar |PASS |
+| Logout | Logout takes you to a logout page |  Clicked Logged Out in  Nabvar |PASS |
+| HOMEPAGE |
+
 | Fontawesome icons | Clicking Fontawesome icons opens the respective page in a new tab, LinkedIN and Github are linked to my own pages | Clicked each icon | PASS |
 | Footer Logo | Footer Logo link brings you to the home page | Clicked footer logo | PASS |
 | ADD A SPELL PAGE |
