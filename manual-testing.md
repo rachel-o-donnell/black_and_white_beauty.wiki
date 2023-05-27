@@ -123,22 +123,40 @@ Cart
 
 
 
+#### FORMS 
 
 
 #### REVIEWS
+#### ADD A REVIEW FORM
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
+| Relevant field and labels are displayed | 
+| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
+| Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
+| Form Validation With Image | Post Will be uploaded and user returned to homepage, default category will be general| Try to submit only title and content | PASS |
+| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
+| Dropdown menu |
+| Select Image has prompt|
+| Select Image Adds filename |
+| Featured Button |
+| Submit button |
+| Cancel Button |
 
+7&nbsp;
+&nbsp;
+
+### REVIEW FORM VIEW: REVIEWS
+| Testing | Expected Outcome | Steps | Results | Hover |
+|--------|---------|---------|---------|---------|
+| Review form submissions are rendered for correct item |
+| appear by date time |
+| All fields are displayed |
 | ADMIN EXTRAS |
 | ACCESS| Can only be accessed by Admin |
-| Add Items page |
-| Edit Items page |
-| Delete Items page |
- 
+| Delete Review page |
+
+
 7&nbsp;
-
-#### FORMS 
-
 #### CONTACT FORM
 | Testing | Expected Outcome | Steps | Results | Hover |
 |--------|---------|---------|---------|--------|
@@ -177,10 +195,43 @@ Cart
 | Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
 | Submit button |
 | Cancel Button |
+| ADMIN EXTRAS |
+| ACCESS| Can only be accessed by Admin |
+| Edit FAQ page |
+| Delete FAQ page | 
 
 &nbsp;
 
 ### FAQ FORM VIEW: FAQS
+| Testing | Expected Outcome | Steps | Results | Hover |
+|--------|---------|---------|---------|---------|
+| Contact form submissions display in Admin FAQS Page |
+| ACCESS| Can only be accessed by Admin |
+| Add FAQs page |
+| All fields are displayed |
+| N/A is displayed if not filled |
+| Posts display on FAQ page |
+| Ordered By Date | Posted on appears on spell detail and is true to time and date posted | posted a spell | PASS |
+|CRUD FEATURES FAQS | Admin can create, read update and delete a FAQ | PASS |
+
+#### ADD ITEM FORM 
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------
+| Relevant field and labels are displayed | 
+| Category Dropdown drops | 
+| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
+| Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
+| Form Validation With Image | Post Will be uploaded and user returned to homepage, default category will be general| Try to submit only title and content | PASS |
+| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
+| Dropdown menu |
+| Select Image has prompt|
+| Select Image Adds filename |
+| Submit button |
+| Cancel Button |
+
+&nbsp;
+
+### CONTACT FORM VIEW: ENQUIRIES
 | Testing | Expected Outcome | Steps | Results | Hover |
 |--------|---------|---------|---------|---------|
 | Contact form submissions display in Admin Enquiries Page |
@@ -188,30 +239,14 @@ Cart
 | appear by date time |
 | All fields are displayed |
 | N/A is displayed if not filled |
-| Title | Title appears on card on home page | Added a tile to the form | PASS |
-| Description(spell overview -if any) | Description(spell overview -if any)appears on card on home page | Added a description to the form| PASS |
-| Likes icon and count | Likes icon and count appear on card on home page | like a post | PASS |
-| Comments icon and count | Comments icon and count appear on card on home page | comment on a post | PASS |
-| Creator | Creator name is posted depending on who has written the spell | created different spells using different loggins | PASS |
-| Posted on | Posted on appears on the card and is true to time and date posted | posted a spell | PASS |
-| Posts display on Spell Detail page |
-| Title | Title appears on card on spell detail page | Added a ttile to the form | PASS |
-| Description(spell overview -if any) | Description(spell overview -if any)appears on card on spell detail page | Added a description to the form| PASS |
-| Likes icon and count | Likes icon and count appear in correct sectionon spell detail page | like a post | PASS |
-| Comments icon and count | Comments icon and count appear in correct sectionon spell detail page | comment on a post | PASS |
-| Creator | Creator name is posted depending on who has written the spell | created different spells using different loggins | PASS |
-| Posted on | Posted on appears on spell detail and is true to time and date posted | posted a spell | PASS |
-| Items needed | Items needed  appear in correct section on spell detail page | added items needed| PASS |
-| Content | Items needed appear in correct section on spell detail page| added content | PASS |
 
-| Contact form | Add Item Form | FAQ form | Checkout form | Reviews form 
-#### FAQS
+7&nbsp;
+| Post | Clicking the post button on a valid form publishes the spell to the home page | Clicked the Post button on a valid form | PASS |
+
+
+#### CHECKOUT FORM 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------
-CRUD FEATURES FAQS | Admin can create, read update and delete a FAQ | PASS |
-| Post | Clicking the post button on a valid form publishes the spell to the home page | Clicked the Post button on a valid form | PASS |
-| SPELL DETAIL PAGE |
-
 
 | EDIT A SPELL PAGE |
 | Edit | Edit button brings you to edit a spell page | clicked on edit button | PASS |
