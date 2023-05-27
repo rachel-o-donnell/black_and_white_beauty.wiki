@@ -6,10 +6,9 @@ Manual tests were applied as I was building features to ensure all features adde
 
 &nbsp;
 
-#### Buttons and links
+#### NAVBAR 
 | Testing | Expected Outcome | Steps | Results |
 |--------|---------|---------|---------|
-| NAVBAR |
 | Logo | Logo link brings you to the home page | Clicked logo link when on different pages | PASS |
 | Searchbar | Searching a title or description of an item will bring up the results of the search | Searched for various titles, keywords | PASS |
 | Home | Home button takes you to the home page | Clicked Home in Nabvar on various pages | PASS |
@@ -28,25 +27,106 @@ Manual tests were applied as I was building features to ensure all features adde
 Cart
 | Cart icon | clicking this brings you to the cart page |
 | Cart amount| Adding items to your cart displays value on the navbar | 
-| Home page |
+
+#### HOME PAGE
+| Testing | Expected Outcome | Steps | Results |
+|--------|---------|---------|---------|
 | Shop the gallery | clicking this button takes you to all the items in the store | Clicked button | PASS |
-| Footer |
+
+#### FOOTER
+| Testing | Expected Outcome | Steps | Results |
+|--------|---------|---------|---------|
 | Fontawesome icons | Clicking Fontawesome icons opens the respective page in a new tab, LinkedIN and Github are linked to my own pages | Clicked each icon | PASS |
 | Contact Us | Clicking link opens the contact form page | clicked link |  PASS |
 | FAQ | Clicking link opens the FAQ page | clicked link |  PASS |
+| Sitemap /privacy policy | Clicking link opens the FAQ page | clicked link |  PASS |
 | Mailchimp | Subscribing should add you to mailchimp email | added email and clicked subscribe , checked if the mailchimp user number increased | PASS |
 | Irish Wildlife Trust Logo | Clicking Logo link brings you to the IWT.ie page | Clicked logo | PASS |
 | Footer Logo | Footer Logo link brings you to the home page | Clicked footer logo | PASS |
-| ITEMS PAGE |
+
+####ITEMS PAGE 
+| Testing | Expected Outcome | Steps | Results |
+|--------|---------|---------|---------|
+| header displays the correct label |
+| cards display correct info |
+| Clicking on image field |
+| sort by |
+| Back to top 
+| Admin extras |
+| Edit |
+| Delete |
+
+#### ITEMS DETAIL PAGE
+| Testing | Expected Outcome | Steps | Results |
+|--------|---------|---------|---------|
+| extra info |
 | see reviews page |
 | no reviews page |
 | add reviews page |
+|Quantity button | add and minus buttons work |
+|Quantity button | cannot add -numbers or more than 99 items | 
+|Update button |  | 
+|Delete button |  | 
+| Continue shopping |
+| Add to cart |
+
+#### COMISSIONS PAGE 
+| Testing | Expected Outcome | Steps | Results |
+|--------|---------|---------|---------|
+| header displays the correct label |
+| cards display correct info |
+| Clicking on image field |
+| sort by |
+| Back to top 
+| Admin extras |
+| Edit |
+| Delete |
+
+#### COMMISSIONS DETAIL PAGE
+| Testing | Expected Outcome | Steps | Results |
+|--------|---------|---------|---------|
+| extra info |
+| see reviews page |
+| no reviews page |
+| add reviews page |
+|Update button |  | 
+|Delete button |  | 
+| Continue shopping |
+| Add to cart |
+| Contact button |
+
+
+#### CART
+| Testing | Expected Outcome | Steps | Results |
+|--------|---------|---------|---------|
+| Cart empty Continue shopping |
+| Cart with items Continue shopping |
+| DETAILS FORM |
+| Items displayed |
+| Subtotal calculated |
+|Quantity button | add and minus buttons work |
+|Quantity button | cannot add -numbers or more than 99 items | 
+|Update button |  | 
+|Delete button |  | 
+| Delivery charges |
+| Delivery threshold met/unmet |
+| Delivery threshold unmet |
+
+
+
+
+
+
+
+REVIEWS
+
 ADMIN
 | Add Items page |
 | Edit Items page |
 | Delete Items page |
 
-
+FAQ
+CRUD FEATURES FAQS | Admin can create, read update and delete a FAQ | PASS |
 | Post | Clicking the post button on a valid form publishes the spell to the home page | Clicked the Post button on a valid form | PASS |
 | SPELL DETAIL PAGE |
 | Likes and comments favicons |
@@ -112,7 +192,7 @@ ADMIN
 | 403 | 403 Error page appears when user tries to acces a page they are not allowed | Added edit_comment/1 to end of hhtp address when signed in as a different user than the author of the comment | PASS |
 
 &nbsp;
-
+#### CONTACT FORM
 #### FORMS 
 | Testing | Expected Outcome | Steps | Contact form | Add Item Form | FAQ form | Checkout form | Reviews form | Results |
 |--------|---------|---------|---------|
@@ -199,7 +279,10 @@ Wc3 HTML - All pages pass without error
 | Items page |
 | see reviews page |
 | no reviews page |
-| add reviews page |
+| add reviews page with image
+| add reviews page without image
+| add reviews page with featured box ticked
+| add reviews page without feature tick
 | Items page ADMIN |
 | Edit Items page |
 | Delete Items page |
