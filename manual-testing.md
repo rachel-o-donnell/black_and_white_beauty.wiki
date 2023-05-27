@@ -20,20 +20,22 @@ Manual tests were applied as I was building features to ensure all features adde
 | Log In | Sign In takes you to a sign in page |  Clicked Sign In in Nabvar |PASS |
 | Register | Register takes you to a register page |  Clicked Register in Nabvar |PASS |
 | Logout | Logout takes you to a logout page |  Clicked Logged Out in  Nabvar |PASS |
-| | Gives a list of options to the user and added options to admin | Clicked Account icon | PASS |
+| My Profile | Gives a list of options to the user and added options to admin | Clicked Account icon | PASS |
+|ADMIN |
+| Store Management | clicking this brings you to add an item page | Clicked link| PASS |
+| Enquiries | clicking this brings admin to view all the enquires people have made from the contact form | Clicked link| PASS |
+| FAQ | clicking this brings you to add a FAQ page | Clicked link| PASS |
+| Home page |
+| Shop the gallery | clicking this button takes you to all the items in the store | Clicked button | PASS |
 | Footer |
-
-| Add Spell | Add a Spell brings you to a page where you can post a spell | Clicked Add a spell in Nabvar | PASS |
-
-| Home | Home button takes you to the home page | Clicked Home in Nabvar | PASS |
-| Log In | Sign In takes you to a sign in page |  Clicked Sign In in Nabvar |PASS |
-| Register | Register takes you to a register page |  Clicked Register in Nabvar |PASS |
-| Logout | Logout takes you to a logout page |  Clicked Logged Out in  Nabvar |PASS |
-| HOMEPAGE |
-
 | Fontawesome icons | Clicking Fontawesome icons opens the respective page in a new tab, LinkedIN and Github are linked to my own pages | Clicked each icon | PASS |
+| Contact Us | Clicking link opens the contact form page | clicked link |  PASS |
+| FAQ | Clicking link opens the FAQ page | clicked link |  PASS |
+
+| Mailchimp | Subscribing should add you to mailchimp email | added email and clicked subscribe , checked if the mailchimp user number increased | PASS |
+| Irish Wildlife Trust Logo | Clicking Logo link brings you to the IWT.ie page | Clicked logo | PASS |
 | Footer Logo | Footer Logo link brings you to the home page | Clicked footer logo | PASS |
-| ADD A SPELL PAGE |
+| ITEMS PAGE |
 | Post | Clicking the post button on a valid form publishes the spell to the home page | Clicked the Post button on a valid form | PASS |
 | SPELL DETAIL PAGE |
 | Likes and comments favicons |
