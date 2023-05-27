@@ -25,6 +25,9 @@ Manual tests were applied as I was building features to ensure all features adde
 | Store Management | clicking this brings you to add an item page | Clicked link| PASS |
 | Enquiries | clicking this brings admin to view all the enquires people have made from the contact form | Clicked link| PASS |
 | FAQ | clicking this brings you to add a FAQ page | Clicked link| PASS |
+Cart
+| Cart icon | clicking this brings you to the cart page |
+| Cart amount| Adding items to your cart displays value on the navbar | 
 | Home page |
 | Shop the gallery | clicking this button takes you to all the items in the store | Clicked button | PASS |
 | Footer |
@@ -111,9 +114,7 @@ ADMIN
 &nbsp;
 
 #### FORMS 
-
-#### ADD An Item 
-| Testing | Expected Outcome | Steps | Contact form | Add Item Form | FAQ form |Checkout form | Results |
+| Testing | Expected Outcome | Steps | Contact form | Add Item Form | FAQ form | Checkout form | Reviews form | Results |
 |--------|---------|---------|---------|
 | Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
 | Form Validation TITLE | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
@@ -125,7 +126,7 @@ ADMIN
 &nbsp;
 
 ### FORM VIEWS 
-| Testing | Expected Outcome | Steps | Results |
+| Testing | Expected Outcome | Steps | Contact form | Add Item Form | FAQ form | Checkout form | Reviews form | Results |
 |--------|---------|---------|---------|
 | Posts display on home page |
 | Title | Title appears on card on home page | Added a ttile to the form | PASS |
