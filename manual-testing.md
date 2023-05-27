@@ -15,7 +15,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | Searchbar | Searching a title or description of an item will bring up the results of the search | Searched for various titles, keywords | PASS | PASS
 | Home | Home button takes you to the home page | Clicked Home in Nabvar on various pages | PASS |  PASS |
 | Items | Items dropdown features a list of categories | Clicked Categories button | PASS | PASS |
-| Categories | Clicking the categories links will bring you to a page with all items relating to that category | Clicked all categories, each time the page rendered Items that had been tagged with that category | | PASS |
+| Categories | Clicking the categories links will bring you to a page with all items relating to that category | Clicked all categories, each time the page rendered Items that had been tagged with that category | PASS | PASS |
 | Commissions | Clicking the Commissions links will bring you to a page with all commissions content| CLicked link and the page rendered the commissions | PASS | PASS |
 | account icon | Gives a list of options to the user and added options to admin | Clicked Account icon as user | |
 |||Clicked Account icon as admin | PASS |  PASS |
