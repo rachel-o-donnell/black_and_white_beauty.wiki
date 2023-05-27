@@ -100,6 +100,15 @@ Cart
 | Contact button |
 
 
+#### PROFILE
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| Email address???? |
+| Delivery info (see more in forms) |
+| Order History Displayed |
+| Order Confirmation can be accessed by clicking the order number link |
+| Update Info button | 
+
 #### CART
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
@@ -115,7 +124,9 @@ Cart
 | Delivery charges |
 | Delivery threshold met/unmet |
 | Delivery threshold unmet |
-
+| Order Summary |
+| Adjust Cart |
+| Complete Order |
 
 
 
@@ -237,9 +248,21 @@ Cart
 
 7&nbsp;
 
-#### CHECKOUT FORM 
+#### CHECKOUT FORM : PERSONAL DETAILS
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------
+| Relevant field and labels are displayed | 
+| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
+| Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
+| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
+| Remember details box |
+| Credit card input |
+
+### CHECKOUT FORM : PERSONAL DETAILS -> PROFILE PAGE 
+| Testing | Expected Outcome | Steps | Results | Hover |
+|--------|---------|---------|---------|---------|
+| delivery info displayed in Profile Page if remember box is ticked |
+| ACCESS| Can only be accessed by User|
 
 
 &nbsp;
@@ -251,7 +274,7 @@ Cart
 |--------|---------|---------|---------|
 | 404 |  404 Error page appears when page request does not exist | entered /help at the end of the http | PASS
 | 500 | 500 Error page appears when there is a server error | Unable to test server error|
-| 403 | 403 Error page appears when user tries to acces a page they are not allowed | Added edit_comment/1 to end of hhtp address when signed in as a different user than the author of the comment | PASS |
+| 403 | 403 Error page appears when user tries to acces a page they are not allowed | Added edit/1 to end of hhtp address when signed in as a different user than the author of the comment | PASS |
 
 
 &nbsp;
