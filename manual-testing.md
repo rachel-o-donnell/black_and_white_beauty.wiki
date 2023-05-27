@@ -5,10 +5,14 @@
 Manual tests were applied as I was building features to ensure all features added were as fully finished as needed at their respective stages. Any bugs found were either dealt with immediately or noted in READme for future fixing. Validators of affected/changed files /pages were rechecked after each bug fix after initial validation had begun
 
 &nbsp;
+### Hover Category Column expectations and steps : button changes color when hovered over | hovered over Post button 
+
+
+
 
 #### NAVBAR 
-| Testing | Expected Outcome | Steps | Results |
-|--------|---------|---------|---------|
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
 | Logo | Logo link brings you to the home page | Clicked logo link when on different pages | PASS |
 | Searchbar | Searching a title or description of an item will bring up the results of the search | Searched for various titles, keywords | PASS |
 | Home | Home button takes you to the home page | Clicked Home in Nabvar on various pages | PASS |
@@ -29,13 +33,13 @@ Cart
 | Cart amount| Adding items to your cart displays value on the navbar | 
 
 #### HOME PAGE
-| Testing | Expected Outcome | Steps | Results |
-|--------|---------|---------|---------|
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
 | Shop the gallery | clicking this button takes you to all the items in the store | Clicked button | PASS |
 
 #### FOOTER
-| Testing | Expected Outcome | Steps | Results |
-|--------|---------|---------|---------|
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
 | Fontawesome icons | Clicking Fontawesome icons opens the respective page in a new tab, LinkedIN and Github are linked to my own pages | Clicked each icon | PASS |
 | Contact Us | Clicking link opens the contact form page | clicked link |  PASS |
 | FAQ | Clicking link opens the FAQ page | clicked link |  PASS |
@@ -44,21 +48,23 @@ Cart
 | Irish Wildlife Trust Logo | Clicking Logo link brings you to the IWT.ie page | Clicked logo | PASS |
 | Footer Logo | Footer Logo link brings you to the home page | Clicked footer logo | PASS |
 
-####ITEMS PAGE 
-| Testing | Expected Outcome | Steps | Results |
-|--------|---------|---------|---------|
+#### ITEMS PAGE 
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
 | header displays the correct label |
 | cards display correct info |
 | Clicking on image field |
 | sort by |
 | Back to top 
-| Admin extras |
-| Edit |
-| Delete |
+| ADMIN EXTRAS |
+| ACCESS| Can only be accessed by Admin |
+| Add Items page |
+| Edit Items page |
+| Delete Items page |
 
 #### ITEMS DETAIL PAGE
-| Testing | Expected Outcome | Steps | Results |
-|--------|---------|---------|---------|
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
 | extra info |
 | see reviews page |
 | no reviews page |
@@ -69,45 +75,45 @@ Cart
 |Delete button |  | 
 | Continue shopping |
 | Add to cart |
+| ADMIN EXTRAS |
+| ACCESS| Can only be accessed by Admin |
+| Add Items page |
+| Edit Items page |
+| Delete Items page |
 
 #### COMISSIONS PAGE 
-| Testing | Expected Outcome | Steps | Results |
-|--------|---------|---------|---------|
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
 | header displays the correct label |
 | cards display correct info |
 | Clicking on image field |
-| sort by |
+| Contact button |
 | Back to top 
 | Admin extras |
 | Edit |
 | Delete |
 
 #### COMMISSIONS DETAIL PAGE
-| Testing | Expected Outcome | Steps | Results |
-|--------|---------|---------|---------|
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
 | extra info |
-| see reviews page |
-| no reviews page |
-| add reviews page |
-|Update button |  | 
-|Delete button |  | 
 | Continue shopping |
 | Add to cart |
 | Contact button |
 
 
 #### CART
-| Testing | Expected Outcome | Steps | Results |
-|--------|---------|---------|---------|
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
 | Cart empty Continue shopping |
 | Cart with items Continue shopping |
 | DETAILS FORM |
 | Items displayed |
 | Subtotal calculated |
-|Quantity button | add and minus buttons work |
-|Quantity button | cannot add -numbers or more than 99 items | 
-|Update button |  | 
-|Delete button |  | 
+| Quantity button | add and minus buttons work |
+| Quantity button | cannot add -numbers or more than 99 items | 
+| Update button |  | 
+| Delete button |  | 
 | Delivery charges |
 | Delivery threshold met/unmet |
 | Delivery threshold unmet |
@@ -118,23 +124,95 @@ Cart
 
 
 
-REVIEWS
 
-ADMIN
+#### REVIEWS
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+
+| ADMIN EXTRAS |
+| ACCESS| Can only be accessed by Admin |
 | Add Items page |
 | Edit Items page |
 | Delete Items page |
+ 
+7&nbsp;
 
-FAQ
+#### FORMS 
+
+#### CONTACT FORM
+| Testing | Expected Outcome | Steps | Results | Hover |
+|--------|---------|---------|---------|--------|
+| Relevant field and labels are displayed | 
+| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
+| Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
+| Form Validation With Image | Post Will be uploaded and user returned to homepage, default category will be general| Try to submit only title and content | PASS |
+| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
+| Dropdown menu |
+| Select Image has prompt|
+| Select Image Adds filename |
+| Submit button |
+| Cancel Button |
+
+&nbsp;
+
+### CONTACT FORM VIEW: ENQUIRIES
+| Testing | Expected Outcome | Steps | Results | Hover |
+|--------|---------|---------|---------|---------|
+| Contact form submissions display in Admin Enquiries Page |
+| Are numbered
+| appear by date time |
+| All fields are displayed |
+| N/A is displayed if not filled |
+
+7&nbsp;
+
+#### FAQ FORM 
+| Testing | Expected Outcome | Steps | Results | Hover |
+|--------|---------|---------|---------|--------|
+| ACCESS| Can only be accessed by Admin |
+| Relevant field and labels are displayed | 
+| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
+| Form Validation Question | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
+| Form Validation Answer | Post Will be uploaded and user returned to homepage, default category will be general| Try to submit only title and content | PASS |
+| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
+| Submit button |
+| Cancel Button |
+
+&nbsp;
+
+### FAQ FORM VIEW: FAQS
+| Testing | Expected Outcome | Steps | Results | Hover |
+|--------|---------|---------|---------|---------|
+| Contact form submissions display in Admin Enquiries Page |
+| Are numbered
+| appear by date time |
+| All fields are displayed |
+| N/A is displayed if not filled |
+| Title | Title appears on card on home page | Added a tile to the form | PASS |
+| Description(spell overview -if any) | Description(spell overview -if any)appears on card on home page | Added a description to the form| PASS |
+| Likes icon and count | Likes icon and count appear on card on home page | like a post | PASS |
+| Comments icon and count | Comments icon and count appear on card on home page | comment on a post | PASS |
+| Creator | Creator name is posted depending on who has written the spell | created different spells using different loggins | PASS |
+| Posted on | Posted on appears on the card and is true to time and date posted | posted a spell | PASS |
+| Posts display on Spell Detail page |
+| Title | Title appears on card on spell detail page | Added a ttile to the form | PASS |
+| Description(spell overview -if any) | Description(spell overview -if any)appears on card on spell detail page | Added a description to the form| PASS |
+| Likes icon and count | Likes icon and count appear in correct sectionon spell detail page | like a post | PASS |
+| Comments icon and count | Comments icon and count appear in correct sectionon spell detail page | comment on a post | PASS |
+| Creator | Creator name is posted depending on who has written the spell | created different spells using different loggins | PASS |
+| Posted on | Posted on appears on spell detail and is true to time and date posted | posted a spell | PASS |
+| Items needed | Items needed  appear in correct section on spell detail page | added items needed| PASS |
+| Content | Items needed appear in correct section on spell detail page| added content | PASS |
+
+| Contact form | Add Item Form | FAQ form | Checkout form | Reviews form 
+#### FAQS
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------
 CRUD FEATURES FAQS | Admin can create, read update and delete a FAQ | PASS |
 | Post | Clicking the post button on a valid form publishes the spell to the home page | Clicked the Post button on a valid form | PASS |
 | SPELL DETAIL PAGE |
-| Likes and comments favicons |
-| Heart Favicon and counter | Heart Favicon changes to all black if you click and counter increases by 1 | Clicked on favicon | PASS |
-| Heart Favicon and counter | Heart Favicon changes to black outline if you 'unlike' and counter decreases by 1 | Clicked on favicon | PASS |
-| Heart Favicon and counter (Home page) | Heart Favicon appears all black only for the spells you have liked from the spell detail page and counter in showing and increasing/decreasing | Liked multiple random spells and checked on home page which ones were black and what count they had  | PASS |
-| Comment Favicon and counter | Comment favicon appears on home page and spell detail page with a count denoting how many comments have been made on each post. Counter increases/decreases accordingly | Added and deleted comments | PASS |
-| Edit and delete buttons | Edit and delete buttons only appear for a spell you have created |  Created a spell under one username - buttons appear, logged out and logg in as a different user - buttons do not appear on the same post , but do appear when I post a new spell with the 2nd user | PASS |
+
+
 | EDIT A SPELL PAGE |
 | Edit | Edit button brings you to edit a spell page | clicked on edit button | PASS |
 | DELETE A SPELL PAGE |
@@ -191,39 +269,6 @@ CRUD FEATURES FAQS | Admin can create, read update and delete a FAQ | PASS |
 | 500 | 500 Error page appears when there is a server error | Unable to test server error|
 | 403 | 403 Error page appears when user tries to acces a page they are not allowed | Added edit_comment/1 to end of hhtp address when signed in as a different user than the author of the comment | PASS |
 
-&nbsp;
-#### CONTACT FORM
-#### FORMS 
-| Testing | Expected Outcome | Steps | Contact form | Add Item Form | FAQ form | Checkout form | Reviews form | Results |
-|--------|---------|---------|---------|
-| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
-| Form Validation TITLE | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
-| Form Validation TITLE AND CONTENT | Post Will be uploaded and user returned to homepage, default category will be general| Try to submit only title and content | PASS |
-| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
-| COMMENTS |
-| Post (COMMENTS)| Post button posts a comment and you stay on the same page | Clicked Post button after commenting in box | PASS |
-
-&nbsp;
-
-### FORM VIEWS 
-| Testing | Expected Outcome | Steps | Contact form | Add Item Form | FAQ form | Checkout form | Reviews form | Results |
-|--------|---------|---------|---------|
-| Posts display on home page |
-| Title | Title appears on card on home page | Added a ttile to the form | PASS |
-| Description(spell overview -if any) | Description(spell overview -if any)appears on card on home page | Added a description to the form| PASS |
-| Likes icon and count | Likes icon and count appear on card on home page | like a post | PASS |
-| Comments icon and count | Comments icon and count appear on card on home page | comment on a post | PASS |
-| Creator | Creator name is posted depending on who has written the spell | created different spells using different loggins | PASS |
-| Posted on | Posted on appears on the card and is true to time and date posted | posted a spell | PASS |
-| Posts display on Spell Detail page |
-| Title | Title appears on card on spell detail page | Added a ttile to the form | PASS |
-| Description(spell overview -if any) | Description(spell overview -if any)appears on card on spell detail page | Added a description to the form| PASS |
-| Likes icon and count | Likes icon and count appear in correct sectionon spell detail page | like a post | PASS |
-| Comments icon and count | Comments icon and count appear in correct sectionon spell detail page | comment on a post | PASS |
-| Creator | Creator name is posted depending on who has written the spell | created different spells using different loggins | PASS |
-| Posted on | Posted on appears on spell detail and is true to time and date posted | posted a spell | PASS |
-| Items needed | Items needed  appear in correct section on spell detail page | added items needed| PASS |
-| Content | Items needed appear in correct section on spell detail page| added content | PASS |
 
 &nbsp;
 
