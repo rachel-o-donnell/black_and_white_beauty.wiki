@@ -3,69 +3,12 @@ COMMON | Contact Us | Clicking link opens the contact form page | clicked link |
 | Admin extras |
 | Edit |
 | Delete |
-
-
-#### PROFILE
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------|
-| Email address???? |
-| Default Delivery info (Blank) (see more in  CHECKOUT FORM : PERSONAL DETAILS -> PROFILE PAGE ) | 
-| Update Info button | Editing the form and Clicking this saves the new information to the page | Crated new userr, entered info, clicked button | PASS | PASS |
-| Order History | Order History Displayed | Bought somethings as a user |  PASS | PASS |
-|Order Confirmation | Order Confirmation can be accessed by clicking the order number link | 
-| Order Number is linked | 
-| ITEMS TOAST MESSAGES |
-| Update Info | Update info message appears | Updated info | - | PASS |
-
-
-#### CART
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------|
-| Cart empty Continue shopping |
-| Cart with items Continue shopping |
-| DETAILS FORM |
-| Items displayed |
-| Subtotal calculated |
-| Quantity button | add and minus buttons work | pressed plus and minus buttons | PASS | PASS |
-| Quantity button disabled | minus button disables when item is at 1 , plus disable when items are at 98 | pressed plus and minus buttons | PASS | PASS |
-|Quantity input negative numbers | cannot add negative numbers - user is prompted by toast to correct their input  by toast message | Entered -1 into input box | PASS | PASS |
-|Quantity input over 99 items | cannot add more than 99 items to cart - user is prompted by toast to correct their input | Entered 100 into input box | - | PASS |
-| User cannot have over 99 items in cart  | cannot add more than 99 items to cart - user is prompted to correct their input | Entered 50 items in one action then tried to add 50 of the same item in another action | PASS | PASS |
-|Update button | Changing number in input and pressing this updates quantity and toast message appears  | Adjusted amount and pressed update | PASS | PASS |
-|Delete button | MISSING |  DOES IT NEED TO BE HERE OR JUST IN THE CART???
 | Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
-| Delivery charges |
-| Delivery threshold met/unmet |
-| Delivery threshold unmet |
-| Order Summary |
-| Adjust Cart |
-| Complete Order |
 
 
-#### CHECKOUT FORM : PERSONAL DETAILS
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------|
-| NEW USER | 
-| Users email and info are automatically input in they have filled out their profile delivery info blank otherwise | Created new user filled out details in profile and form is filled |  IS THIS SUPPOSED TO HAPPEN whEN BOX TICK IS FIXED
-| Relevant field and labels are displayed | 
-| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
-| Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
-| Form Validation ALL DETAILS | complete purchase and submit bring you to order Confirmation page with details of order | Fill all details of form and submit  | PASS | PASS |
-| Confirmation EMAIL | complete purchase and submit Order Confirmation email with details of order | Fill all details of form and submit  || - |  PASS |
-| Order goes to order history | Order goes to order history | Completed order went to profile | - |  PASS |
-| Stripe payment | Stripe payment working | Completed order went to Stripe Developer Webhooks | - |  PASS |
-
-| ITEMS TOAST MESSAGES |
-| Success message | Confirmation message appears with order number | Completed a purchase | - | PASS |
-
-### CHECKOUT FORM : PERSONAL DETAILS -> PROFILE PAGE 
-| Testing | Expected Outcome | Steps | Results | Hover |
-|--------|---------|---------|---------|---------|
-| delivery info displayed in Profile Page if remember box is ticked |
-| ACCESS| Can only be accessed by User|
+| CHECKOUT POP UP | 
 
 
-&nbsp;
 
 
 
@@ -264,7 +207,8 @@ COMMON | Contact Us | Clicking link opens the contact form page | clicked link |
 | Register | PASS |
 | Loggout | PASS |
 | Login | PASS |
-
+| My Profile page | PASS |
+| ORDER CONFIRMATION PAGE | FAIL 
 
 &nbsp;
 
@@ -292,7 +236,7 @@ Wc3 HTML - All pages pass without error
 | Login page |
 | Loggout page |
 | Register page |
-| My Profile page |
+| My Profile page | 
 | Store Management page | PASS |
 | ADD FAQ page |
 | ADMIN Enquiries page |
@@ -305,6 +249,7 @@ Wc3 HTML - All pages pass without error
 | edit Faq page |
 | delete FAq page |
 
+| Order confirmation page | FAIL 
 
 
 
@@ -452,3 +397,62 @@ Manual tests were applied as I was building features to ensure all features adde
 | Contact button ?????? | 
 | Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
 
+
+#### PROFILE
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| Email address???? |
+| Default Delivery info (Blank) (see more in  CHECKOUT FORM : PERSONAL DETAILS -> PROFILE PAGE ) | 
+| Update Info button | Editing the form and Clicking this saves the new information to the page | Created new user, entered info, clicked button | PASS | PASS |
+| Order History | Order History Displayed | Bought somethings as a user |  PASS | PASS |
+|Order Confirmation | Order Confirmation can be accessed by clicking the order number link | PASS | PASS |
+| ITEMS TOAST MESSAGES |
+| Update Info | Update info message appears | Updated info | - | PASS |
+
+
+#### ORDER CONFIRMATION PAGE 
+| Testing | Expected Outcome | Steps | Results | Hover |
+|--------|---------|---------|---------|---------|
+| Full order summary is displayed | PASS |
+| Back to profile button | PASS | PASS | 
+
+
+#### CART
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| Cart empty |
+| Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
+| Cart with items |
+| Items displayed | - | PASS | 
+| Quantity button | add and minus buttons work | pressed plus and minus buttons | PASS | PASS |
+| Quantity button disabled | minus button disables when item is at 1 , plus disable when items are at 98 | pressed plus and minus buttons | PASS | PASS |
+|Quantity input negative numbers | cannot add negative numbers - user is prompted by toast to correct their input  by toast message | Entered -1 into input box | PASS | PASS |
+|Quantity input over 99 items | cannot add more than 99 items to cart - user is prompted by toast to correct their input | Entered 100 into input box | - | PASS |
+| User cannot have over 99 items in cart  | cannot add more than 99 items to cart - user is prompted to correct their input | Entered 50 items in one action then tried to add 50 of the same item in another action | PASS | PASS |
+|Update button | Changing number in input and pressing this updates quantity and toast message appears  | Adjusted amount and pressed update | PASS | PASS |
+| Subtotal calculated | - | PASS | 
+| Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
+| Delivery charges |
+| Delivery threshold met | Delivery charge is 0, free delivery message in blue | Added amount over 70euro | - | PASS | 
+| Delivery threshold unmet | Delivery charge is added, Free delivery prompt message in red | Added amount under 70euro | - | PASS | 
+| Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
+| Back to top | Clicking brings you to the top of the page | Clicked | PASS | PASS |
+| Secure checkout |  Clicking brings you to checkout page | Clicked | PASS | PASS |
+
+#### CHECKOUT FORM : PERSONAL DETAILS
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| NEW USER | 
+| Users email and info are automatically input in they have filled out their profile delivery info blank otherwise | Created new user filled out details in profile and form is filled |  IS THIS SUPPOSED TO HAPPEN whEN BOX TICK IS FIXED
+| Relevant field and labels are displayed | - | - |  PASS |
+| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form |- | PASS |
+| Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title - | | PASS |
+| Form Validation ALL DETAILS | complete purchase and submit bring you to order Confirmation page with details of order | Fill all details of form and submit  | PASS | PASS |
+| save delivery info box | delivery info displayed in Profile Page if remember box is ticked | Ticked box | PASS | FAIL - DAVES WITH AND WITHOUT TICK |
+| Confirmation EMAIL | complete purchase and submit Order Confirmation email with details of order | Fill all details of form and submit  || - |  PASS |
+| Order goes to order history | Order goes to order history | Completed order went to profile | - |  PASS |
+| Stripe payment | Stripe payment working | Completed order went to Stripe Developer Webhooks | - |  PASS |
+| ITEMS TOAST MESSAGES |
+| Success message | Confirmation message appears with order number | Completed a purchase | - | PASS |
+
+&nbsp;
