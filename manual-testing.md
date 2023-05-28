@@ -30,9 +30,9 @@ Manual tests were applied as I was building features to ensure all features adde
 | Cart icon | clicking this brings you to the cart page | Clicked link | PASS | PASS |
 | Cart amount| Adding items to your cart displays value on the navbar | added items to cart | PASS | PASS |
 | TOAST MESSAGES |
-| Sign In | Sign In message appears in banner |  Signed In  PASS |
-| Register | Register message appears in banner |  Registered as new User | PASS |
-| Logout | Logout message appears in banner |  Logged out | PASS |
+| Sign In | Sign In message appears in banner |  Signed In | PASS | PASS |
+| Register | Register message appears in banner |  Registered as new User | PASS | PASS |
+| Logout | Logout message appears in banner |  Logged out | PASS | PASS |
 
 #### HOME PAGE 
 | Testing | Expected Outcome | Steps | Hover | Results | 
