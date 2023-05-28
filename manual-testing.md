@@ -1,13 +1,5 @@
 
 
-|Mini cart pop up - toast message |
-| displays summary of cart items | 
-| Free delivery prompt | If free delivery threshold isnt met message is displayed with how much more to spend to get free delivery | 
-| Free delivery prompt not displaying | When threshold is met no message is displayed | 
-| Go to secure checkout button |
-
-| Does not display when on x page |
-
 #### COMISSIONS PAGE 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
@@ -362,6 +354,10 @@ lighthouse scores can be found here
 [Lighthouse](/docs/lighthouse/mob-register.png)
 [Lighthouse](/docs/lighthouse/mob-spell-detail.png)
 
+Return to [README.md](https://github.com/rachel-o-donnell/) 
+
+****************************************************************************END
+
 # Testing
 
 ### Methodology
@@ -444,4 +440,13 @@ Manual tests were applied as I was building features to ensure all features adde
 | Delete item| Your Item was deleted message appears | Deleted an item | PASS  |
 
 
-Return to [README.md](https://github.com/rachel-o-donnell/) 
+#### CART TOAST
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| cart summary | displays summary of cart items | added items to cart | - |PASS |
+| Free delivery prompt | If free delivery threshold isnt met message is displayed with how much more to spend to get free delivery | Added items below threshold value| - | PASS|
+| Free delivery prompt not displaying | When threshold is met no message is displayed | Added items over threshold | IS THIS SUPPOSED TO ADD A MESSAGE? WOULD BE GOOD IF IT DID | - | 
+| checkout button | Go to secure checkout page | clicked | - | PASS| 
+| ADMIN EXTRA | 
+| Summary disabled | Summary Does not display when on x page | 
+
