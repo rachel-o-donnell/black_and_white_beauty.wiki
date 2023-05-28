@@ -40,16 +40,6 @@ Manual tests were applied as I was building features to ensure all features adde
 |--------|---------|---------|---------| --------- |
 | Shop the gallery | clicking this button takes you to all the items in the store | Clicked button | PASS | PASS |
 
-#### FOOTER
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------|
-| Fontawesome icons | Clicking Fontawesome icons opens the respective page in a new tab, LinkedIN and Github are linked to my own pages | Clicked each icon | PASS | PASS | PASS |
-| Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
-| FAQ | Clicking link opens the FAQ page | clicked link |  PASS | PASS |
-| Sitemap /privacy policy | Clicking link opens the FAQ page | clicked link |   | PASS |
-| Mailchimp | Subscribing should add you to mailchimp email | added email and clicked subscribe , checked if the mailchimp user number increased | PASS | PASS |
-| Irish Wildlife Trust Logo | Clicking Logo link brings you to the IWT.ie page | Clicked logo | PASS | PASS |
-| Footer Logo | Footer Logo link brings you to the home page | Clicked footer logo | PASS | PASS |
 
 #### ITEMS PAGE 
 | Testing | Expected Outcome | Steps | Hover | Results |
@@ -73,9 +63,10 @@ Manual tests were applied as I was building features to ensure all features adde
 | reviews button | clicking renders reviews page | clicked | PASS | PASS |
 | add reviews button | Pressing add review renders the review form | pressed the add review button | PASS | PASS |
 | Quantity button | add and minus buttons work | pressed plus and minus buttons | PASS | PASS |
-| Quantity button disabled | minus button disables when item is at 1 , plus disable when items are at 99 | pressed plus and minus buttons | PASS | PASS |
+| Quantity button disabled | minus button disables when item is at 1 , plus disable when items are at 98 | pressed plus and minus buttons | PASS | PASS |
 |Quantity input negative numbers | cannot add negative numbers - user is prompted to correct their input | Entered -1 into input box | PASS | PASS |
-|Quantity input over 99 items | cannot add more than 99 items to cart - user is prompted to correct their input | Entered 100 into input box | PASS | FAIL |
+|Quantity input over 99 items | cannot add more than 99 items to cart - user is prompted to correct their input | Entered 100 into input box | PASS | PASS |
+| Quantity input over 99 items | cannot add more than 99 items to cart by adding in separate transactions - user is prompted by toast to correct their input | Entered 100 into input box | - | FAIL |
 |Update button | MISSING  | DOES IT NEED TO BE HERE OR JUST IN THE CART???
 |Delete button | MISSING |  DOES IT NEED TO BE HERE OR JUST IN THE CART???
 | Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
@@ -124,8 +115,11 @@ Manual tests were applied as I was building features to ensure all features adde
 | Email address???? |
 | Default Delivery info (Blank) (see more in  CHECKOUT FORM : PERSONAL DETAILS -> PROFILE PAGE ) | 
 | Update Info button | Editing the form and Clicking this saves the new information to the page | Crated new userr, entered info, clicked button | PASS | PASS |
-| Order History | Order History Displayed | Bought somethings as a user | 
+| Order History | Order History Displayed | Bought somethings as a user |  PASS | PASS |
 |Order Confirmation | Order Confirmation can be accessed by clicking the order number link | 
+| Order Number is linked | 
+| ITEMS TOAST MESSAGES |
+| Update Info | Update info message appears | Updated info | - | PASS |
 
 
 #### CART
@@ -136,10 +130,14 @@ Manual tests were applied as I was building features to ensure all features adde
 | DETAILS FORM |
 | Items displayed |
 | Subtotal calculated |
-| Quantity button | add and minus buttons work |
-| Quantity button | cannot add -numbers or more than 99 items | 
-| Update button |  | 
-| Delete button |  | 
+| Quantity button | add and minus buttons work | pressed plus and minus buttons | PASS | PASS |
+| Quantity button disabled | minus button disables when item is at 1 , plus disable when items are at 98 | pressed plus and minus buttons | PASS | PASS |
+|Quantity input negative numbers | cannot add negative numbers - user is prompted by toast to correct their input  by toast message | Entered -1 into input box | PASS | PASS |
+|Quantity input over 99 items | cannot add more than 99 items to cart - user is prompted by toast to correct their input | Entered 100 into input box | - | PASS |
+| User cannot have over 99 items in cart  | cannot add more than 99 items to cart - user is prompted to correct their input | Entered 50 items in one action then tried to add 50 of the same item in another action | PASS | PASS |
+|Update button | Changing number in input and pressing this updates quantity and toast message appears  | Adjusted amount and pressed update | PASS | PASS |
+|Delete button | MISSING |  DOES IT NEED TO BE HERE OR JUST IN THE CART???
+| Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
 | Delivery charges |
 | Delivery threshold met/unmet |
 | Delivery threshold unmet |
@@ -147,15 +145,22 @@ Manual tests were applied as I was building features to ensure all features adde
 | Adjust Cart |
 | Complete Order |
 
+
 #### CHECKOUT FORM : PERSONAL DETAILS
 | Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------
+|--------|---------|---------|---------|---------|
+| NEW USER | 
+| Users email and info are automatically input in they have filled out their profile delivery info blank otherwise | Created new user filled out details in profile and form is filled |  IS THIS SUPPOSED TO HAPPEN whEN BOX TICK IS FIXED
 | Relevant field and labels are displayed | 
 | Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
 | Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
-| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
-| Remember details box |
-| Credit card input |
+| Form Validation ALL DETAILS | complete purchase and submit bring you to order Confirmation page with details of order | Fill all details of form and submit  | PASS | PASS |
+| Confirmation EMAIL | complete purchase and submit Order Confirmation email with details of order | Fill all details of form and submit  || - |  PASS |
+| Order goes to order history | Order goes to order history | Completed order went to profile | - |  PASS |
+| Stripe payment | Stripe payment working | Completed order went to Stripe Developer Webhooks | - |  PASS |
+
+| ITEMS TOAST MESSAGES |
+| Success message | Confirmation message appears with order number | Completed a purchase | - | PASS |
 
 ### CHECKOUT FORM : PERSONAL DETAILS -> PROFILE PAGE 
 | Testing | Expected Outcome | Steps | Results | Hover |
@@ -331,6 +336,16 @@ Manual tests were applied as I was building features to ensure all features adde
 
 &nbsp;
 
+#### FOOTER
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| Fontawesome icons | Clicking Fontawesome icons opens the respective page in a new tab, LinkedIN and Github are linked to my own pages | Clicked each icon | PASS | PASS | PASS |
+| Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
+| FAQ | Clicking link opens the FAQ page | clicked link |  PASS | PASS |
+| Sitemap /privacy policy | Clicking link opens the FAQ page | clicked link |   |  |
+| Mailchimp | Subscribing should add you to mailchimp email | added email and clicked subscribe , checked if the mailchimp user number increased | PASS | PASS |
+| Irish Wildlife Trust Logo | Clicking Logo link brings you to the IWT.ie page | Clicked logo | PASS | PASS |
+| Footer Logo | Footer Logo link brings you to the home page | Clicked footer logo | PASS | PASS |
 
 #### Responsiveness 
 | Testing | Results |
