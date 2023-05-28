@@ -1,84 +1,4 @@
-# Testing
 
-### Methodology
-
-Manual tests were applied as I was building features to ensure all features added were as fully finished as needed at their respective stages. Any bugs found were either dealt with immediately or noted in READme for future fixing. Validators of affected/changed files /pages were rechecked after each bug fix after initial validation had begun
-
-&nbsp;
-### Hover Category Column expectations and steps : button changes color or adds an underline when hovered over and/or curser changes | hovered over Post button 
-
-
-#### NAVBAR 
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------|
-| Logo | Logo link brings you to the home page | Clicked logo link when on different pages | PASS | PASS|
-| Searchbar | Searching a title or description of an item will bring up the results of the search | Searched for various titles, keywords | PASS | PASS
-| Home | Home button takes you to the home page | Clicked Home in Nabvar on various pages | PASS |  PASS |
-| Items | Items dropdown features a list of categories | Clicked Categories button | PASS | PASS |
-| Categories | Clicking the categories links will bring you to a page with all items relating to that category | Clicked all categories, each time the page rendered Items that had been tagged with that category | PASS | PASS |
-| Commissions | Clicking the Commissions links will bring you to a page with all commissions content| CLicked link and the page rendered the commissions | PASS | PASS |
-| account icon | Gives a list of options to the user and added options to admin | Clicked Account icon as user | PASS | PASS |
-|||Clicked Account icon as admin | PASS |  PASS |
-| Log In | Sign In takes you to a sign in page |  Clicked Sign In | PASS | PASS |
-| Register | Register takes you to a register page |  Clicked Register in Nabvar | PASS | PASS |
-| Register Confirm email | Registering send a real email with a link to confirm your email | Registered as a new user using 10minutemail.com | BUTTON NOT STYLED | PASS | 
-| Logout | Logout takes you to a logout page |  Clicked Logged Out in Nabvar | PASS | PASS |
-| My Profile | Brings user to their profile page| Clicked my profile | PASS | PASS |
-|ADMIN EXRAS |
-| Store Management | clicking this brings you to add an item page | Clicked link| PASS | PASS |
-| Enquiries | clicking this brings admin to view all the enquires people have made from the contact form | Clicked link| PASS | PASS |
-| FAQ | clicking this brings you to add a FAQ page | Clicked link| PASS | PASS |
-| Cart icon | clicking this brings you to the cart page | Clicked link | PASS | PASS |
-| Cart amount| Adding items to your cart displays value on the navbar | added items to cart | PASS | PASS |
-| TOAST MESSAGES |
-| Sign In | Sign In message appears in banner |  Signed In | PASS | PASS |
-| Register | Register message appears in banner |  Registered as new User | PASS | PASS |
-| Logout | Logout message appears in banner |  Logged out | PASS | PASS |
-
-#### HOME PAGE 
-| Testing | Expected Outcome | Steps | Hover | Results | 
-|--------|---------|---------|---------| --------- |
-| Shop the gallery | clicking this button takes you to all the items in the store | Clicked button | PASS | PASS |
-
-
-#### ITEMS PAGE 
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------|
-| header displays the correct label |  |  | 
-| cards display correct info | cards display correct info | added item | | 
-| Clicking on image field | brings you to item detail page | clicked image | PASS | PASS |
-| category field | clicking link renders that category page | clicked link | PASS | PASS |
-| sort by | clicking renders drop down | clicked | PASS | - |
-| sort by choices | clicking choices orders the view from low to high price or vice versa | clicked | PASS | PASS |
-| Back to top | Clicking brings you to the top of the page | Clicked | PASS | PASS |
-| ADMIN EXTRAS |
-| ACCESS| Can only be accessed by Admin |
-| Edit | clicking brings you to Edit Items page | clicked |  PASS | PASS |
-| Delete | clicking renders a confirmation/delete pop up | clicked  | PASS | PASS |
-
-#### ITEMS DETAIL PAGE
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------|
-| extra info displayed | - | 
-| reviews button | clicking renders reviews page | clicked | PASS | PASS |
-| add reviews button | Pressing add review renders the review form | pressed the add review button | PASS | PASS |
-| Quantity button | add and minus buttons work | pressed plus and minus buttons | PASS | PASS |
-| Quantity button disabled | minus button disables when item is at 1 , plus disable when items are at 98 | pressed plus and minus buttons | PASS | PASS |
-|Quantity input negative numbers | cannot add negative numbers - user is prompted to correct their input | Entered -1 into input box | PASS | PASS |
-|Quantity input over 99 items | cannot add more than 99 items to cart - user is prompted to correct their input | Entered 100 into input box | PASS | PASS |
-| Quantity input over 99 items | cannot add more than 99 items to cart by adding in separate transactions - user is prompted by toast to correct their input | Entered 100 into input box | - | FAIL |
-|Update button | MISSING  | DOES IT NEED TO BE HERE OR JUST IN THE CART???
-|Delete button | MISSING |  DOES IT NEED TO BE HERE OR JUST IN THE CART???
-| Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
-| Add to cart | Adds item with quantity to cart | added various quantities of items to cart | PASS | PASS |
-| ADMIN EXTRAS |
-| ACCESS| Can only be accessed by Admin |
-| Edit Items button | Clicking renders Edit Items page |  clicked button | PASS | PASS |
-| Delete Items | Clicking renders Delete Items Pop up | clicked button | PASS | PASS |
-| ITEMS TOAST MESSAGES |
-| ADD Item | Item added message appears | Added an item | PASS |
-| Edit item | Your Item was edited message appears | Edited an item | PASS |
-| Delete item| Your Item was deleted message appears | Deleted an item | PASS  |
 
 |Mini cart pop up - toast message |
 | displays summary of cart items | 
@@ -289,7 +209,8 @@ Manual tests were applied as I was building features to ensure all features adde
 | Select Image Adds filename |
 | Submit button |
 | Cancel Button |
-
+| ITEMS TOAST MESSAGES |
+| ADD Item | Item added message appears | Added an item | - | PASS |
 &nbsp;
 
 ### ADD ITEM VIEW: ITEMS/ CATEGORIES
@@ -441,7 +362,86 @@ lighthouse scores can be found here
 [Lighthouse](/docs/lighthouse/mob-register.png)
 [Lighthouse](/docs/lighthouse/mob-spell-detail.png)
 
+# Testing
 
+### Methodology
+
+Manual tests were applied as I was building features to ensure all features added were as fully finished as needed at their respective stages. Any bugs found were either dealt with immediately or noted in READme for future fixing. Validators of affected/changed files /pages were rechecked after each bug fix after initial validation had begun
+
+&nbsp;
+### Hover Category Column expectations and steps : button changes color or adds an underline when hovered over and/or curser changes | hovered over Post button 
+
+
+#### NAVBAR 
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| Logo | Logo link brings you to the home page | Clicked logo link when on different pages | PASS | PASS|
+| Searchbar | Searching a title or description of an item will bring up the results of the search | Searched for various titles, keywords | PASS | PASS
+| Home | Home button takes you to the home page | Clicked Home in Nabvar on various pages | PASS |  PASS |
+| Items | Items dropdown features a list of categories | Clicked Categories button | PASS | PASS |
+| Categories | Clicking the categories links will bring you to a page with all items relating to that category | Clicked all categories, each time the page rendered Items that had been tagged with that category | PASS | PASS |
+| Commissions | Clicking the Commissions links will bring you to a page with all commissions content| CLicked link and the page rendered the commissions | PASS | PASS |
+| account icon | Gives a list of options to the user and added options to admin | Clicked Account icon as user | PASS | PASS |
+|||Clicked Account icon as admin | PASS |  PASS |
+| Log In | Sign In takes you to a sign in page |  Clicked Sign In | PASS | PASS |
+| Register | Register takes you to a register page |  Clicked Register in Nabvar | PASS | PASS |
+| Register Confirm email | Registering send a real email with a link to confirm your email | Registered as a new user using 10minutemail.com | BUTTON NOT STYLED | PASS | 
+| Logout | Logout takes you to a logout page |  Clicked Logged Out in Nabvar | PASS | PASS |
+| My Profile | Brings user to their profile page| Clicked my profile | PASS | PASS |
+|ADMIN EXRAS |
+| Store Management | clicking this brings you to add an item page | Clicked link| PASS | PASS |
+| Enquiries | clicking this brings admin to view all the enquires people have made from the contact form | Clicked link| PASS | PASS |
+| FAQ | clicking this brings you to add a FAQ page | Clicked link| PASS | PASS |
+| Cart icon | clicking this brings you to the cart page | Clicked link | PASS | PASS |
+| Cart amount| Adding items to your cart displays value on the navbar | added items to cart | PASS | PASS |
+| TOAST MESSAGES |
+| Sign In | Sign In message appears in banner |  Signed In | PASS | PASS |
+| Register | Register message appears in banner |  Registered as new User | PASS | PASS |
+| Logout | Logout message appears in banner |  Logged out | PASS | PASS |
+
+#### HOME PAGE 
+| Testing | Expected Outcome | Steps | Hover | Results | 
+|--------|---------|---------|---------| --------- |
+| Shop the gallery | clicking this button takes you to all the items in the store | Clicked button | PASS | PASS |
+
+
+#### ITEMS PAGE 
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| header displays the correct label |  |  | 
+| cards display correct info | cards display correct info | added item | | 
+| Clicking on image field | brings you to item detail page | clicked image | PASS | PASS |
+| category field | clicking link renders that category page | clicked link | PASS | PASS |
+| sort by | clicking renders drop down | clicked | PASS | - |
+| sort by choices | clicking choices orders the view from low to high price or vice versa | clicked | PASS | PASS |
+| Back to top | Clicking brings you to the top of the page | Clicked | PASS | PASS |
+| ADMIN EXTRAS |
+| ACCESS| Can only be accessed by Admin |
+| Edit | clicking brings you to Edit Items page | clicked |  PASS | PASS |
+| Delete | clicking renders a confirmation/delete pop up | clicked  | PASS | PASS |
+
+#### ITEMS DETAIL PAGE
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| extra info displayed | - | 
+| reviews button | clicking renders reviews page | clicked | PASS | PASS |
+| add reviews button | Pressing add review renders the review form | pressed the add review button | PASS | PASS |
+| Quantity button | add and minus buttons work | pressed plus and minus buttons | PASS | PASS |
+| Quantity button disabled | minus button disables when item is at 1 , plus disable when items are at 98 | pressed plus and minus buttons | PASS | PASS |
+|Quantity input negative numbers | cannot add negative numbers - user is prompted to correct their input | Entered -1 into input box | PASS | PASS |
+|Quantity input over 99 items | cannot add more than 99 items to cart - user is prompted to correct their input | Entered 100 into input box | PASS | PASS |
+| Quantity input over 99 items | cannot add more than 99 items to cart by adding in separate transactions - user is prompted by toast to correct their input | Entered 100 into input box | - | FAIL |
+|Update button | MISSING  | DOES IT NEED TO BE HERE OR JUST IN THE CART???
+|Delete button | MISSING |  DOES IT NEED TO BE HERE OR JUST IN THE CART???
+| Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
+| Add to cart | Adds item with quantity to cart | added various quantities of items to cart | PASS | PASS |
+| ADMIN EXTRAS |
+| ACCESS| Can only be accessed by Admin |
+| Edit Items button | Clicking renders Edit Items page |  clicked button | PASS | PASS |
+| Delete Items | Clicking renders Delete Items Pop up | clicked button | PASS | PASS |
+| ITEMS TOAST MESSAGES |
+| Edit item | Your Item was edited message appears | Edited an item | PASS |
+| Delete item| Your Item was deleted message appears | Deleted an item | PASS  |
 
 
 Return to [README.md](https://github.com/rachel-o-donnell/) 
