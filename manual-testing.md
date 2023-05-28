@@ -1,4 +1,5 @@
-COMMON | Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
+COMMON 
+| Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
 | Back to top | Clicking brings you to the top of the page | Clicked | PASS | PASS |
 | Admin extras |
 | Edit |
@@ -10,38 +11,6 @@ COMMON | Contact Us | Clicking link opens the contact form page | clicked link |
 | CHECKOUT POP UP | 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|--------|
-
-
-
-#### FAQ FORM 
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|--------|
-|CRUD FEATURES FAQS | Admin can create, read update and delete a FAQ | PASS |
-| ACCESS| Can only be accessed by Admin |
-| Relevant field and labels are displayed | 
-| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
-| Form Validation Question | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
-| Form Validation Answer | Post Will be uploaded and user returned to homepage, default category will be general| Try to submit only title and content | PASS |
-| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
-| Submit button |
-| Cancel Button |
-| ADMIN EXTRAS |
-| ACCESS| Can only be accessed by Admin |
-| Edit FAQ page |
-| Delete FAQ page | 
-
-&nbsp;
-
-### FAQ FORM VIEW: FAQS
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------|
-| Contact form submissions display in Admin FAQS Page |
-| ACCESS| Can only be accessed by Admin |
-| Add FAQs page |
-| All fields are displayed |
-| N/A is displayed if not filled |
-| Posts display on FAQ page |
-| Ordered By Date | Posted on appears on spell detail and is true to time and date posted | posted a spell | PASS |
 
 
 #### ADD ITEM FORM 
@@ -460,6 +429,38 @@ Manual tests were applied as I was building features to ensure all features adde
 | display and ordering | Are numbered appear by date time | Added an enquiry | - | PASS |
 | Optional fields | Optional fields display None or N/A if not completed | Added enquiry without these fields | - | PASS |
 | Image | Image is rendered if added | added  image to enquiry | - | FAIL | 
+
+#### ADD FAQ FORM 
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|--------|
+|CRUD FEATURES FAQS | Admin can create, read update and delete a FAQ | PASS |
+| ACCESS | Can only be accessed by Admin | 
+| Display | Relevant field and labels are displayed | - | - | PASS |
+| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | |
+| Form Validation Question | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  ||
+| Form Validation Answer | Post Will be uploaded and user returned to homepage, default category will be general| Try to submit only title and content | PASS |
+| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
+| Submit button |
+| Cancel Button |
+| ADMIN EXTRAS |
+| ACCESS| Can only be accessed by Admin |
+| Edit FAQ page |
+| Edit | clicking brings to Edit FAQ page | 
+| update FAQ | clicking brings to Delete FAQ page | Updated FAQ |  PASS | PASS |
+|Delete FAQ page |
+| Delete | clicking brings to Delete FAQ page | 
+
+&nbsp;
+
+### FAQ FORM VIEW: FAQS
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| Contact form submissions display on FAQS Page |
+| All fields are displayed | 
+| Ordered By Date | ??????? | Added FAQ | - | |
+| Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
+| Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
+
 
 
 &nbsp;
