@@ -449,7 +449,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | Select Image | Select Image Adds filename | added files | - | PASS | 
 | Submit button | clicking renders form to admin enquiries page | Clicked | PASS | PASS |
 | Cancel Button | clicking brings you to home page | Clicked | PASS | PASS |
-
+| ITEMS TOAST MESSAGES | message displays when submited | submitted form | - | PASS | 
 &nbsp;
 
 ### CONTACT FORM VIEW: ENQUIRIES
