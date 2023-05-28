@@ -13,30 +13,6 @@ COMMON
 |--------|---------|---------|---------|--------|
 
 
-#### ADD ITEM FORM 
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------
-| Relevant field and labels are displayed | PASS |
-| Category Dropdown | clicking displays a list of options | clicked | PASS | PASS |
-| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
-| Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
-| Form Validation Without Image | Item Will be added user returned to homepage, default category will be general| Try to submit only title and content | PASS |
-| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
-| Select Image has prompt| FAIL 
-| Select Image Adds filename | FAIL
-| ADD item button | Adds item to the store | clicked | 
-| Cancel Button | FAIL 
-| ITEMS TOAST MESSAGES |
-| ADD Item | Item added message appears | Added an item | - | FAIL |
-&nbsp;
-
-### ADD ITEM VIEW: ITEMS/ CATEGORIES
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------|
-| Contact form submissions display in All Items and Relevant Categories |
-| All fields are displayed |
-
-&nbsp;
 
 
 
@@ -468,5 +444,30 @@ Manual tests were applied as I was building features to ensure all features adde
 | Edit Faq | Your faq was edited message appears | Edited a comment | - | PASS |
 | Delete Faq | Your faq was ??????????
 
+#### ADD ITEM FORM 
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------
+| Relevant field and labels are displayed | PASS |
+| Category Dropdown | clicking displays a list of options | clicked | PASS | PASS |
+| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
+| Form Validation Only Required Fields | Dsiplays item in store and in the correct category fields |  Submitted from filled correctly  | PASS |
+| Form Validation Without Image |  |  | FAIL  |
+| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relevant info on all items page and all extra 
+details on the items detail page, post appears in relevant category search | PASS |
+| Select Image has prompt| FAIL 
+| Select Image Adds filename | FAIL
+| ADD item button | Adds item to the store | clicked | 
+| Cancel Button | FAIL 
+| ITEMS TOAST MESSAGES |
+| ADD Item | Item added message appears | Added an item | - | FAIL |
+&nbsp;
+
+### ADD ITEM VIEW: ITEMS/ CATEGORIES
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| Contact form submissions display in All Items and Relevant Categories |
+| All fields are displayed |
+
+&nbsp;
 
 &nbsp;
