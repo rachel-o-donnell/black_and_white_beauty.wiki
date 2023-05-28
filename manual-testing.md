@@ -17,10 +17,11 @@ Manual tests were applied as I was building features to ensure all features adde
 | Items | Items dropdown features a list of categories | Clicked Categories button | PASS | PASS |
 | Categories | Clicking the categories links will bring you to a page with all items relating to that category | Clicked all categories, each time the page rendered Items that had been tagged with that category | PASS | PASS |
 | Commissions | Clicking the Commissions links will bring you to a page with all commissions content| CLicked link and the page rendered the commissions | PASS | PASS |
-| account icon | Gives a list of options to the user and added options to admin | Clicked Account icon as user | |
+| account icon | Gives a list of options to the user and added options to admin | Clicked Account icon as user | PASS | PASS |
 |||Clicked Account icon as admin | PASS |  PASS |
 | Log In | Sign In takes you to a sign in page |  Clicked Sign In | PASS | PASS |
 | Register | Register takes you to a register page |  Clicked Register in Nabvar | PASS | PASS |
+| Register Confirm email | Registering send a real email with a link to confirm your email | Registered as a new user using 10minutemail.com | BUTTON NOT STYLED | PASS | 
 | Logout | Logout takes you to a logout page |  Clicked Logged Out in Nabvar | PASS | PASS |
 | My Profile | Brings user to their profile page| Clicked my profile | PASS | PASS |
 |ADMIN EXRAS |
@@ -121,10 +122,11 @@ Manual tests were applied as I was building features to ensure all features adde
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
 | Email address???? |
-| Delivery info (see more in forms) |
-| Order History Displayed |
-| Order Confirmation can be accessed by clicking the order number link |
-| Update Info button | 
+| Default Delivery info (Blank) (see more in  CHECKOUT FORM : PERSONAL DETAILS -> PROFILE PAGE ) | 
+| Update Info button | Editing the form and Clicking this saves the new information to the page | Crated new userr, entered info, clicked button | PASS | PASS |
+| Order History | Order History Displayed | Bought somethings as a user | 
+|Order Confirmation | Order Confirmation can be accessed by clicking the order number link | 
+
 
 #### CART
 | Testing | Expected Outcome | Steps | Hover | Results |
@@ -145,7 +147,24 @@ Manual tests were applied as I was building features to ensure all features adde
 | Adjust Cart |
 | Complete Order |
 
+#### CHECKOUT FORM : PERSONAL DETAILS
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------
+| Relevant field and labels are displayed | 
+| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
+| Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
+| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
+| Remember details box |
+| Credit card input |
 
+### CHECKOUT FORM : PERSONAL DETAILS -> PROFILE PAGE 
+| Testing | Expected Outcome | Steps | Results | Hover |
+|--------|---------|---------|---------|---------|
+| delivery info displayed in Profile Page if remember box is ticked |
+| ACCESS| Can only be accessed by User|
+
+
+&nbsp;
 
 
 
@@ -276,24 +295,7 @@ Manual tests were applied as I was building features to ensure all features adde
 
 7&nbsp;
 
-#### CHECKOUT FORM : PERSONAL DETAILS
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------
-| Relevant field and labels are displayed | 
-| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
-| Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
-| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
-| Remember details box |
-| Credit card input |
 
-### CHECKOUT FORM : PERSONAL DETAILS -> PROFILE PAGE 
-| Testing | Expected Outcome | Steps | Results | Hover |
-|--------|---------|---------|---------|---------|
-| delivery info displayed in Profile Page if remember box is ticked |
-| ACCESS| Can only be accessed by User|
-
-
-&nbsp;
 
 &nbsp;
 
