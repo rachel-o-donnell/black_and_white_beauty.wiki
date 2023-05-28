@@ -1,24 +1,8 @@
-
-
-#### COMISSIONS PAGE 
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------|
-| header displays the correct label |
-| cards display correct info |
-| Clicking on image field |
-| Contact button |
-| Back to top 
+COMMON | Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
+| Back to top | Clicking brings you to the top of the page | Clicked | PASS | PASS |
 | Admin extras |
 | Edit |
 | Delete |
-
-#### COMMISSIONS DETAIL PAGE
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------|
-| extra info |
-| Continue shopping |
-| Add to cart |
-| Contact button |
 
 
 #### PROFILE
@@ -449,4 +433,22 @@ Manual tests were applied as I was building features to ensure all features adde
 | checkout button | Go to secure checkout page | clicked | - | PASS| 
 | ADMIN EXTRA | 
 | Summary disabled | Summary Does not display when on x page | 
+
+#### COMISSIONS PAGE 
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| header displays the correct label | - | PASS | 
+| cards display correct info | - | PASS | 
+| Clicking on image field brings you to commission detail page | clicked | - | PASS | 
+| Back to top | Clicking brings you to the top of the page | Clicked | PASS | PASS |
+
+
+#### COMMISSIONS DETAIL PAGE
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| Displays extra info | PASS | 
+| Continue shopping || Clicking brings you back to all items page | Clicked | PASS | PASS 
+| Back to commissions button | Clicking brings you back to past commissions page | Clicked | PASS | PASS 
+| Contact button ?????? | 
+| Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
 
