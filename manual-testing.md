@@ -16,18 +16,18 @@ COMMON
 #### ADD ITEM FORM 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------
-| Relevant field and labels are displayed | 
-| Category Dropdown | 
+| Relevant field and labels are displayed | PASS |
+| Category Dropdown | clicking displays a list of options | clicked | PASS | PASS |
 | Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
 | Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
 | Form Validation Without Image | Item Will be added user returned to homepage, default category will be general| Try to submit only title and content | PASS |
 | Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
-| Select Image has prompt|
-| Select Image Adds filename |
-| Submit button |
-| Cancel Button |
+| Select Image has prompt| FAIL 
+| Select Image Adds filename | FAIL
+| ADD item button | Adds item to the store | clicked | 
+| Cancel Button | FAIL 
 | ITEMS TOAST MESSAGES |
-| ADD Item | Item added message appears | Added an item | - | PASS |
+| ADD Item | Item added message appears | Added an item | - | FAIL |
 &nbsp;
 
 ### ADD ITEM VIEW: ITEMS/ CATEGORIES
@@ -45,10 +45,12 @@ COMMON
 #### ERROR PAGES 
 | Testing | Expected Outcome | Steps | Results |
 |--------|---------|---------|---------|
-| 404 |  404 Error page appears when page request does not exist | entered /help at the end of the http | PASS
+| 404 |  404 Error page appears when page request does not exist | entered /help at the end of the http | PASS |
+| Continue shopping | clicking brings to all items page | clicked button | PASS | GIVE ANOTHER 404 |
 | 500 | 500 Error page appears when there is a server error | Unable to test server error|
+| Continue shopping | clicking brings to all items page | clicked button | PASS |  |
 | 403 | 403 Error page appears when user tries to acces a page they are not allowed | Added edit/1 to end of hhtp address when signed in as a different user than the author of the comment | PASS |
-
+| Continue shopping | clicking brings to all items page | clicked button | PASS |  |
 
 &nbsp;
 
@@ -56,10 +58,7 @@ COMMON
 | Testing | Expected Outcome | Steps | Results |
 |--------|---------|---------|---------|
 
-| FAQS |
-| Add Faq | Your Comment was deleted message appears | Added a comment | PASS |
-| Edit Faq| Your Comment was edited message appears | Edited a comment | PASS |
-| Delete Faq | Your Comment was deleted message appears | Deleted a comment | PASS |
+
 | CART |
 | Add Item to cart | Item added to cart appears with a summary of how many and a cart summary | Added multiple Items to cart | PASS |
 | Update quantity Item - item page | Your Comment was edited message appears | Updated cart amount from item detail page  |  |
@@ -338,6 +337,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | Back to top | Clicking brings you to the top of the page | Clicked | PASS | PASS |
 | Secure checkout |  Clicking brings you to checkout page | Clicked | PASS | PASS |
 
+
 #### CHECKOUT FORM : PERSONAL DETAILS
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
@@ -442,8 +442,9 @@ Manual tests were applied as I was building features to ensure all features adde
 | Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
 | Submit button |
 | Cancel Button |
-
-
+| FAQS |
+| FAQS TOAST MESSAGES |
+| Add Faq | Your Comment was deleted message appears | Added a comment | PASS |
 
 
 &nbsp;
@@ -463,6 +464,9 @@ Manual tests were applied as I was building features to ensure all features adde
 | update FAQ | clicking brings to Delete FAQ page | Updated FAQ |  PASS | PASS |
 |Delete FAQ page |
 | Delete | clicking brings to Delete FAQ page | 
+| FAQS TOAST MESSAGES ||
+| Edit Faq | Your faq was edited message appears | Edited a comment | - | PASS |
+| Delete Faq | Your faq was ??????????
 
 
 &nbsp;
