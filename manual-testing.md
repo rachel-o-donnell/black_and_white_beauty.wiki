@@ -16,35 +16,11 @@ COMMON
 
 
 
-&nbsp;
 
-#### ERROR PAGES 
-| Testing | Expected Outcome | Steps | Results |
-|--------|---------|---------|---------|
-| 404 |  404 Error page appears when page request does not exist | entered /help at the end of the http | PASS |
-| Continue shopping | clicking brings to all items page | clicked button | PASS | GIVE ANOTHER 404 |
-| 500 | 500 Error page appears when there is a server error | Unable to test server error|
-| Continue shopping | clicking brings to all items page | clicked button | PASS |  |
-| 403 | 403 Error page appears when user tries to acces a page they are not allowed | Added edit/1 to end of hhtp address when signed in as a different user than the author of the comment | PASS |
-| Continue shopping | clicking brings to all items page | clicked button | PASS |  |
 
 &nbsp;
 
-#### Toasts Messages: PASS
-| Testing | Expected Outcome | Steps | Results |
-|--------|---------|---------|---------|
 
-
-| CART |
-| Add Item to cart | Item added to cart appears with a summary of how many and a cart summary | Added multiple Items to cart | PASS |
-| Update quantity Item - item page | Your Comment was edited message appears | Updated cart amount from item detail page  |  |
-| Update quantity Item in cart - cart page | Your cart was edited message appears | Updated cart amount from cart page | |
-|Quantity input negative numbers | cannot add negative numbers | PASS |
-| Delete an Item in cart - item page | Your Comment was deleted message appears | Deleted an item | PASS |
-| Delete an Item in cart - cart page| Your Item was deleted message appears | Deleted an item | PASS |
-| COMMISSSIONS |
-| Add commission | Your Comment was deleted message appears | Added a comment | PASS |
-| CONTACT |
 
 
 &nbsp;
@@ -243,7 +219,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | Delete item| Your Item was deleted message appears | Deleted an item | PASS  |
 
 
-#### CART TOAST
+#### CART POP UP 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
 | cart summary | displays summary of cart items | added items to cart | - |PASS |
@@ -252,6 +228,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | checkout button | Go to secure checkout page | clicked | - | PASS| 
 | ADMIN EXTRA | 
 | Summary disabled | Summary Does not display when on x page | 
+
 
 #### COMISSIONS PAGE 
 | Testing | Expected Outcome | Steps | Hover | Results |
@@ -312,6 +289,16 @@ Manual tests were applied as I was building features to ensure all features adde
 | Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
 | Back to top | Clicking brings you to the top of the page | Clicked | PASS | PASS |
 | Secure checkout |  Clicking brings you to checkout page | Clicked | PASS | PASS |
+
+#### TOAST MESSAGES CART AND ADDING TO CART
+| Testing | Expected Outcome | Steps | Results |
+|--------|---------|---------|---------|
+| Add Item to cart | Item added to cart appears with a summary of how many and a cart summary | Added multiple Items to cart | PASS |
+| Update quantity Item - item page | Your Comment was edited message appears | Updated cart amount from item detail page  |  |
+| Update quantity Item in cart - cart page | Your cart was edited message appears | Updated cart amount from cart page | |
+|Quantity input negative numbers | cannot add negative numbers | PASS |
+| Delete an Item in cart - item page | Your Comment was deleted message appears | Deleted an item | PASS |
+| Delete an Item in cart - cart page| Your Item was deleted message appears | Deleted an item | PASS |
 
 
 #### CHECKOUT FORM : PERSONAL DETAILS
@@ -469,5 +456,16 @@ details on the items detail page, post appears in relevant category search | PAS
 | All fields are displayed |
 
 &nbsp;
+&nbsp;
+
+#### ERROR PAGES 
+| Testing | Expected Outcome | Steps | Results |
+|--------|---------|---------|---------|
+| 404 |  404 Error page appears when page request does not exist | entered /help at the end of the http | PASS |
+| Continue shopping | clicking brings to all items page | clicked button | PASS | GIVE ANOTHER 404 |
+| 500 | 500 Error page appears when there is a server error | Unable to test server error|
+| Continue shopping | clicking brings to all items page | clicked button | PASS |  |
+| 403 | 403 Error page appears when user tries to acces a page they are not allowed | Added edit/1 to end of hhtp address when signed in as a different user than the author of the comment | PASS |
+| Continue shopping | clicking brings to all items page | clicked button | PASS |  |
 
 &nbsp;
