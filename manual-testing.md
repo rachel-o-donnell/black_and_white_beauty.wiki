@@ -8,35 +8,14 @@ COMMON
 | Submit button | clicking renders form to admin enquiries page | Clicked | PASS | PASS |
 | Cancel Button | clicking brings you to home page | Clicked | PASS | PASS |
 
-| CHECKOUT POP UP | 
+### 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|--------|
 
-
-
-
-
-
-
 &nbsp;
 
 
-
-
-&nbsp;
-
-#### FOOTER
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------|
-| Fontawesome icons | Clicking Fontawesome icons opens the respective page in a new tab, LinkedIN and Github are linked to my own pages | Clicked each icon | PASS | PASS | PASS |
-| Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
-| FAQ | Clicking link opens the FAQ page | clicked link |  PASS | PASS |
-| Sitemap /privacy policy | Clicking link opens the FAQ page | clicked link |   |  |
-| Mailchimp | Subscribing should add you to mailchimp email | added email and clicked subscribe , checked if the mailchimp user number increased | PASS | PASS |
-| Irish Wildlife Trust Logo | Clicking Logo link brings you to the IWT.ie page | Clicked logo | PASS | PASS |
-| Footer Logo | Footer Logo link brings you to the home page | Clicked footer logo | PASS | PASS |
-
-#### Responsiveness 
+# Responsiveness 
 | Testing | Results |
 |--------|---------|
 | Navbar - goes to burger | PASS |
@@ -102,8 +81,6 @@ Wc3 HTML - All pages pass without error
 | Order confirmation page | FAIL 
 
 
-
-CRUD FEATURES FAQS | Admin can create, read update and delete a FAQ | PASS |
 ### PYTHON
 Pycodestyle? - pep 8 replacement
 
@@ -119,19 +96,15 @@ Jigsaw Wc3 validation - passes without error
 ### Lighthouse 
 
 lighthouse scores can be found here 
-[Lighthouse](/docs/lighthouse/dt-add-spell.png)
-[Lighthouse](/docs/lighthouse/dt-categories.png)
-[Lighthouse](/docs/lighthouse/dt-categories.png)
-[Lighthouse](/docs/lighthouse/dt-home.png)
-[Lighthouse](/docs/lighthouse/dt-loggout.png)
-[Lighthouse](/docs/lighthouse/mob-add-spell.png)
-[Lighthouse](/docs/lighthouse/dt-loggout.png)
-[Lighthouse](/docs/lighthouse/home-mobile-lh.png)
-[Lighthouse](/docs/lighthouse/mob-categories.png)
-[Lighthouse](/docs/lighthouse/dt-loggout.png)
-[Lighthouse](/docs/lighthouse/mob-loggout.png)
-[Lighthouse](/docs/lighthouse/mob-register.png)
-[Lighthouse](/docs/lighthouse/mob-spell-detail.png)
+[Lighthouse](/docs/lighthouse/)
+[Lighthouse](/docs/lighthouse/)
+[Lighthouse](/docs/lighthouse/)
+[Lighthouse](/docs/lighthouse/)
+[Lighthouse](/docs/lighthouse/)
+[Lighthouse](/docs/lighthouse/)
+[Lighthouse](/docs/lighthouse/)
+[Lighthouse](/docs/lighthouse/)
+
 
 Return to [README.md](https://github.com/rachel-o-donnell/) 
 
@@ -144,8 +117,10 @@ Return to [README.md](https://github.com/rachel-o-donnell/)
 Manual tests were applied as I was building features to ensure all features added were as fully finished as needed at their respective stages. Any bugs found were either dealt with immediately or noted in READme for future fixing. Validators of affected/changed files /pages were rechecked after each bug fix after initial validation had begun
 
 &nbsp;
+
 ### Hover Category Column expectations and steps : button changes color or adds an underline when hovered over and/or curser changes | hovered over Post button 
 
+&nbsp;
 
 #### NAVBAR 
 | Testing | Expected Outcome | Steps | Hover | Results |
@@ -174,11 +149,14 @@ Manual tests were applied as I was building features to ensure all features adde
 | Register | Register message appears in banner |  Registered as new User | PASS | PASS |
 | Logout | Logout message appears in banner |  Logged out | PASS | PASS |
 
+&nbsp;
+
 #### HOME PAGE 
 | Testing | Expected Outcome | Steps | Hover | Results | 
 |--------|---------|---------|---------| --------- |
 | Shop the gallery | clicking this button takes you to all the items in the store | Clicked button | PASS | PASS |
 
+&nbsp;
 
 #### ITEMS PAGE 
 | Testing | Expected Outcome | Steps | Hover | Results |
@@ -194,6 +172,8 @@ Manual tests were applied as I was building features to ensure all features adde
 | ACCESS| Can only be accessed by Admin |
 | Edit | clicking brings you to Edit Items page | clicked |  PASS | PASS |
 | Delete | clicking renders a confirmation/delete pop up | clicked  | PASS | PASS |
+
+&nbsp;
 
 #### ITEMS DETAIL PAGE
 | Testing | Expected Outcome | Steps | Hover | Results |
@@ -218,6 +198,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | Edit item | Your Item was edited message appears | Edited an item | PASS |
 | Delete item| Your Item was deleted message appears | Deleted an item | PASS  |
 
+&nbsp;
 
 #### CART POP UP 
 | Testing | Expected Outcome | Steps | Hover | Results |
@@ -229,6 +210,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | ADMIN EXTRA | 
 | Summary disabled | Summary Does not display when on x page | 
 
+&nbsp;
 
 #### COMISSIONS PAGE 
 | Testing | Expected Outcome | Steps | Hover | Results |
@@ -238,6 +220,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | Clicking on image field brings you to commission detail page | clicked | - | PASS | 
 | Back to top | Clicking brings you to the top of the page | Clicked | PASS | PASS |
 
+&nbsp;
 
 #### COMMISSIONS DETAIL PAGE
 | Testing | Expected Outcome | Steps | Hover | Results |
@@ -248,6 +231,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | Contact button ?????? | 
 | Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
 
+&nbsp;
 
 #### PROFILE
 | Testing | Expected Outcome | Steps | Hover | Results |
@@ -260,6 +244,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | ITEMS TOAST MESSAGES |
 | Update Info | Update info message appears | Updated info | - | PASS |
 
+&nbsp;
 
 #### ORDER CONFIRMATION PAGE 
 | Testing | Expected Outcome | Steps | Results | Hover |
@@ -267,6 +252,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | Full order summary is displayed | PASS |
 | Back to profile button | PASS | PASS | 
 
+&nbsp;
 
 #### CART
 | Testing | Expected Outcome | Steps | Hover | Results |
@@ -290,6 +276,8 @@ Manual tests were applied as I was building features to ensure all features adde
 | Back to top | Clicking brings you to the top of the page | Clicked | PASS | PASS |
 | Secure checkout |  Clicking brings you to checkout page | Clicked | PASS | PASS |
 
+&nbsp;
+
 #### TOAST MESSAGES CART AND ADDING TO CART
 | Testing | Expected Outcome | Steps | Results |
 |--------|---------|---------|---------|
@@ -300,6 +288,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | Delete an Item in cart - item page | Your Comment was deleted message appears | Deleted an item | PASS |
 | Delete an Item in cart - cart page| Your Item was deleted message appears | Deleted an item | PASS |
 
+&nbsp;
 
 #### CHECKOUT FORM : PERSONAL DETAILS
 | Testing | Expected Outcome | Steps | Hover | Results |
@@ -318,11 +307,6 @@ Manual tests were applied as I was building features to ensure all features adde
 | Success message | Confirmation message appears with order number | Completed a purchase | - | PASS |
 
 &nbsp;
-
-
-
-
-
 
 
 #### FORMS 
@@ -346,7 +330,6 @@ Manual tests were applied as I was building features to ensure all features adde
 | Submit button | clicking bring submits review, review renders in correct area | clicked | PASS | PASS |
 | Cancel Button | clicking bring back to home page | clicked | PASS | PASS |
 
-7&nbsp;
 &nbsp;
 
 ### REVIEW FORM VIEW: REVIEWS
@@ -366,7 +349,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | ADD review| Item added message appears | Added review | - | PASS |
 | Delete review | Your Item was deleted message appears | Deleted a spell | - | PASS  | 
 
-7&nbsp;
+&nbsp;
 
 #### CONTACT FORM
 | Testing | Expected Outcome | Steps | Hover | Results |
@@ -382,6 +365,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | Submit button | clicking renders form to admin enquiries page | Clicked | PASS | PASS |
 | Cancel Button | clicking brings you to home page | Clicked | PASS | PASS |
 | ITEMS TOAST MESSAGES | message displays when submited | submitted form | - | PASS | 
+
 &nbsp;
 
 ### CONTACT FORM VIEW: ENQUIRIES
@@ -392,6 +376,8 @@ Manual tests were applied as I was building features to ensure all features adde
 | display and ordering | Are numbered appear by date time | Added an enquiry | - | PASS |
 | Optional fields | Optional fields display None or N/A if not completed | Added enquiry without these fields | - | PASS |
 | Image | Image is rendered if added | added  image to enquiry | - | FAIL | 
+
+&nbsp;
 
 #### ADD FAQ FORM 
 | Testing | Expected Outcome | Steps | Hover | Results |
@@ -408,7 +394,6 @@ Manual tests were applied as I was building features to ensure all features adde
 | FAQS |
 | FAQS TOAST MESSAGES |
 | Add Faq | Your Comment was deleted message appears | Added a comment | PASS |
-
 
 &nbsp;
 
@@ -431,6 +416,8 @@ Manual tests were applied as I was building features to ensure all features adde
 | Edit Faq | Your faq was edited message appears | Edited a comment | - | PASS |
 | Delete Faq | Your faq was ??????????
 
+&nbsp;
+
 #### ADD ITEM FORM 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------
@@ -447,6 +434,7 @@ details on the items detail page, post appears in relevant category search | PAS
 | Cancel Button | FAIL 
 | ITEMS TOAST MESSAGES |
 | ADD Item | Item added message appears | Added an item | - | FAIL |
+
 &nbsp;
 
 ### ADD ITEM VIEW: ITEMS/ CATEGORIES
@@ -455,7 +443,6 @@ details on the items detail page, post appears in relevant category search | PAS
 | Contact form submissions display in All Items and Relevant Categories |
 | All fields are displayed |
 
-&nbsp;
 &nbsp;
 
 #### ERROR PAGES 
@@ -467,5 +454,18 @@ details on the items detail page, post appears in relevant category search | PAS
 | Continue shopping | clicking brings to all items page | clicked button | PASS |  |
 | 403 | 403 Error page appears when user tries to acces a page they are not allowed | Added edit/1 to end of hhtp address when signed in as a different user than the author of the comment | PASS |
 | Continue shopping | clicking brings to all items page | clicked button | PASS |  |
+
+&nbsp;
+
+#### FOOTER
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| Fontawesome icons | Clicking Fontawesome icons opens the respective page in a new tab, LinkedIN and Github are linked to my own pages | Clicked each icon | PASS | PASS | PASS |
+| Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
+| FAQ | Clicking link opens the FAQ page | clicked link |  PASS | PASS |
+| Sitemap /privacy policy | Clicking link opens the FAQ page | clicked link |   |  |
+| Mailchimp | Subscribing should add you to mailchimp email | added email and clicked subscribe , checked if the mailchimp user number increased | PASS | PASS |
+| Irish Wildlife Trust Logo | Clicking Logo link brings you to the IWT.ie page | Clicked logo | PASS | PASS |
+| Footer Logo | Footer Logo link brings you to the home page | Clicked footer logo | PASS | PASS |
 
 &nbsp;
