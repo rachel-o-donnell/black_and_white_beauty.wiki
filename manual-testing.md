@@ -4,38 +4,14 @@ COMMON | Contact Us | Clicking link opens the contact form page | clicked link |
 | Edit |
 | Delete |
 | Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
-
+| Submit button | clicking renders form to admin enquiries page | Clicked | PASS | PASS |
+| Cancel Button | clicking brings you to home page | Clicked | PASS | PASS |
 
 | CHECKOUT POP UP | 
-
-
-
-#### CONTACT FORM
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|--------|
-| Relevant field and labels are displayed | - | - | - | PASS |
-| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
-| Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
-| Form Validation With Image | Post Will be uploaded and user returned to homepage, default category will be general| Try to submit only title and content | PASS |
-| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
-| Dropdown menu |
-| Select Image has prompt|
-| Select Image Adds filename |
-| Submit button |
-| Cancel Button |
 
-&nbsp;
 
-### CONTACT FORM VIEW: ENQUIRIES
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------|
-| Contact form submissions display in Admin Enquiries Page |
-| Are numbered
-| appear by date time |
-| All fields are displayed |
-| N/A is displayed if not filled |
-
-&nbsp;
 
 #### FAQ FORM 
 | Testing | Expected Outcome | Steps | Hover | Results |
@@ -162,6 +138,7 @@ COMMON | Contact Us | Clicking link opens the contact form page | clicked link |
 | Login | PASS |
 | My Profile page | PASS |
 | ORDER CONFIRMATION PAGE | FAIL 
+| Enquiries.html | FAIL 
 
 &nbsp;
 
@@ -196,7 +173,7 @@ Wc3 HTML - All pages pass without error
 | CART.HTML WITH ITEMS | PASS |
 | CART EMPTY HTML | PASS |
 | Contact.html | PASS |
-| Enquiries.html |
+| Enquiries.html | FAIL 
 | Faq page |
 | add Faq page |
 | edit Faq page |
@@ -458,3 +435,31 @@ Manual tests were applied as I was building features to ensure all features adde
 | Delete review | Your Item was deleted message appears | Deleted a spell | - | PASS  | 
 
 7&nbsp;
+
+#### CONTACT FORM
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|--------|
+| Relevant field and labels are displayed | - | - | - | PASS |
+| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |  Try to submit empty form | - | PASS |
+| Form Validation Only Required Fields | Form submits and rendered in enquiries  |  Try to submit only title  | PASS |
+| Form Validation With Image | Post Will be uploaded and user returned to homepage, default category will be general| Try to submit only title and content | PASS |
+| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on ADMIN Enquiries page | PASS |
+| Dropdown menu | displays a list to choose from when clicked  | clicked  | PASS | PASS | 
+| Select Image | Select Image has prompt| - | - | - | PASS |
+| Select Image | Select Image Adds filename | added files | - | PASS | 
+| Submit button | clicking renders form to admin enquiries page | Clicked | PASS | PASS |
+| Cancel Button | clicking brings you to home page | Clicked | PASS | PASS |
+
+&nbsp;
+
+### CONTACT FORM VIEW: ENQUIRIES
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| Contact form submissions display in Admin Enquiries Page | - | - | - | PASS | 
+| All fields are displayed | - | - | - | PASS | 
+| display and ordering | Are numbered appear by date time | Added an enquiry | - | PASS |
+| Optional fields | Optional fields display None or N/A if not completed | Added enquiry without these fields | - | PASS |
+| Image | Image is rendered if added | added  image to enquiry | - | FAIL | 
+
+
+&nbsp;
