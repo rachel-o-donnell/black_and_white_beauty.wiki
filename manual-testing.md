@@ -10,53 +10,6 @@ COMMON | Contact Us | Clicking link opens the contact form page | clicked link |
 
 
 
-
-
-#### FORMS 
-
-
-#### REVIEWS 
-#### ADD A REVIEW FORM
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|---------|
-| Relevant field and labels are displayed | 
-| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
-| Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
-| Form Validation With Image | Post Will be uploaded and user returned to homepage, default category will be general| Try to submit only title and content | PASS |
-| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
-| Dropdown menu |
-| Select Image has prompt|
-| Select Image Adds filename |
-| Featured Button has prompt  | FAIL WRONG STYLING 
-| Featured tick box | ticking this publishes review to site  otherwise renders in django admin | PASS | FAIL | 
-| Submit button |clicking bring submits review, review renders in correct area | clicked | PASS | PASS |
-| Cancel Button | clicking bring back to home page | clicked | PASS | PASS |
-
-7&nbsp;
-&nbsp;
-
-### REVIEW FORM VIEW: REVIEWS
-| Testing | Expected Outcome | Steps | Results | Hover |
-|--------|---------|---------|---------|---------|
-| Review form submissions are rendered for correct item | PASS | 
-| header displays the correct label | Reviews header should match the item | clicked on reviews | PASS | PASS | 
-| appear by Oldest to newest | PASS |
-| All fields are displayed | - | added a review | 
-| Featured tick box | ticking this publishes review to site  otherwise renders in django admin | PASS | FAIL | 
-| ADMIN EXTRAS |
-| ACCESS| Can only be accessed by Admin |
-| Delete Review page | PASS | PASS |
-| Back to top button | Only displays is there are reviews | Looked at items with and without views | PASS | PASS | 
-
-| REVIEWS TOAST MESSAGES |
-| ADD review| Item added message appears | Added review | PASS |
-| Delete review | Your Item was deleted message appears | Deleted a spell | PASS  | 
-| Delete review | Only accesible to Admin |
-7&nbsp;
-
-
-&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&START HERE 
-
 #### CONTACT FORM
 | Testing | Expected Outcome | Steps | Results | Hover |
 |--------|---------|---------|---------|--------|
@@ -82,7 +35,7 @@ COMMON | Contact Us | Clicking link opens the contact form page | clicked link |
 | All fields are displayed |
 | N/A is displayed if not filled |
 
-7&nbsp;
+&nbsp;
 
 #### FAQ FORM 
 | Testing | Expected Outcome | Steps | Results | Hover |
@@ -138,7 +91,7 @@ COMMON | Contact Us | Clicking link opens the contact form page | clicked link |
 | Contact form submissions display in All Items and Relevant Categories |
 | All fields are displayed |
 
-7&nbsp;
+&nbsp;
 
 
 
@@ -456,3 +409,52 @@ Manual tests were applied as I was building features to ensure all features adde
 | Success message | Confirmation message appears with order number | Completed a purchase | - | PASS |
 
 &nbsp;
+
+
+
+
+
+
+
+#### FORMS 
+
+
+#### REVIEWS 
+#### ADD A REVIEW FORM
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------|
+| Relevant field and labels are displayed | - | - | - | PASS |
+| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | - | PASS |
+| Form Validation Only Required Fields | clicking submits review, review renders in correct area |  submit only required fields  | - | PASS |
+| Form Validation With Image | clicking submits review, review renders in correct area with image | Submit form with image | -  | PASS |
+| Form Validation Without Image | clicking submits review, review renders in correct area with stock image of the item | Submit form with image | -  | PASS |
+| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details  | PASS |
+| Dropdown menu |
+| Select Image has prompt|
+| Select Image Adds filename |
+| Featured Button has prompt  | FAIL WRONG STYLING 
+| Featured tick box | ticking this publishes review to site  otherwise renders in django admin | PASS | FAIL | 
+| Submit button | clicking bring submits review, review renders in correct area | clicked | PASS | PASS |
+| Cancel Button | clicking bring back to home page | clicked | PASS | PASS |
+
+7&nbsp;
+&nbsp;
+
+### REVIEW FORM VIEW: REVIEWS
+| Testing | Expected Outcome | Steps | Results | Hover |
+|--------|---------|---------|---------|---------|
+| Review form submissions are rendered for correct item ( CAN CHANGE THE NAME THOUGH ) | PASS | 
+| header displays the correct label | Reviews header should match the item | clicked on reviews | PASS | PASS | 
+| appear by Oldest to newest | PASS |
+| All fields are displayed | - | added a review | - | PASS | 
+| Featured tick box | ticking this publishes review to site  otherwise renders in django admin | PASS | FAIL | 
+| Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
+| ADMIN EXTRAS |
+| Delete | Delete Review page  | PASS | PASS | SHOULD THERE BE A MOAL HERE???? 
+| Delete Review page | PASS | PASS |
+| Back to top button | Only displays if there are reviews | Looked at items with and without views | PASS | MISSING | 
+| REVIEWS TOAST MESSAGES |
+| ADD review| Item added message appears | Added review | - | PASS |
+| Delete review | Your Item was deleted message appears | Deleted a spell | - | PASS  | 
+
+7&nbsp;
