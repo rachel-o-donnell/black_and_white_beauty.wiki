@@ -442,13 +442,9 @@ Manual tests were applied as I was building features to ensure all features adde
 | Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
 | Submit button |
 | Cancel Button |
-| ADMIN EXTRAS |
-| ACCESS| Can only be accessed by Admin |
-| Edit FAQ page |
-| Edit | clicking brings to Edit FAQ page | 
-| update FAQ | clicking brings to Delete FAQ page | Updated FAQ |  PASS | PASS |
-|Delete FAQ page |
-| Delete | clicking brings to Delete FAQ page | 
+
+
+
 
 &nbsp;
 
@@ -460,7 +456,13 @@ Manual tests were applied as I was building features to ensure all features adde
 | Ordered By Date | ??????? | Added FAQ | - | |
 | Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
 | Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
-
+| ADMIN EXTRAS |
+| ACCESS| Can only be accessed by Admin |
+| Edit FAQ page |
+| Edit | clicking brings to Edit FAQ page | 
+| update FAQ | clicking brings to Delete FAQ page | Updated FAQ |  PASS | PASS |
+|Delete FAQ page |
+| Delete | clicking brings to Delete FAQ page | 
 
 
 &nbsp;
