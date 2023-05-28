@@ -11,9 +11,9 @@ COMMON | Contact Us | Clicking link opens the contact form page | clicked link |
 
 
 #### CONTACT FORM
-| Testing | Expected Outcome | Steps | Results | Hover |
+| Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|--------|
-| Relevant field and labels are displayed | 
+| Relevant field and labels are displayed | - | - | - | PASS |
 | Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
 | Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  | PASS |
 | Form Validation With Image | Post Will be uploaded and user returned to homepage, default category will be general| Try to submit only title and content | PASS |
@@ -27,7 +27,7 @@ COMMON | Contact Us | Clicking link opens the contact form page | clicked link |
 &nbsp;
 
 ### CONTACT FORM VIEW: ENQUIRIES
-| Testing | Expected Outcome | Steps | Results | Hover |
+| Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
 | Contact form submissions display in Admin Enquiries Page |
 | Are numbered
@@ -38,7 +38,7 @@ COMMON | Contact Us | Clicking link opens the contact form page | clicked link |
 &nbsp;
 
 #### FAQ FORM 
-| Testing | Expected Outcome | Steps | Results | Hover |
+| Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|--------|
 |CRUD FEATURES FAQS | Admin can create, read update and delete a FAQ | PASS |
 | ACCESS| Can only be accessed by Admin |
@@ -57,7 +57,7 @@ COMMON | Contact Us | Clicking link opens the contact form page | clicked link |
 &nbsp;
 
 ### FAQ FORM VIEW: FAQS
-| Testing | Expected Outcome | Steps | Results | Hover |
+| Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
 | Contact form submissions display in Admin FAQS Page |
 | ACCESS| Can only be accessed by Admin |
@@ -86,7 +86,7 @@ COMMON | Contact Us | Clicking link opens the contact form page | clicked link |
 &nbsp;
 
 ### ADD ITEM VIEW: ITEMS/ CATEGORIES
-| Testing | Expected Outcome | Steps | Results | Hover |
+| Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
 | Contact form submissions display in All Items and Relevant Categories |
 | All fields are displayed |
