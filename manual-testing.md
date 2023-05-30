@@ -38,6 +38,9 @@ COMMON
 | My Profile page | PASS |
 | ORDER CONFIRMATION PAGE | FAIL 
 | Enquiries.html | FAIL 
+#### EDIT ITEM FORM 
+| With image |
+| Without image |
 
 &nbsp;
 
@@ -77,7 +80,8 @@ Wc3 HTML - All pages pass without error
 | add Faq page |
 | edit Faq page |
 | delete FAq page |
-
+#### EDIT ITEM FORM | With image |
+| Without image |
 | Order confirmation page | FAIL 
 
 
@@ -135,7 +139,7 @@ Manual tests were applied as I was building features to ensure all features adde
 |||Clicked Account icon as admin | PASS |  PASS |
 | Log In | Sign In takes you to a sign in page |  Clicked Sign In | PASS | PASS |
 | Register | Register takes you to a register page |  Clicked Register in Nabvar | PASS | PASS |
-| Register Confirm email | Registering send a real email with a link to confirm your email | Registered as a new user using 10minutemail.com | BUTTON NOT STYLED | PASS | 
+| Register Confirm email | Registering send a real email with a link to confirm your email | Registered as a new user using 10minutemail.com | PASS | PASS | 
 | Logout | Logout takes you to a logout page |  Clicked Logged Out in Nabvar | PASS | PASS |
 | My Profile | Brings user to their profile page| Clicked my profile | PASS | PASS |
 |ADMIN EXRAS |
@@ -444,6 +448,12 @@ details on the items detail page, post appears in relevant category search | PAS
 | All fields are displayed |
 
 &nbsp;
+
+#### EDIT ITEM FORM 
+| Testing | Expected Outcome | Steps | Hover | Results |
+|--------|---------|---------|---------|---------
+| Image renders | Image of item renders |
+| With image | Filename appears in red | added a new filename |
 
 #### ERROR PAGES 
 | Testing | Expected Outcome | Steps | Results |
