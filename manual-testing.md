@@ -165,11 +165,11 @@ Manual tests were applied as I was building features to ensure all features adde
 #### ITEMS PAGE 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
-| header displays the correct label |  |  | 
-| cards display correct info | cards display correct info | added item | | 
+| header displays the correct label | header displays a corresponding title depending on search  - | All Items | 
+| cards display correct info | cards display correct info | added item | PASS | PASS | 
 | Clicking on image field | brings you to item detail page | clicked image | PASS | PASS |
 | category field | clicking link renders that category page | clicked link | PASS | PASS |
-| sort by | clicking renders drop down | clicked | PASS | - |
+| sort by | clicking renders drop down | clicked | PASS | PASS |
 | sort by choices | clicking choices orders the view from low to high price or vice versa | clicked | PASS | PASS |
 | Back to top | Clicking brings you to the top of the page | Clicked | PASS | PASS |
 | ADMIN EXTRAS |
@@ -182,14 +182,14 @@ Manual tests were applied as I was building features to ensure all features adde
 #### ITEMS DETAIL PAGE
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
-| extra info displayed | - | 
+| extra info displayed | - |  - |  - | PASS|
 | reviews button | clicking renders reviews page | clicked | PASS | PASS |
 | add reviews button | Pressing add review renders the review form | pressed the add review button | PASS | PASS |
 | Quantity button | add and minus buttons work | pressed plus and minus buttons | PASS | PASS |
 | Quantity button disabled | minus button disables when item is at 1 , plus disable when items are at 98 | pressed plus and minus buttons | PASS | PASS |
 |Quantity input negative numbers | cannot add negative numbers - user is prompted to correct their input | Entered -1 into input box | PASS | PASS |
 |Quantity input over 99 items | cannot add more than 99 items to cart - user is prompted to correct their input | Entered 100 into input box | PASS | PASS |
-| Quantity input over 99 items | cannot add more than 99 items to cart by adding in separate transactions - user is prompted by toast to correct their input | Entered 100 into input box | - | FAIL |
+| Quantity input over 99 items | cannot add more than 99 items to cart by adding in separate transactions - user is prompted by toast to correct their input | Entered 100 into input box | - | FAIL | - Send the message but still adds the items
 |Update button | MISSING  | DOES IT NEED TO BE HERE OR JUST IN THE CART???
 |Delete button | MISSING |  DOES IT NEED TO BE HERE OR JUST IN THE CART???
 | Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
@@ -199,16 +199,15 @@ Manual tests were applied as I was building features to ensure all features adde
 | Edit Items button | Clicking renders Edit Items page |  clicked button | PASS | PASS |
 | Delete Items | Clicking renders Delete Items Pop up | clicked button | PASS | PASS |
 | ITEMS TOAST MESSAGES |
-| Edit item | Your Item was edited message appears | Edited an item | PASS |
-| Delete item| Your Item was deleted message appears | Deleted an item | PASS  |
-
+| Edit item | Your Item was edited message appears | Edited an item | PASS | PASS |
+| Delete item| Your Item was deleted message appears | Deleted an item | PASS | PASS |
 &nbsp;
 
 #### CART POP UP 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
 | cart summary | displays summary of cart items | added items to cart | - |PASS |
-| Free delivery prompt | If free delivery threshold isnt met message is displayed with how much more to spend to get free delivery | Added items below threshold value| - | PASS|
+| Free delivery prompt | If free delivery threshold isn't met message is displayed with how much more to spend to get free delivery | Added items below threshold value| - | PASS|
 | Free delivery prompt not displaying | When threshold is met no message is displayed | Added items over threshold | IS THIS SUPPOSED TO ADD A MESSAGE? WOULD BE GOOD IF IT DID | - | 
 | checkout button | Go to secure checkout page | clicked | - | PASS| 
 | ADMIN EXTRA | 
@@ -231,8 +230,6 @@ Manual tests were applied as I was building features to ensure all features adde
 |--------|---------|---------|---------|---------|
 | Displays extra info | PASS | 
 | Continue shopping || Clicking brings you back to all items page | Clicked | PASS | PASS 
-| Back to commissions button | Clicking brings you back to past commissions page | Clicked | PASS | PASS 
-| Contact button ?????? | 
 | Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
 
 &nbsp;
@@ -253,7 +250,7 @@ Manual tests were applied as I was building features to ensure all features adde
 #### ORDER CONFIRMATION PAGE 
 | Testing | Expected Outcome | Steps | Results | Hover |
 |--------|---------|---------|---------|---------|
-| Full order summary is displayed | PASS |
+| Full order summary is displayed - | PASS |
 | Back to profile button | PASS | PASS | 
 
 &nbsp;
@@ -264,7 +261,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | Cart empty |
 | Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
 | Cart with items |
-| Items displayed | - | PASS | 
+| Items displayed | - | - | - | PASS | 
 | Quantity button | add and minus buttons work | pressed plus and minus buttons | PASS | PASS |
 | Quantity button disabled | minus button disables when item is at 1 , plus disable when items are at 98 | pressed plus and minus buttons | PASS | PASS |
 |Quantity input negative numbers | cannot add negative numbers - user is prompted by toast to correct their input  by toast message | Entered -1 into input box | PASS | PASS |
@@ -285,12 +282,12 @@ Manual tests were applied as I was building features to ensure all features adde
 #### TOAST MESSAGES CART AND ADDING TO CART
 | Testing | Expected Outcome | Steps | Results |
 |--------|---------|---------|---------|
-| Add Item to cart | Item added to cart appears with a summary of how many and a cart summary | Added multiple Items to cart | PASS |
-| Update quantity Item - item page | Your Comment was edited message appears | Updated cart amount from item detail page  |  |
-| Update quantity Item in cart - cart page | Your cart was edited message appears | Updated cart amount from cart page | |
-|Quantity input negative numbers | cannot add negative numbers | PASS |
-| Delete an Item in cart - item page | Your Comment was deleted message appears | Deleted an item | PASS |
-| Delete an Item in cart - cart page| Your Item was deleted message appears | Deleted an item | PASS |
+| Add Item to cart | Item added to cart appears with a summary of how many and a cart summary | Added multiple Items to cart | - | PASS |
+| Update quantity Item - item page | Your Comment was edited message appears | Updated cart amount from item detail page  | - | PASS |
+| Update quantity Item in cart - cart page | Your cart was edited message appears | Updated cart amount from cart page | - | PASS |
+| Quantity input negative numbers | cannot add negative numbers | PASS | PASS |
+| Delete an Item in cart - item page | Your Comment was deleted message appears | Deleted an item | PASS | PASS |
+| Delete an Item in cart - cart page| Your Item was deleted message appears | Deleted an item | PASS | PASS |
 
 &nbsp;
 
@@ -301,10 +298,10 @@ Manual tests were applied as I was building features to ensure all features adde
 | Users email and info are automatically input in they have filled out their profile delivery info blank otherwise | Created new user filled out details in profile and form is filled |  IS THIS SUPPOSED TO HAPPEN whEN BOX TICK IS FIXED
 | Relevant field and labels are displayed | - | - |  PASS |
 | Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form |- | PASS |
-| Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title - | | PASS |
+| Form Validation Only Required Fields | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title | - | PASS |
 | Form Validation ALL DETAILS | complete purchase and submit bring you to order Confirmation page with details of order | Fill all details of form and submit  | PASS | PASS |
 | save delivery info box | delivery info displayed in Profile Page if remember box is ticked | Ticked box | PASS | FAIL - DAVES WITH AND WITHOUT TICK |
-| Confirmation EMAIL | complete purchase and submit Order Confirmation email with details of order | Fill all details of form and submit  || - |  PASS |
+| Confirmation EMAIL | complete purchase and submit Order Confirmation email with details of order | Fill all details of form and submit | - |  PASS |
 | Order goes to order history | Order goes to order history | Completed order went to profile | - |  PASS |
 | Stripe payment | Stripe payment working | Completed order went to Stripe Developer Webhooks | - |  PASS |
 | ITEMS TOAST MESSAGES |
@@ -325,10 +322,10 @@ Manual tests were applied as I was building features to ensure all features adde
 | Form Validation Only Required Fields | clicking submits review, review renders in correct area |  submit only required fields  | - | PASS |
 | Form Validation With Image | clicking submits review, review renders in correct area with image | Submit form with image | -  | PASS |
 | Form Validation Without Image | clicking submits review, review renders in correct area with stock image of the item | Submit form with image | -  | PASS |
-| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details  | PASS |
+| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details  - | 
 | Dropdown menu |
-| Select Image has prompt|
-| Select Image Adds filename |
+| Select Image has prompt| - | - | - |  PASS |
+| Select Image Adds filename | - | - | - |  PASS |
 | Featured Button has prompt  | FAIL WRONG STYLING 
 | Featured tick box | ticking this publishes review to site  otherwise renders in django admin | PASS | FAIL | 
 | Submit button | clicking bring submits review, review renders in correct area | clicked | PASS | PASS |
@@ -346,9 +343,10 @@ Manual tests were applied as I was building features to ensure all features adde
 | Featured tick box | ticking this publishes review to site  otherwise renders in django admin | PASS | FAIL | 
 | Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
 | ADMIN EXTRAS |
-| Delete | Delete Review page  | PASS | PASS | SHOULD THERE BE A MOAL HERE???? 
-| Delete Review page | PASS | PASS |
-| Back to top button | Only displays if there are reviews | Looked at items with and without views | PASS | MISSING | 
+| Delete | Delete modal pop upp appears on click | clicked  | PASS | PASS |
+
+| Delete Review |deletes review on click | clicked  PASS | PASS |
+| Back button | brings user back to item detail page | clicked | PASS | PASS | 
 | REVIEWS TOAST MESSAGES |
 | ADD review| Item added message appears | Added review | - | PASS |
 | Delete review | Your Item was deleted message appears | Deleted a spell | - | PASS  | 
