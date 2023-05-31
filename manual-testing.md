@@ -34,7 +34,7 @@ COMMON
 | My Profile page | PASS |
 | ORDER CONFIRMATION PAGE | FAIL 
 | Enquiries.html | FAIL 
-#### EDIT ITEM FORM 
+EDIT ITEM FORM 
 | With image |
 | Without image |
 | Home page | PASS |
@@ -158,6 +158,46 @@ Jigsaw Wc3 validation - passes without error
 | allauth email.html | PASS |
 
 ### Lighthouse 
+Wc3 HTML - All pages pass without error
+| Testing | Results |
+|--------|---------|
+| Home page | [Lighthouse](/docs/lighthouse/) |
+| Login page | [Lighthouse](/docs/lighthouse/) |
+| Loggout page |[Lighthouse](/docs/lighthouse/) |
+| Register page |[Lighthouse](/docs/lighthouse/) |
+| Password reset | [Lighthouse](/docs/lighthouse/)
+| CART.HTML WITH ITEMS |[Lighthouse](/docs/lighthouse/) |
+| CART EMPTY HTML |[Lighthouse](/docs/lighthouse/) |
+| Items page |[Lighthouse](/docs/lighthouse/)
+| Items detail page |[Lighthouse](/docs/lighthouse/) |
+| Store Management page |[Lighthouse](/docs/lighthouse/) |
+| Edit Items page |[Lighthouse](/docs/lighthouse/) |
+| Delete Items page | [Lighthouse](/docs/lighthouse/)|
+| Commissions page | [Lighthouse](/docs/lighthouse/) |
+| Commissions detail page |[Lighthouse](/docs/lighthouse/) |
+| Contact.html |[Lighthouse](/docs/lighthouse/) |
+| Enquiries.html | [Lighthouse](/docs/lighthouse/) |
+| Faq page | [Lighthouse](/docs/lighthouse/) |
+| add Faq page | [Lighthouse](/docs/lighthouse/) |
+| edit Faq page | [Lighthouse](/docs/lighthouse/) |
+| delete FAq page | [Lighthouse](/docs/lighthouse/) |
+| see reviews page (1 review )| [Lighthouse](/docs/lighthouse/) |
+| see reviews page ( more than 1 review )| [Lighthouse](/docs/lighthouse/)|
+| no reviews page | [Lighthouse](/docs/lighthouse/) |
+| add reviews page with image | [Lighthouse](/docs/lighthouse/)|
+| add reviews page without image |[Lighthouse](/docs/lighthouse/)
+| add reviews page with featured box ticked |[Lighthouse](/docs/lighthouse/)
+| add reviews page without feature tick |[Lighthouse](/docs/lighthouse/)
+| delete reviews page |[Lighthouse](/docs/lighthouse/) |
+| My Profile page |[Lighthouse](/docs/lighthouse/) |
+| Past order detail | [Lighthouse](/docs/lighthouse/) |
+| Add item to cart with checkout pop up with items in the toast |[Lighthouse](/docs/lighthouse/) |
+| Cart | [Lighthouse](/docs/lighthouse/) |
+| Checkout | [Lighthouse](/docs/lighthouse/)
+| Order confirmation page |[Lighthouse](/docs/lighthouse/)
+| 500 | [Lighthouse](/docs/lighthouse/)
+| 403 |[Lighthouse](/docs/lighthouse/)
+| 404 | [Lighthouse](/docs/lighthouse/)
 
 lighthouse scores can be found here 
 [Lighthouse](/docs/lighthouse/)
