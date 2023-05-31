@@ -138,6 +138,25 @@ Jigsaw Wc3 validation - passes without error
  
 &nbsp;
 
+
+### JAvascript - JShint 
+| Testing | Results |
+|--------|---------|
+| CART.HTML | PASS |
+| Contact_form.html | PASS |
+| Enquiries.html | PASS |
+| Add_item.html | PASS |
+| Edit_Item.html | PASS |
+| Items.html (1) | PASS |
+| Items- quantity-input.html | PASS |
+| Commissions.html | 
+| countryfield/js profiles | PASS |
+| add_review.html | PASS |
+| Base.html toasts | PASS |
+| Base.html MAilchimp | Errors - see image
+| Checkout/js/stripe_elements.js
+| allauth email.html | PASS |
+
 ### Lighthouse 
 
 lighthouse scores can be found here 
