@@ -358,15 +358,15 @@ Manual tests were applied as I was building features to ensure all features adde
 |--------|---------|---------|---------|--------|
 | Relevant field and labels are displayed | - | - | - | PASS |
 | Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |  Try to submit empty form | - | PASS |
-| Form Validation Only Required Fields | Form submits and rendered in enquiries  |  Try to submit only title  | PASS |
-| Form Validation With Image | Post Will be uploaded and user returned to homepage, default category will be general| Try to submit only title and content | PASS |
-| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on ADMIN Enquiries page | PASS |
+| Form Validation Only Required Fields | Form submits and rendered in enquiries  |  Try to submit only title | - | PASS |
+| Form Validation With Image | Post Will be uploaded and user returned to homepage, default category will be general| Try to submit only title and content | - | PASS |
+| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on ADMIN Enquiries page | - | PASS |
 | Dropdown menu | displays a list to choose from when clicked  | clicked  | PASS | PASS | 
-| Select Image | Select Image has prompt| - | - | - | PASS |
+| Select Image | Select Image has prompt| - | - | PASS| PASS |
 | Select Image | Select Image Adds filename | added files | - | PASS | 
 | Submit button | clicking renders form to admin enquiries page | Clicked | PASS | PASS |
 | Cancel Button | clicking brings you to home page | Clicked | PASS | PASS |
-| ITEMS TOAST MESSAGES | message displays when submited | submitted form | - | PASS | 
+| ITEMS TOAST MESSAGES | message displays when submitted | submitted form | - | PASS | 
 
 &nbsp;
 
@@ -374,68 +374,69 @@ Manual tests were applied as I was building features to ensure all features adde
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
 | Contact form submissions display in Admin Enquiries Page | - | - | - | PASS | 
+| ACCESS | Can only be accessed by Admin | - | - | - | PASS |
 | All fields are displayed | - | - | - | PASS | 
-| display and ordering | Are numbered appear by date time | Added an enquiry | - | PASS |
+| display and ordering | Are numbered appear by date time (oldest 1st) | Added an enquiry | - | PASS |
 | Optional fields | Optional fields display None or N/A if not completed | Added enquiry without these fields | - | PASS |
-| Image | Image is rendered if added | added  image to enquiry | - | FAIL | 
+| Image | Image is rendered if added | added  image to enquiry | - | PASS | 
 
 &nbsp;
 
 #### ADD FAQ FORM 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|--------|
-|CRUD FEATURES FAQS | Admin can create, read update and delete a FAQ | PASS |
-| ACCESS | Can only be accessed by Admin | 
+| CRUD FEATURES FAQS | Admin can create, read update and delete a FAQ | - | - | PASS |
+| ACCESS | Can only be accessed by Admin | - | - | - | PASS |
 | Display | Relevant field and labels are displayed | - | - | PASS |
 | Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | |
 | Form Validation Question | Form validation will prompt for user action to fill content if only title is filled |  Try to submit only title  ||
 | Form Validation Answer | Post Will be uploaded and user returned to homepage, default category will be general| Try to submit only title and content | PASS |
-| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relavant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
-| Submit button |
-| Cancel Button |
+| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relevant info on home page and all extra details on the spell detail page, post appears in relavant category search | PASS |
+| Submit button | submites faq and appears in faq | - | - | PASS |
+| Cancel Button | cancels faq admin brough back to home page | - | - | PASS |
 | FAQS |
 | FAQS TOAST MESSAGES |
-| Add Faq | Your Comment was deleted message appears | Added a comment | PASS |
+| Add Faq | Your Comment was deleted message appears | Added a comment | - | PASS |
 
 &nbsp;
 
 ### FAQ FORM VIEW: FAQS
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
-| Contact form submissions display on FAQS Page |
-| All fields are displayed | 
-| Ordered By Date | ??????? | Added FAQ | - | |
+| FAQ form submissions display on FAQS Page |  - | - | - | PASS |
+| All fields are displayed |  - | - | - | PASS |
+| Ordered By Date | oldest 1st | Added FAQ | - | PASS |
 | Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
 | Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
 | ADMIN EXTRAS |
-| ACCESS| Can only be accessed by Admin |
-| Edit FAQ page |
-| Edit | clicking brings to Edit FAQ page | 
+| ACCESS| Can only be accessed by Admin | - | - | PASS |
+| Edit FAQ page |  - | - | - | PASS |
+| Edit | clicking brings to Edit FAQ page | clicked | - | - | PASS |
 | update FAQ | clicking brings to Delete FAQ page | Updated FAQ |  PASS | PASS |
 |Delete FAQ page |
-| Delete | clicking brings to Delete FAQ page | 
+| Delete | Delete modal pop up appears | clicked | PASS | PASS |
+| Delete modal | Faq is deleted | clicked | PASS | PASS |
 | FAQS TOAST MESSAGES ||
-| Edit Faq | Your faq was edited message appears | Edited a comment | - | PASS |
-| Delete Faq | Your faq was ??????????
-
+| Edit Faq | Your faq was edited message appears | Edited a faq | PASS | PASS |
+| Delete Faq | message appears | deleted a faq | PASS | PASS |
 &nbsp;
 
 #### ADD ITEM FORM 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------
-| Relevant field and labels are displayed | PASS |
+| ACCESS | Can only be accessed by Admin | - | - | - | PASS |
+| Relevant field and labels are displayed | - | - | - | PASS |
 | Category Dropdown | clicking displays a list of options | clicked | PASS | PASS |
-| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | PASS |
-| Form Validation Only Required Fields | Dsiplays item in store and in the correct category fields |  Submitted from filled correctly  | PASS |
-| Form Validation Without Image |  |  | FAIL  |
-| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relevant info on all items page and all extra 
-details on the items detail page, post appears in relevant category search | PASS |
-| Select Image has prompt| FAIL 
-| Select Image Adds filename | FAIL
-| ADD item button | Adds item to the store | clicked | 
-| Cancel Button | FAIL 
+| Form Validation EMPTY | Form validation will prompt for user action if empty form is submitted |   Try to submit empty form | - |PASS |
+| Form Validation Only Required Fields | Dsiplays item in store and in the correct category fields |  Submitted from filled correctly  | - | PASS |
+| Form Validation Without Image | cannnot submit form without image | - | -  | PASS  |
+| Form Validation ALL DETAILS | Fill all details of form | User returned to homepage and post is displayed with all relevant info on all items page and all extra details on the items detail page, post appears in relevant category search | - | PASS |
+| Select Image has prompt| - | - | - | PASS |
+| Select Image Adds filename |  - | - | PASS| PASS |
+| ADD item button | Adds item to the store | clicked | PASS| PASS |
+| Cancel Button | brings user to all Items page | PASS| PASS |
 | ITEMS TOAST MESSAGES |
-| ADD Item | Item added message appears | Added an item | - | FAIL |
+| ADD Item | Item added message appears | Added an item |  PASS | PASS |
 
 &nbsp;
 
@@ -443,25 +444,26 @@ details on the items detail page, post appears in relevant category search | PAS
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------|
 | Contact form submissions display in All Items and Relevant Categories |
-| All fields are displayed |
+| All fields are displayed | - | - | - | PASS |
 
 &nbsp;
 
 #### EDIT ITEM FORM 
 | Testing | Expected Outcome | Steps | Hover | Results |
 |--------|---------|---------|---------|---------
-| Image renders | Image of item renders |
-| With image | Filename appears in red | added a new filename |
+| ACCESS | Can only be accessed by Admin | - | - | - | PASS |
+| Image renders | Image of item renders | - | - | - | PASS |
+| With image | Filename appears in red | added a new filename | - | PASS |
 
 #### ERROR PAGES 
 | Testing | Expected Outcome | Steps | Results |
 |--------|---------|---------|---------|
 | 404 |  404 Error page appears when page request does not exist | entered /help at the end of the http | PASS |
-| Continue shopping | clicking brings to all items page | clicked button | PASS | GIVE ANOTHER 404 |
-| 500 | 500 Error page appears when there is a server error | Unable to test server error|
-| Continue shopping | clicking brings to all items page | clicked button | PASS |  |
-| 403 | 403 Error page appears when user tries to acces a page they are not allowed | Added edit/1 to end of hhtp address when signed in as a different user than the author of the comment | PASS |
-| Continue shopping | clicking brings to all items page | clicked button | PASS |  |
+| Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
+| 500 | 500 Error page appears when there is a server error | Unable to test server error | - | - |
+| Continue shopping | clicking brings to all items page | clicked button | PASS | - |
+| 403 | 403 Error page appears when user tries to access a page they are not allowed | Added faqs/edit_faq/1 to end of hhtp address when signed in as as regular user  | - | PASS |
+| Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
 
 &nbsp;
 
