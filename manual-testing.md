@@ -28,10 +28,6 @@ COMMON
 | Edit Comment  | PASS |
 | Delete Comment | PASS |
 | Categories page | PASS |
-| 500 | PASS | 
-| 403 | PASS | 
-| 404 | PASS | 
-| Modals | 
 | Register | PASS |
 | Loggout | PASS |
 | Login | PASS |
@@ -41,8 +37,6 @@ COMMON
 #### EDIT ITEM FORM 
 | With image |
 | Without image |
-
-
 | Home page | PASS |
 | Login page | PASS |
 | Loggout page | PASS |
@@ -50,42 +44,44 @@ COMMON
 | Password reset | need restyling
 | CART.HTML WITH ITEMS | PASS |
 | CART EMPTY HTML | PASS |
-
 | Items page | PASS |
 | Items detail page | PASS |
-
-
 | Store Management page | PASS |
 | Edit Items page | PASS |
 | Delete Items page | PASS |
 | Commissions page | PASS |
 | Commissions detail page | PASS (styling could be in center |
 | Contact.html | PASS |
-
-
 | Enquiries.html | PASS |
-
 | Faq page | PASS |
 | add Faq page | PASS |
 | edit Faq page | PASS |
 | delete FAq page | PASS |
-| see reviews page |
-| no reviews page |
-| add reviews page with image
-| add reviews page without image
-| add reviews page with featured box ticked
-| add reviews page without feature tick|
-| delete reviews page |
+| see reviews page (1 review )| PASS |
+| see reviews page ( more than 1 review )| PASS |
+| no reviews page | FAIL _ FOOTER HAS A SPACE ON THE RIGHT
+| add reviews page with image | PASS |
+| add reviews page without image | PASS |
+| delete reviews page | PASS |
 | My Profile page | 
-| Checkout |
-| Order confirmation page | FAIL 
+| Past order detail | - FAIL hr-w-50 not allowed on element hr at this point large screens are floating left |
+| Add item to cart with checkout pop up with items in the toast | PASS | 
+| Cart | PASS |
+| Checkout | PASS |
+| Order confirmation page | PASS |
+| 500 | PASS | 
+| 403 | PASS | 
+| 404 | PASS | 
+
 &nbsp;
 
 ## Code Validation
 
 ### HTML
-Wc3 HTML - All pages pass without error
 
+Wc3 HTML - All pages pass without error
+| Testing | Results |
+|--------|---------|
 | Home page | PASS |
 | Login page | PASS |
 | Loggout page | PASS |
@@ -102,21 +98,27 @@ Wc3 HTML - All pages pass without error
 | Commissions detail page | PASS |
 | Contact.html | PASS |
 | Enquiries.html | PASS |
-
 | Faq page | PASS |
 | add Faq page | PASS |
 | edit Faq page | PASS |
 | delete FAq page | PASS |
-| see reviews page |
-| no reviews page |
-| add reviews page with image
-| add reviews page without image
-| add reviews page with featured box ticked
-| add reviews page without feature tick|
-| delete reviews page |
-| My Profile page | 
-| Checkout |
-| Order confirmation page | FAIL 
+| see reviews page (1 review )| PASS |
+| see reviews page ( more than 1 review )| FAIL |
+| no reviews page | PASS |
+| add reviews page with image | PASS |
+| add reviews page without image | PASS |
+| add reviews page with featured box ticked |
+| add reviews page without feature tick |
+| delete reviews page | FAIL _ DUPLICATE ID _ CHANGE MODAL ID TO CLASS ID - HAppens when multiple reviews |
+| My Profile page | PASS |
+| Past order detail | - FAIL hr-w-50 not allowed on element hr at this point large screens are floating left |
+| Add item to cart with checkout pop up with items in the toast | - FAIL  strong and image needs alt |
+| Cart | PASS |
+| Checkout | FAIL - EMPTY HEADING h1- class text light loading spinner
+| Order confirmation page | FAIL should be fixed with past order fix
+| 500 | PASS | --- STYLING floats left
+| 403 | PASS | 
+| 404 | PASS | 
 
 
 ### PYTHON
@@ -128,7 +130,12 @@ Conflicts arise with pythonchecker and imported python linter in terminal. I've 
 
 ### CSS 
 Jigsaw Wc3 validation - passes without error
-
+| Testing | Results |
+|--------|---------|
+| Base.css | PASS |
+| Checkout.css | PASS | 
+| Profiles.css | PASS |
+ 
 &nbsp;
 
 ### Lighthouse 
