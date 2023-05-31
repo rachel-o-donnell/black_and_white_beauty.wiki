@@ -42,6 +42,43 @@ COMMON
 | With image |
 | Without image |
 
+
+| Home page | PASS |
+| Login page | PASS |
+| Loggout page | PASS |
+| Register page | PASS |
+| Password reset | need restyling
+| CART.HTML WITH ITEMS | PASS |
+| CART EMPTY HTML | PASS |
+
+| Items page | PASS |
+| Items detail page | PASS |
+
+
+| Store Management page | PASS |
+| Edit Items page | PASS |
+| Delete Items page | PASS |
+| Commissions page | PASS |
+| Commissions detail page | PASS (styling could be in center |
+| Contact.html | PASS |
+
+
+| Enquiries.html | PASS |
+
+| Faq page | PASS |
+| add Faq page | PASS |
+| edit Faq page | PASS |
+| delete FAq page | PASS |
+| see reviews page |
+| no reviews page |
+| add reviews page with image
+| add reviews page without image
+| add reviews page with featured box ticked
+| add reviews page without feature tick|
+| delete reviews page |
+| My Profile page | 
+| Checkout |
+| Order confirmation page | FAIL 
 &nbsp;
 
 ## Code Validation
@@ -49,39 +86,36 @@ COMMON
 ### HTML
 Wc3 HTML - All pages pass without error
 
-| Home page |
-| Items page |
-| Items page ADMIN | PASS |
-| Items page ADMIN | PASS |
-| Items detail page |
+| Home page | PASS |
+| Login page | PASS |
+| Loggout page | PASS |
+| Register page | PASS |
+| Password reset | need restyling
+| CART.HTML WITH ITEMS | PASS |
+| CART EMPTY HTML | PASS |
+| Items page | - empty h1 heading needs header "all items" as else
+| Items detail page | PASS |
+| Store Management page | PASS |
+| Edit Items page | PASS |
+| Delete Items page | PASS |
+| Commissions page | PASS |
+| Commissions detail page | PASS |
+| Contact.html | PASS |
+| Enquiries.html | PASS |
+
+| Faq page | PASS |
+| add Faq page | PASS |
+| edit Faq page | PASS |
+| delete FAq page | PASS |
 | see reviews page |
 | no reviews page |
 | add reviews page with image
 | add reviews page without image
 | add reviews page with featured box ticked
 | add reviews page without feature tick|
-
-| Edit Items page | FAIL | Items have been updated message |
-| Delete Items page |
-| Commissions page |
-
-| Login page |
-| Loggout page |
-| Register page |
+| delete reviews page |
 | My Profile page | 
-| Store Management page | PASS |
-| ADD FAQ page |
-| ADMIN Enquiries page |
-| CART.HTML WITH ITEMS | PASS |
-| CART EMPTY HTML | PASS |
-| Contact.html | PASS |
-| Enquiries.html | FAIL 
-| Faq page |
-| add Faq page |
-| edit Faq page |
-| delete FAq page |
-#### EDIT ITEM FORM | With image |
-| Without image |
+| Checkout |
 | Order confirmation page | FAIL 
 
 
@@ -195,7 +229,7 @@ Manual tests were applied as I was building features to ensure all features adde
 | Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
 | Add to cart | Adds item with quantity to cart | added various quantities of items to cart | PASS | PASS |
 | ADMIN EXTRAS |
-| ACCESS| Can only be accessed by Admin |
+| ACCESS| Can only be accessed by Admin | typed items/edit to end of url as normal user | - | PASS |
 | Edit Items button | Clicking renders Edit Items page |  clicked button | PASS | PASS |
 | Delete Items | Clicking renders Delete Items Pop up | clicked button | PASS | PASS |
 | ITEMS TOAST MESSAGES |
