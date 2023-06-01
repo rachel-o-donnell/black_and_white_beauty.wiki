@@ -1,77 +1,6 @@
-COMMON 
-| Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
-| Back to top | Clicking brings you to the top of the page | Clicked | PASS | PASS |
-| Admin extras |
-| Edit |
-| Delete |
-| Continue shopping | clicking brings to all items page | clicked button | PASS | PASS |
-| Submit button | clicking renders form to admin enquiries page | Clicked | PASS | PASS |
-| Cancel Button | clicking brings you to home page | Clicked | PASS | PASS |
-
-### 
-| Testing | Expected Outcome | Steps | Hover | Results |
-|--------|---------|---------|---------|--------|
-
-&nbsp;
+# MANUAL TESTING
 
 
-# Responsiveness 
-| Testing | Results |
-|--------|---------|
-| Navbar - goes to burger | PASS |
-| footer | PASS |
-| Home Page - fully responsive | PASS |
-| Spell Detail Page | PASS |
-| Add Spell | PASS |
-| Edit Spell | PASS |
-| Delete Spell | PASS |
-| Edit Comment  | PASS |
-| Delete Comment | PASS |
-| Categories page | PASS |
-| Register | PASS |
-| Loggout | PASS |
-| Login | PASS |
-| My Profile page | PASS |
-| ORDER CONFIRMATION PAGE | PASS |
-| Enquiries.html | PASS | 
-| edit item | PASS |
-| Home page | PASS |
-| Login page | PASS |
-| Loggout page | PASS |
-| Register page | PASS |
-| Password reset | PASS |
-| CART.HTML WITH ITEMS | PASS |
-| CART EMPTY HTML | PASS |
-| Items page | PASS |
-| Items detail page | PASS |
-| Store Management page | PASS |
-| Edit Items page | PASS |
-| Delete Items page | PASS |
-| Commissions page | PASS |
-| Commissions detail page | PASS (styling could be in center |
-| Contact.html | PASS |
-| Enquiries.html | PASS |
-| Faq page | PASS |
-| add Faq page | PASS |
-| edit Faq page | PASS |
-| delete FAq page | PASS |
-| see reviews page (1 review )| PASS |
-| see reviews page ( more than 1 review )| PASS |
-| no reviews page | PASS |
-| add reviews page with image | PASS |
-| add reviews page without image | PASS |
-| delete reviews page | PASS |
-| My Profile page | PASS |
-| Past order detail | PASS |
-| Add item to cart with checkout pop up with items in the toast | PASS | 
-| Cart | PASS |
-| Checkout | PASS |
-| Order confirmation page | PASS |
-| 500 | PASS | 
-| 403 | PASS | 
-| 404 | PASS | 
-
-&nbsp;
 
 ## Code Validation
 
@@ -571,9 +500,70 @@ Manual tests were applied as I was building features to ensure all features adde
 | Fontawesome icons | Clicking Fontawesome icons opens the respective page in a new tab, LinkedIN and Github are linked to my own pages | Clicked each icon | PASS | PASS | PASS |
 | Contact Us | Clicking link opens the contact form page | clicked link |  PASS | PASS |
 | FAQ | Clicking link opens the FAQ page | clicked link |  PASS | PASS |
-| Sitemap /privacy policy | Clicking link opens the FAQ page | clicked link |   |  |
+| privacy policy | Clicking link opens the FAQ page | clicked link | PASS | PASS |
 | Mailchimp | Subscribing should add you to mailchimp email | added email and clicked subscribe , checked if the mailchimp user number increased | PASS | PASS |
 | Irish Wildlife Trust Logo | Clicking Logo link brings you to the IWT.ie page | Clicked logo | PASS | PASS |
 | Footer Logo | Footer Logo link brings you to the home page | Clicked footer logo | PASS | PASS |
+
+&nbsp;
+
+# Responsiveness 
+| Testing | Results |
+|--------|---------|
+| Navbar - goes to burger | PASS |
+| footer | PASS |
+| Home Page - fully responsive | PASS |
+| Spell Detail Page | PASS |
+| Add Spell | PASS |
+| Edit Spell | PASS |
+| Delete Spell | PASS |
+| Edit Comment  | PASS |
+| Delete Comment | PASS |
+| Categories page | PASS |
+| Register | PASS |
+| Loggout | PASS |
+| Login | PASS |
+| My Profile page | PASS |
+| ORDER CONFIRMATION PAGE | PASS |
+| Enquiries.html | PASS | 
+| edit item | PASS |
+| Home page | PASS |
+| Login page | PASS |
+| Loggout page | PASS |
+| Register page | PASS |
+| Password reset | PASS |
+| CART.HTML WITH ITEMS | PASS |
+| CART EMPTY HTML | PASS |
+| Items page | PASS |
+| Items detail page | PASS |
+| Store Management page | PASS |
+| Edit Items page | PASS |
+| Delete Items page | PASS |
+| Commissions page | PASS |
+| Commissions detail page | PASS (styling could be in center |
+| Contact.html | PASS |
+| Enquiries.html | PASS |
+| Faq page | PASS |
+| add Faq page | PASS |
+| edit Faq page | PASS |
+| delete FAq page | PASS |
+| see reviews page (1 review )| PASS |
+| see reviews page ( more than 1 review )| PASS |
+| no reviews page | PASS |
+| add reviews page with image | PASS |
+| add reviews page without image | PASS |
+| delete reviews page | PASS |
+| My Profile page | PASS |
+| Past order detail | PASS |
+| Add item to cart with checkout pop up with items in the toast | PASS | 
+| Cart | PASS |
+| Checkout | PASS |
+| Order confirmation page | PASS |
+| 500 | PASS | 
+| 403 | PASS | 
+| 404 | PASS | 
+
+
+
 
 &nbsp;
