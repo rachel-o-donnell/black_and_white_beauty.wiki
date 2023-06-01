@@ -32,16 +32,14 @@ COMMON
 | Loggout | PASS |
 | Login | PASS |
 | My Profile page | PASS |
-| ORDER CONFIRMATION PAGE | FAIL 
-| Enquiries.html | FAIL 
-EDIT ITEM FORM 
-| With image |
-| Without image |
+| ORDER CONFIRMATION PAGE | PASS |
+| Enquiries.html | PASS | 
+| edit item | PASS |
 | Home page | PASS |
 | Login page | PASS |
 | Loggout page | PASS |
 | Register page | PASS |
-| Password reset | need restyling
+| Password reset | PASS |
 | CART.HTML WITH ITEMS | PASS |
 | CART EMPTY HTML | PASS |
 | Items page | PASS |
@@ -59,12 +57,12 @@ EDIT ITEM FORM
 | delete FAq page | PASS |
 | see reviews page (1 review )| PASS |
 | see reviews page ( more than 1 review )| PASS |
-| no reviews page | FAIL _ FOOTER HAS A SPACE ON THE RIGHT
+| no reviews page | PASS |
 | add reviews page with image | PASS |
 | add reviews page without image | PASS |
 | delete reviews page | PASS |
-| My Profile page | 
-| Past order detail | - FAIL hr-w-50 not allowed on element hr at this point large screens are floating left |
+| My Profile page | PASS |
+| Past order detail | PASS |
 | Add item to cart with checkout pop up with items in the toast | PASS | 
 | Cart | PASS |
 | Checkout | PASS |
@@ -86,7 +84,7 @@ Wc3 HTML - All pages pass without error
 | Login page | PASS |
 | Loggout page | PASS |
 | Register page | PASS |
-| Password reset | need restyling
+| Password reset |  PASS |
 | CART.HTML WITH ITEMS | PASS |
 | CART EMPTY HTML | PASS |
 | Items page | - empty h1 heading needs header "all items" as else
@@ -111,7 +109,7 @@ Wc3 HTML - All pages pass without error
 | add reviews page without feature tick |
 | delete reviews page | FAIL _ DUPLICATE ID _ CHANGE MODAL ID TO CLASS ID - HAppens when multiple reviews |
 | My Profile page | PASS |
-| Past order detail | - FAIL hr-w-50 not allowed on element hr at this point large screens are floating left |
+| Past order detail | PASS |
 | Add item to cart with checkout pop up with items in the toast | - FAIL  strong and image needs alt |
 | Cart | PASS |
 | Checkout | FAIL - EMPTY HEADING h1- class text light loading spinner
